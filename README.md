@@ -54,6 +54,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dhondta](https://github.com/dhondta) Starred [UCL-INGI/thesis-template](https://github.com/UCL-INGI/thesis-template)
   > Template for EPL's UCLouvain Ph.D. Theses
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [PangBaiWork/SaveFQL](https://github.com/PangBaiWork/SaveFQL)
+  > 持续跟踪，帮助一位年轻的网络安全人员对抗病魔
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [fuqiuluo/amice](https://github.com/fuqiuluo/amice)
+  > 🍂 Rust LLVM obfuscation framework with instruction-level VMP/code virtualization for Android, C/C++ ...
+
 ### [hugsy](https://github.com/hugsy)
 - 🍴 👤 [hugsy](https://github.com/hugsy) Forked [0vercl0k/kdmp-parser-rs](https://github.com/0vercl0k/kdmp-parser-rs) to [hugsy/kdmp-parser-rs](https://github.com/hugsy/kdmp-parser-rs)
   > A KISS Rust crate to parse Windows kernel crash-dumps created by Windows & its debugger.
@@ -70,5 +76,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 17:08:55 UTC*
+*Last updated at 2026-11-28 18:13:01 UTC*
 *Historical records are stored in the `archive` directory.*
