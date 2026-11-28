@@ -32,19 +32,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [revng/revng](https://github.com/revng/revng)
   > revng: the core repository of the rev.ng project
 
-### [ahmet](https://github.com/ahmet)
-- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal)
-  > OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web...
-- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [infobyte/faraday](https://github.com/infobyte/faraday)
-  > Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and...
-- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger)
-  > The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor...
-
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
   > An OCI runtime that runs each container in a browser tab.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [fzakaria/tabernetes](https://github.com/fzakaria/tabernetes)
   > A Kubernetes cluster whose nodes are browser tabs
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [timescale/timescaledb](https://github.com/timescale/timescaledb)
+  > A time-series database for high-performance real-time analytics packaged as a Postgres extension
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [atredispartners/flamingo](https://github.com/atredispartners/flamingo) to [classic130/flamingo](https://github.com/classic130/flamingo)
@@ -72,6 +66,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [fuqiuluo/amice](https://github.com/fuqiuluo/amice)
   > 🍂 Rust LLVM obfuscation framework with instruction-level VMP/code virtualization for Android, C/C++ ...
 
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd)
+  > Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore...
+
 ### [hugsy](https://github.com/hugsy)
 - 🍴 👤 [hugsy](https://github.com/hugsy) Forked [0vercl0k/kdmp-parser-rs](https://github.com/0vercl0k/kdmp-parser-rs) to [hugsy/kdmp-parser-rs](https://github.com/hugsy/kdmp-parser-rs)
   > A KISS Rust crate to parse Windows kernel crash-dumps created by Windows & its debugger.
@@ -92,5 +90,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 22:09:18 UTC*
+*Last updated at 2026-11-28 23:09:39 UTC*
 *Historical records are stored in the `archive` directory.*
