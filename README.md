@@ -25,10 +25,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [austin-weeks/miasma](https://github.com/austin-weeks/miasma) to [CrackerCat/miasma](https://github.com/CrackerCat/miasma)
   > Trap AI web scrapers in an endless poison pit.
 
-### [RKSimon](https://github.com/RKSimon)
-- 🍴 👤 [RKSimon](https://github.com/RKSimon) Forked [Tencent/ncnn](https://github.com/Tencent/ncnn) to [RKSimon/ncnn](https://github.com/RKSimon/ncnn)
-  > ncnn is a high-performance neural network inference framework optimized for the mobile platform
-
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [revng/revng](https://github.com/revng/revng)
   > revng: the core repository of the rev.ng project
@@ -55,17 +51,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dhondta](https://github.com/dhondta) Starred [UCL-INGI/thesis-template](https://github.com/UCL-INGI/thesis-template)
   > Template for EPL's UCLouvain Ph.D. Theses
 
+### [hugsy](https://github.com/hugsy)
+- 🍴 👤 [hugsy](https://github.com/hugsy) Forked [0vercl0k/kdmp-parser-rs](https://github.com/0vercl0k/kdmp-parser-rs) to [hugsy/kdmp-parser-rs](https://github.com/hugsy/kdmp-parser-rs)
+  > A KISS Rust crate to parse Windows kernel crash-dumps created by Windows & its debugger.
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [atredispartners/flamingo](https://github.com/atredispartners/flamingo)
   > Flamingo captures credentials sprayed across the network by various IT and security products.
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [fzakaria/borrir](https://github.com/fzakaria/borrir)
-  > A borrow checker, zero-libc stdlib, and bitcode package manager for raw LLVM IR
-
-### [simonw](https://github.com/simonw)
-- 🚀 👤 [simonw](https://github.com/simonw) Made [datasette/datasette-charts-pie](https://github.com/datasette/datasette-charts-pie) public
-  > Pie, Donut, Sunburst, and Rose charts for datasette-charts
 
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [s8n/blacklist-tool](https://github.com/s8n/blacklist-tool)
@@ -75,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 15:09:54 UTC*
+*Last updated at 2026-11-28 16:11:05 UTC*
 *Historical records are stored in the `archive` directory.*
