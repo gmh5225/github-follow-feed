@@ -8,6 +8,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [therealcoiffeur/9bites-Framework](https://github.com/therealcoiffeur/9bites-Framework)
   > 9bites Framework is a dependency-free Python 3 tool for macOS security research.
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [riscv-software-src/riscv-tests](https://github.com/riscv-software-src/riscv-tests)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [r1k0t3k1/payload-development-lab](https://github.com/r1k0t3k1/payload-development-lab)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [fzakaria/borrir](https://github.com/fzakaria/borrir)
+  > A borrow checker, zero-libc stdlib, and bitcode package manager for raw LLVM IR
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) to [CrackerCat/ARTEX-CC](https://github.com/CrackerCat/ARTEX-CC)
@@ -67,5 +70,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 16:11:05 UTC*
+*Last updated at 2026-11-28 17:08:55 UTC*
 *Historical records are stored in the `archive` directory.*
