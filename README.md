@@ -64,6 +64,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [hugsy](https://github.com/hugsy) Forked [0vercl0k/kdmp-parser-rs](https://github.com/0vercl0k/kdmp-parser-rs) to [hugsy/kdmp-parser-rs](https://github.com/hugsy/kdmp-parser-rs)
   > A KISS Rust crate to parse Windows kernel crash-dumps created by Windows & its debugger.
 
+### [jxy-s](https://github.com/jxy-s)
+- 🍴 👤 [jxy-s](https://github.com/jxy-s) Forked [tmux/tmux](https://github.com/tmux/tmux) to [jxy-s/tmux](https://github.com/jxy-s/tmux)
+  > tmux source code
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [atredispartners/flamingo](https://github.com/atredispartners/flamingo)
   > Flamingo captures credentials sprayed across the network by various IT and security products.
@@ -76,5 +80,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 18:13:01 UTC*
+*Last updated at 2026-11-28 19:08:41 UTC*
 *Historical records are stored in the `archive` directory.*
