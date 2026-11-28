@@ -25,6 +25,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [austin-weeks/miasma](https://github.com/austin-weeks/miasma) to [CrackerCat/miasma](https://github.com/CrackerCat/miasma)
   > Trap AI web scrapers in an endless poison pit.
 
+### [RKSimon](https://github.com/RKSimon)
+- 🍴 👤 [RKSimon](https://github.com/RKSimon) Forked [Tencent/ncnn](https://github.com/Tencent/ncnn) to [RKSimon/ncnn](https://github.com/RKSimon/ncnn)
+  > ncnn is a high-performance neural network inference framework optimized for the mobile platform
+
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [revng/revng](https://github.com/revng/revng)
   > revng: the core repository of the rev.ng project
@@ -63,7 +67,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🚀 👤 [simonw](https://github.com/simonw) Made [datasette/datasette-charts-pie](https://github.com/datasette/datasette-charts-pie) public
   > Pie, Donut, Sunburst, and Rose charts for datasette-charts
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [s8n/blacklist-tool](https://github.com/s8n/blacklist-tool)
+  > switch 2 homebrew for reading and modifying functionblacklist
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [Malev0/seedsow-fs-kaihen](https://github.com/Malev0/seedsow-fs-kaihen)
+  > Seedsow (Artemis) FS sysmodule exploit, PC-driven - a port of ns2jb's fs exploit to Seedsow Lullaby ...
+
 
 ---
-*Last updated at 2026-11-28 14:10:23 UTC*
+*Last updated at 2026-11-28 15:09:54 UTC*
 *Historical records are stored in the `archive` directory.*
