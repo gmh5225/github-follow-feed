@@ -60,6 +60,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [fuqiuluo/amice](https://github.com/fuqiuluo/amice)
   > 🍂 Rust LLVM obfuscation framework with instruction-level VMP/code virtualization for Android, C/C++ ...
 
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [fuqiuluo/amice](https://github.com/fuqiuluo/amice)
+  > 🍂 Rust LLVM obfuscation framework with instruction-level VMP/code virtualization for Android, C/C++ ...
+
 ### [hugsy](https://github.com/hugsy)
 - 🍴 👤 [hugsy](https://github.com/hugsy) Forked [0vercl0k/kdmp-parser-rs](https://github.com/0vercl0k/kdmp-parser-rs) to [hugsy/kdmp-parser-rs](https://github.com/hugsy/kdmp-parser-rs)
   > A KISS Rust crate to parse Windows kernel crash-dumps created by Windows & its debugger.
@@ -80,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 19:08:41 UTC*
+*Last updated at 2026-11-28 20:10:40 UTC*
 *Historical records are stored in the `archive` directory.*
