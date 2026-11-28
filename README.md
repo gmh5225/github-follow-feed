@@ -32,6 +32,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [revng/revng](https://github.com/revng/revng)
   > revng: the core repository of the rev.ng project
 
+### [ahmet](https://github.com/ahmet)
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal)
+  > OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [infobyte/faraday](https://github.com/infobyte/faraday)
+  > Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger)
+  > The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
   > An OCI runtime that runs each container in a browser tab.
@@ -84,5 +92,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 21:09:29 UTC*
+*Last updated at 2026-11-28 22:09:18 UTC*
 *Historical records are stored in the `archive` directory.*
