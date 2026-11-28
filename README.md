@@ -51,17 +51,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dhondta](https://github.com/dhondta) Starred [UCL-INGI/thesis-template](https://github.com/UCL-INGI/thesis-template)
   > Template for EPL's UCLouvain Ph.D. Theses
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
-  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
-
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [atredispartners/flamingo](https://github.com/atredispartners/flamingo)
   > Flamingo captures credentials sprayed across the network by various IT and security products.
 
-### [mach-port-t](https://github.com/mach-port-t)
-- 🌟 👤 [mach-port-t](https://github.com/mach-port-t) Starred [emexlab/emexOS](https://github.com/emexlab/emexOS)
-  > emexOS v2 is the better version of emexOS
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [fzakaria/borrir](https://github.com/fzakaria/borrir)
+  > A borrow checker, zero-libc stdlib, and bitcode package manager for raw LLVM IR
 
 ### [simonw](https://github.com/simonw)
 - 🚀 👤 [simonw](https://github.com/simonw) Made [datasette/datasette-charts-pie](https://github.com/datasette/datasette-charts-pie) public
@@ -69,5 +65,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-28 13:09:36 UTC*
+*Last updated at 2026-11-28 14:10:23 UTC*
 *Historical records are stored in the `archive` directory.*
