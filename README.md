@@ -36,6 +36,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [SukkaW/hikyaku](https://github.com/SukkaW/hikyaku) to [Mr-xn/hikyaku](https://github.com/Mr-xn/hikyaku)
   > A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from...
 
+### [ahmet](https://github.com/ahmet)
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [hasanimer/karar-derlemeleri](https://github.com/hasanimer/karar-derlemeleri)
+  > Türk hukuku emsal karar derlemeleri (Av. Hakan Dimdik) - yapay zekâ için Markdown ve JSONL: 41 derle...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany)
   > An agent benchmark with tasks in a simulated software company.
@@ -71,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-29 21:09:56 UTC*
+*Last updated at 2026-11-29 22:10:21 UTC*
 *Historical records are stored in the `archive` directory.*
