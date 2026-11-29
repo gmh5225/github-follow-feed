@@ -46,6 +46,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [leostera/cargo-gc](https://github.com/leostera/cargo-gc)
   > Autocompactable ./target dir for cargo projects
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Reukix/Reloc](https://github.com/Reukix/Reloc)
+  > iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
+
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [mw00/project-maya](https://github.com/mw00/project-maya)
   > Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4...
@@ -67,5 +71,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-29 20:11:19 UTC*
+*Last updated at 2026-11-29 21:09:56 UTC*
 *Historical records are stored in the `archive` directory.*
