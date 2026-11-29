@@ -44,11 +44,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
-### [tiagosiebler](https://github.com/tiagosiebler)
-- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/opentrader-hyperliquid](https://github.com/harbourlark/opentrader-hyperliquid)
-  > OpenTrader data plugin for Hyperliquid perpetuals: public market data, no key
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mattzcarey/everystate](https://github.com/mattzcarey/everystate)
+  > lightening fast, formal verification engine
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)
+  > 307 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glaci...
 
 
 ---
-*Last updated at 2026-11-29 10:10:42 UTC*
+*Last updated at 2026-11-29 11:09:29 UTC*
 *Historical records are stored in the `archive` directory.*
