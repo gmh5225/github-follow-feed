@@ -62,7 +62,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [0x90sh/hidden-in-plain-code](https://github.com/0x90sh/hidden-in-plain-code)
+  > Hidden in Plain Code (HIPC) defeats frontier AI (GPT-6.x Sol, Opus 5.5) by planting backdoors in cod...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [higebu/rfc-mcp](https://github.com/higebu/rfc-mcp)
+  > MCP server for IETF RFCs: full-text search, per-section retrieval, cross-references and errata over ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shbernal/rfc-ai-tooling](https://github.com/shbernal/rfc-ai-tooling)
+  > 40x fewer tokens while reading the RFC corpus, with obsoleted specs flagged
+
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [synacktiv/frinet](https://github.com/synacktiv/frinet)
+  > Frida-based tracer for easier reverse-engineering on Android, iOS, Linux, Windows and most related a...
+
 
 ---
-*Last updated at 2026-11-29 13:09:50 UTC*
+*Last updated at 2026-11-29 14:10:37 UTC*
 *Historical records are stored in the `archive` directory.*
