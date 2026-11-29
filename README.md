@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xcpu](https://github.com/0xcpu)
+- 🌟 👤 [0xcpu](https://github.com/0xcpu) Starred [dns-groot/Ferret](https://github.com/dns-groot/Ferret)
+  > Automatic Test generator and Differential Tester for DNS Nameserver implementations
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) to [CrackerCat/VIctory-NVIDIA](https://github.com/CrackerCat/VIctory-NVIDIA)
   > VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLS...
@@ -42,18 +46,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [leostera/cargo-gc](https://github.com/leostera/cargo-gc)
   > Autocompactable ./target dir for cargo projects
 
-### [dcbuild3r](https://github.com/dcbuild3r)
-- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [mautrix/discord](https://github.com/mautrix/discord)
-  > A Matrix-Discord puppeting bridge
-
-### [killvxk](https://github.com/killvxk)
-- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
-  > A post exploitation framework / C2 for advanced Red Team operations
-- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nukeratframework/armory](https://github.com/nukeratframework/armory) to [killvxk/armory](https://github.com/killvxk/armory)
-  > NukeRat armory
-- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat) to [killvxk/nukerat](https://github.com/killvxk/nukerat)
-  > A post exploitation framework / C2 for advanced Red Team operations
-
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [mw00/project-maya](https://github.com/mw00/project-maya)
   > Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4...
@@ -62,19 +54,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [0x90sh/hidden-in-plain-code](https://github.com/0x90sh/hidden-in-plain-code)
-  > Hidden in Plain Code (HIPC) defeats frontier AI (GPT-6.x Sol, Opus 5.5) by planting backdoors in cod...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [higebu/rfc-mcp](https://github.com/higebu/rfc-mcp)
-  > MCP server for IETF RFCs: full-text search, per-section retrieval, cross-references and errata over ...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shbernal/rfc-ai-tooling](https://github.com/shbernal/rfc-ai-tooling)
-  > 40x fewer tokens while reading the RFC corpus, with obsoleted specs flagged
-
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [synacktiv/frinet](https://github.com/synacktiv/frinet)
   > Frida-based tracer for easier reverse-engineering on Android, iOS, Linux, Windows and most related a...
 
 
 ---
-*Last updated at 2026-11-29 14:10:37 UTC*
+*Last updated at 2026-11-29 15:10:01 UTC*
 *Historical records are stored in the `archive` directory.*
