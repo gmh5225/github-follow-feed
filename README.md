@@ -26,6 +26,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [elliotgao2/toapi](https://github.com/elliotgao2/toapi) to [CrackerCat/toapi](https://github.com/CrackerCat/toapi)
   > Every web site provides APIs.
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [SukkaW/hikyaku](https://github.com/SukkaW/hikyaku)
+  > A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from...
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [SukkaW/hikyaku](https://github.com/SukkaW/hikyaku) to [Mr-xn/hikyaku](https://github.com/Mr-xn/hikyaku)
+  > A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany)
   > An agent benchmark with tasks in a simulated software company.
@@ -36,6 +42,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [leostera/cargo-gc](https://github.com/leostera/cargo-gc)
   > Autocompactable ./target dir for cargo projects
 
+### [dcbuild3r](https://github.com/dcbuild3r)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [mautrix/discord](https://github.com/mautrix/discord)
+  > A Matrix-Discord puppeting bridge
+
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
+  > A post exploitation framework / C2 for advanced Red Team operations
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nukeratframework/armory](https://github.com/nukeratframework/armory) to [killvxk/armory](https://github.com/killvxk/armory)
+  > NukeRat armory
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat) to [killvxk/nukerat](https://github.com/killvxk/nukerat)
+  > A post exploitation framework / C2 for advanced Red Team operations
+
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [mw00/project-maya](https://github.com/mw00/project-maya)
   > Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4...
@@ -44,13 +62,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mattzcarey/everystate](https://github.com/mattzcarey/everystate)
-  > lightening fast, formal verification engine
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies)
-  > 307 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glaci...
-
 
 ---
-*Last updated at 2026-11-29 11:09:29 UTC*
+*Last updated at 2026-11-29 12:15:32 UTC*
 *Historical records are stored in the `archive` directory.*
