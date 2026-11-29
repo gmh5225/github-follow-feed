@@ -54,11 +54,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [synacktiv/frinet](https://github.com/synacktiv/frinet)
-  > Frida-based tracer for easier reverse-engineering on Android, iOS, Linux, Windows and most related a...
-
 
 ---
-*Last updated at 2026-11-29 16:11:27 UTC*
+*Last updated at 2026-11-29 17:09:44 UTC*
 *Historical records are stored in the `archive` directory.*
