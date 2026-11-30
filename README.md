@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [K4N3CO/Lab-RATS](https://github.com/K4N3CO/Lab-RATS) to [CrackerCat/Lab-RATS](https://github.com/CrackerCat/Lab-RATS)
+  > An advanced, lightweight Android Remote Admin Framework engineered for real-time monitoring, stealth...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
@@ -14,5 +18,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 01:13:49 UTC*
+*Last updated at 2026-11-30 02:17:47 UTC*
 *Historical records are stored in the `archive` directory.*
