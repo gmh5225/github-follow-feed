@@ -41,16 +41,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [claroty/opcua-exploit-framework](https://github.com/claroty/opcua-exploit-framework) to [classic130/opcua-exploit-framework](https://github.com/classic130/opcua-exploit-framework)
   > Advanced OPC-UA framework for vulnerability research & exploitation
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [KingOfTheNOPs/SilentChrome-BOF](https://github.com/KingOfTheNOPs/SilentChrome-BOF) to [classic130/SilentChrome-BOF](https://github.com/classic130/SilentChrome-BOF)
+  > SilentChrome-BOF installs Chromium extension, native messaging, and Isolated Web App profile artifac...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [milankovo/insn-override](https://github.com/milankovo/insn-override) to [classic130/insn-override](https://github.com/classic130/insn-override)
 
 ### [hfiref0x](https://github.com/hfiref0x)
 - 🌟 👤 [hfiref0x](https://github.com/hfiref0x) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
   > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
-
-### [ioncodes](https://github.com/ioncodes)
-- 🍴 👤 [ioncodes](https://github.com/ioncodes) Forked [LuaJIT/LuaJIT](https://github.com/LuaJIT/LuaJIT) to [ioncodes/LuaJITastic](https://github.com/ioncodes/LuaJITastic)
-  > Mirror of the LuaJIT git repository
-- 🍴 👤 [ioncodes](https://github.com/ioncodes) Forked [mlua-rs/mlua](https://github.com/mlua-rs/mlua) to [ioncodes/mlua](https://github.com/ioncodes/mlua)
-  > High level Lua 5.5/5.4/5.3/5.2/5.1 (including LuaJIT) and Luau bindings to Rust with async/await sup...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
@@ -70,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 16:13:14 UTC*
+*Last updated at 2026-11-30 17:10:53 UTC*
 *Historical records are stored in the `archive` directory.*
