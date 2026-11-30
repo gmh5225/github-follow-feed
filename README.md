@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [rubyattack3r/Zip-BOF](https://github.com/rubyattack3r/Zip-BOF)
+  > zip and unzip for Cobalt Strike as native BOFs and BOF-PEs for x86 and x64 Beacons
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [K4N3CO/Lab-RATS](https://github.com/K4N3CO/Lab-RATS) to [CrackerCat/Lab-RATS](https://github.com/CrackerCat/Lab-RATS)
   > An advanced, lightweight Android Remote Admin Framework engineered for real-time monitoring, stealth...
@@ -54,6 +58,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Design System Template for Interactive Design & Auto-Generated Libraries
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [allenai/olmicro](https://github.com/allenai/olmicro)
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [i11us0ry/Sophon](https://github.com/i11us0ry/Sophon)
+  > Sophon 是一个将安全测试工具、角色、技能、项目上下文和多 Agent 协作整合到同一工作台的安全 Agent 平台。它支持从项目建模、资产梳理、测试假设规划、工具执行、证据收集，到漏洞审核和报告...
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
@@ -74,14 +82,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🌟 👤 [secretsquirrel](https://github.com/secretsquirrel) Starred [Pankajtanwarbanna/stfu](https://github.com/Pankajtanwarbanna/stfu)
   > stfu
+- 🌟 👤 [secretsquirrel](https://github.com/secretsquirrel) Starred [Vxtzq/CrowdGPT](https://github.com/Vxtzq/CrowdGPT)
+  > CrowdGPT is an opensource framework that aims to train AI without any datacenters
 
 ### [td512](https://github.com/td512)
 - 🍴 👤 [td512](https://github.com/td512) Forked [Domain-Connect/Templates](https://github.com/Domain-Connect/Templates) to [td512/Templates](https://github.com/td512/Templates)
   > Templates for use in the Domain Connect Protocol
-
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [benoitc/unkernel_beam](https://github.com/benoitc/unkernel_beam)
-  > Boot unkernel, Linux compiled to WebAssembly, on erlang_wasm, with a terminal
 
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [ghidra-user-jp/mecha_ghidra](https://github.com/ghidra-user-jp/mecha_ghidra)
@@ -89,5 +95,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 21:11:07 UTC*
+*Last updated at 2026-11-30 22:12:43 UTC*
 *Historical records are stored in the `archive` directory.*
