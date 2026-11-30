@@ -63,6 +63,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [patois](https://github.com/patois)
 - 🌟 👤 [patois](https://github.com/patois) Starred [gage-marshall/psx-bios-decomp](https://github.com/gage-marshall/psx-bios-decomp)
   > Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source t...
+- 🌟 👤 [patois](https://github.com/patois) Starred [AveyCole/FM13DS](https://github.com/AveyCole/FM13DS)
+  > M-VAVE FM-1 custom firmwares running natively on the 3DS: FM13DS launcher, SLOOP, Hortator, Tonitor,...
 
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🌟 👤 [secretsquirrel](https://github.com/secretsquirrel) Starred [Pankajtanwarbanna/stfu](https://github.com/Pankajtanwarbanna/stfu)
@@ -72,7 +74,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [td512](https://github.com/td512) Forked [Domain-Connect/Templates](https://github.com/Domain-Connect/Templates) to [td512/Templates](https://github.com/td512/Templates)
   > Templates for use in the Domain Connect Protocol
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [benoitc/unkernel_beam](https://github.com/benoitc/unkernel_beam)
+  > Boot unkernel, Linux compiled to WebAssembly, on erlang_wasm, with a terminal
+
 
 ---
-*Last updated at 2026-11-30 19:09:34 UTC*
+*Last updated at 2026-11-30 20:11:52 UTC*
 *Historical records are stored in the `archive` directory.*
