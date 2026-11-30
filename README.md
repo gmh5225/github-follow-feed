@@ -32,15 +32,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
   > Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
+### [hfiref0x](https://github.com/hfiref0x)
+- 🌟 👤 [hfiref0x](https://github.com/hfiref0x) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
+  > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
+
 ### [td512](https://github.com/td512)
 - 🍴 👤 [td512](https://github.com/td512) Forked [Domain-Connect/Templates](https://github.com/Domain-Connect/Templates) to [td512/Templates](https://github.com/td512/Templates)
   > Templates for use in the Domain Connect Protocol
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree)
-  > git worktree, but copy-on-write on APFS, btrfs and XFS.
-
 
 ---
-*Last updated at 2026-11-30 07:16:49 UTC*
+*Last updated at 2026-11-30 08:18:35 UTC*
 *Historical records are stored in the `archive` directory.*
