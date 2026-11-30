@@ -7,6 +7,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [K4N3CO/Lab-RATS](https://github.com/K4N3CO/Lab-RATS) to [CrackerCat/Lab-RATS](https://github.com/CrackerCat/Lab-RATS)
   > An advanced, lightweight Android Remote Admin Framework engineered for real-time monitoring, stealth...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [r3xmax/PhantomCtx](https://github.com/r3xmax/PhantomCtx) to [CrackerCat/PhantomCtx](https://github.com/CrackerCat/PhantomCtx)
+  > Activation Context Hijacking Evasion Tool
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zenyxx-xd/RootMyVivo](https://github.com/zenyxx-xd/RootMyVivo) to [CrackerCat/RootMyVivo](https://github.com/CrackerCat/RootMyVivo)
+  > One-click root for vivo/iQOO devices on locked bootloader | CVE-2026-43499 + KernelSU
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sexyiam/VMPLift](https://github.com/sexyiam/VMPLift) to [CrackerCat/VMPLift](https://github.com/CrackerCat/VMPLift)
+  > map and lift the VM handlers so you can read them in IDA/Ghidra made for vmp 3.8-3.10
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) to [CrackerCat/tls-client](https://github.com/CrackerCat/tls-client)
+  > net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [mwpcheung/gsalogin](https://github.com/mwpcheung/gsalogin) to [CrackerCat/gsalogin](https://github.com/CrackerCat/gsalogin)
+  > iOS/macOS login algorithm gsa
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [r-value/RayInk](https://github.com/r-value/RayInk) to [CrackerCat/RayInk](https://github.com/CrackerCat/RayInk)
+  > Paint full-color diffraction artwork onto standard Blu-ray discs using ordinary user data.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) to [CrackerCat/jailbreaks](https://github.com/CrackerCat/jailbreaks)
+  > LIST OF ALL MY JAILBREAKS
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/bobplugin-hy-translate](https://github.com/Mr-xn/bobplugin-hy-translate)
@@ -23,10 +37,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Templates for use in the Domain Connect Protocol
 
 ### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [orhun/ratspace](https://github.com/orhun/ratspace)
-  > What if your whole desktop was just a terminal?
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree)
+  > git worktree, but copy-on-write on APFS, btrfs and XFS.
 
 
 ---
-*Last updated at 2026-11-30 05:14:03 UTC*
+*Last updated at 2026-11-30 06:29:26 UTC*
 *Historical records are stored in the `archive` directory.*
