@@ -66,6 +66,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [patois](https://github.com/patois) Starred [AveyCole/FM13DS](https://github.com/AveyCole/FM13DS)
   > M-VAVE FM-1 custom firmwares running natively on the 3DS: FM13DS launcher, SLOOP, Hortator, Tonitor,...
 
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [SanderMertens/box](https://github.com/SanderMertens/box)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [pandulapeter/kubriko](https://github.com/pandulapeter/kubriko)
+  > A game engine based on Compose Multiplatform for 2D Android, iOS, Desktop, and Web projects.
+
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🌟 👤 [secretsquirrel](https://github.com/secretsquirrel) Starred [Pankajtanwarbanna/stfu](https://github.com/Pankajtanwarbanna/stfu)
   > stfu
@@ -78,7 +83,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [benoitc/unkernel_beam](https://github.com/benoitc/unkernel_beam)
   > Boot unkernel, Linux compiled to WebAssembly, on erlang_wasm, with a terminal
 
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [ghidra-user-jp/mecha_ghidra](https://github.com/ghidra-user-jp/mecha_ghidra)
+  > GhidraMCP for headless
+
 
 ---
-*Last updated at 2026-11-30 20:11:52 UTC*
+*Last updated at 2026-11-30 21:11:07 UTC*
 *Historical records are stored in the `archive` directory.*
