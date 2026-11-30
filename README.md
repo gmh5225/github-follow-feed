@@ -22,6 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) to [CrackerCat/jailbreaks](https://github.com/CrackerCat/jailbreaks)
   > LIST OF ALL MY JAILBREAKS
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [Arcanum-Sec/SpikeStrip](https://github.com/Arcanum-Sec/SpikeStrip)
+  > Reversible HTML and JavaScript prompt decoys with opaque per-insertion keys.
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/bobplugin-hy-translate](https://github.com/Mr-xn/bobplugin-hy-translate)
   > 腾讯混元翻译 Bob 文本翻译插件，匿名登录、无需 API Key
@@ -49,9 +53,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [hfiref0x](https://github.com/hfiref0x) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
   > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
 
+### [jtriley2p](https://github.com/jtriley2p)
+- 🚀 👤 [jtriley2p](https://github.com/jtriley2p) Made [jtriley2p/design-system-template](https://github.com/jtriley2p/design-system-template) public
+  > Design System Template for Interactive Design & Auto-Generated Libraries
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [threlte/threlte](https://github.com/threlte/threlte)
+  > 3D framework for Svelte
 
 ### [patois](https://github.com/patois)
 - 🌟 👤 [patois](https://github.com/patois) Starred [gage-marshall/psx-bios-decomp](https://github.com/gage-marshall/psx-bios-decomp)
@@ -67,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 17:10:53 UTC*
+*Last updated at 2026-11-30 18:15:17 UTC*
 *Historical records are stored in the `archive` directory.*
