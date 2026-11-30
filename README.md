@@ -36,6 +36,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [hfiref0x](https://github.com/hfiref0x) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
   > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
 
+### [mach-port-t](https://github.com/mach-port-t)
+- 🌟 👤 [mach-port-t](https://github.com/mach-port-t) Starred [emexlab/emexOS](https://github.com/emexlab/emexOS)
+  > emexOS v2 is the better version of emexOS
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
@@ -44,10 +48,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [td512](https://github.com/td512) Forked [Domain-Connect/Templates](https://github.com/Domain-Connect/Templates) to [td512/Templates](https://github.com/td512/Templates)
   > Templates for use in the Domain Connect Protocol
 
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [milankovo/insn-override](https://github.com/milankovo/insn-override)
-
 
 ---
-*Last updated at 2026-11-30 10:13:34 UTC*
+*Last updated at 2026-11-30 11:11:47 UTC*
 *Historical records are stored in the `archive` directory.*
