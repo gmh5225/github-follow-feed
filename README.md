@@ -32,13 +32,33 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
   > Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [googlesky/CVE-2026-138286](https://github.com/googlesky/CVE-2026-138286) to [classic130/CVE-2026-138286](https://github.com/classic130/CVE-2026-138286)
+  > AutoCua up to 0.1.9 Telegram owner authentication bypass (CVE-2026-138286, CVSS 10.0): the bot let t...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [Mafifrizi/ARES](https://github.com/Mafifrizi/ARES) to [classic130/ARES](https://github.com/classic130/ARES)
+  > ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestratio...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [sfewer-r7/CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007) to [classic130/CVE-2026-123007](https://github.com/classic130/CVE-2026-123007)
+  > Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [claroty/opcua-exploit-framework](https://github.com/claroty/opcua-exploit-framework) to [classic130/opcua-exploit-framework](https://github.com/classic130/opcua-exploit-framework)
+  > Advanced OPC-UA framework for vulnerability research & exploitation
+
 ### [hfiref0x](https://github.com/hfiref0x)
 - 🌟 👤 [hfiref0x](https://github.com/hfiref0x) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
   > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
 
+### [ioncodes](https://github.com/ioncodes)
+- 🍴 👤 [ioncodes](https://github.com/ioncodes) Forked [LuaJIT/LuaJIT](https://github.com/LuaJIT/LuaJIT) to [ioncodes/LuaJITastic](https://github.com/ioncodes/LuaJITastic)
+  > Mirror of the LuaJIT git repository
+- 🍴 👤 [ioncodes](https://github.com/ioncodes) Forked [mlua-rs/mlua](https://github.com/mlua-rs/mlua) to [ioncodes/mlua](https://github.com/ioncodes/mlua)
+  > High level Lua 5.5/5.4/5.3/5.2/5.1 (including LuaJIT) and Luau bindings to Rust with async/await sup...
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
+
+### [patois](https://github.com/patois)
+- 🌟 👤 [patois](https://github.com/patois) Starred [gage-marshall/psx-bios-decomp](https://github.com/gage-marshall/psx-bios-decomp)
+  > Matching decompilation of every PlayStation (PS1) BIOS: 25 images built byte-exact from one source t...
 
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🌟 👤 [secretsquirrel](https://github.com/secretsquirrel) Starred [Pankajtanwarbanna/stfu](https://github.com/Pankajtanwarbanna/stfu)
@@ -50,5 +70,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 15:11:50 UTC*
+*Last updated at 2026-11-30 16:13:14 UTC*
 *Historical records are stored in the `archive` directory.*
