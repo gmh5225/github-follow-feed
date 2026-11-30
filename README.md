@@ -7,6 +7,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [rubyattack3r/Zip-BOF](https://github.com/rubyattack3r/Zip-BOF)
   > zip and unzip for Cobalt Strike as native BOFs and BOF-PEs for x86 and x64 Beacons
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [northpolesec/santa](https://github.com/northpolesec/santa)
+  > A binary and file access authorization system for macOS.
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+  > Agent skills
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [K4N3CO/Lab-RATS](https://github.com/K4N3CO/Lab-RATS) to [CrackerCat/Lab-RATS](https://github.com/CrackerCat/Lab-RATS)
@@ -95,5 +99,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-11-30 22:12:43 UTC*
+*Last updated at 2026-11-30 23:10:55 UTC*
 *Historical records are stored in the `archive` directory.*
