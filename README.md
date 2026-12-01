@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xAX](https://github.com/0xAX)
+- 🍴 👤 [0xAX](https://github.com/0xAX) Forked [yakaz/yamerl](https://github.com/yakaz/yamerl) to [travelping/yamerl](https://github.com/travelping/yamerl)
+  > YAML 1.2 and JSON parser in pure Erlang
+
 ### [Calinou](https://github.com/Calinou)
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton)
   > Steam Play for macOS
@@ -145,5 +149,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 10:15:32 UTC*
+*Last updated at 2026-12-01 11:14:33 UTC*
 *Historical records are stored in the `archive` directory.*
