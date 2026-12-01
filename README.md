@@ -148,6 +148,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Minimal zero-dependency preimage effort estimate for unsalted cryptography paper title hashes
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [patrickvane/shfmt](https://github.com/patrickvane/shfmt)
   > A shell formatter (sh/bash/mksh)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Elytro-eth/soul-wallet-contract](https://github.com/Elytro-eth/soul-wallet-contract)
+  > core contract of eip 4337 implementation
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
@@ -162,5 +164,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 19:12:07 UTC*
+*Last updated at 2026-12-01 20:15:58 UTC*
 *Historical records are stored in the `archive` directory.*
