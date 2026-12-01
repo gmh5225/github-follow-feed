@@ -22,6 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [NUL0x4C](https://github.com/NUL0x4C) Starred [gumyr/build123d](https://github.com/gumyr/build123d)
   > A python CAD programming library
 
+### [aeyakovenko](https://github.com/aeyakovenko)
+- 🍴 👤 [aeyakovenko](https://github.com/aeyakovenko) Forked [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) to [aeyakovenko/open-math-agents](https://github.com/aeyakovenko/open-math-agents)
+  > Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research...
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [projectdiscovery/awesome-search-queries](https://github.com/projectdiscovery/awesome-search-queries) to [classic130/awesome-search-queries](https://github.com/classic130/awesome-search-queries)
   > Community curated list of search queries for various products across multiple search engines.
@@ -130,6 +134,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [voyager-so/vork](https://github.com/voyager-so/vork)
   > Headless 3D, VFX, and motion graphics engine for agents
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
+  > Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/formal-math](https://github.com/anthropics/formal-math)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [murbard/hoskison_preimage](https://github.com/murbard/hoskison_preimage)
@@ -147,5 +155,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 17:14:31 UTC*
+*Last updated at 2026-12-01 18:19:19 UTC*
 *Historical records are stored in the `archive` directory.*
