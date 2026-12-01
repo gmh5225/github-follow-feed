@@ -18,6 +18,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [NUL0x4C](https://github.com/NUL0x4C) Starred [gumyr/build123d](https://github.com/gumyr/build123d)
   > A python CAD programming library
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [projectdiscovery/awesome-search-queries](https://github.com/projectdiscovery/awesome-search-queries) to [classic130/awesome-search-queries](https://github.com/classic130/awesome-search-queries)
+  > Community curated list of search queries for various products across multiple search engines.
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [jasonbernier/CVE-2026-123210](https://github.com/jasonbernier/CVE-2026-123210) to [classic130/CVE-2026-123210](https://github.com/classic130/CVE-2026-123210)
+  > Joomla RCE
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [taviso/loadlibrary](https://github.com/taviso/loadlibrary)
   > Porting Windows Dynamic Link Libraries to Linux
@@ -55,7 +61,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jupyterj0nes/masstin](https://github.com/jupyterj0nes/masstin)
   > Lateral movement tracker for anything: Windows, Linux and macOS logs, forensic images (E01, VMDK, VH...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC)
-  > Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, mult...
+  > Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, mult...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [r1k0t3k1/payload-development-lab](https://github.com/r1k0t3k1/payload-development-lab)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
   > Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with...
@@ -138,5 +144,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 13:16:41 UTC*
+*Last updated at 2026-12-01 14:14:56 UTC*
 *Historical records are stored in the `archive` directory.*
