@@ -10,9 +10,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [0xAX](https://github.com/0xAX) Starred [josevalim/lynx](https://github.com/josevalim/lynx)
   > Formally verify Erlang/Elixir programs through embedded LEAN proofs
 
-### [Calinou](https://github.com/Calinou)
-- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton)
-  > Steam Play for macOS
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
+  > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
 
 ### [JoasASantos](https://github.com/JoasASantos)
 - 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
@@ -142,6 +142,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
   > Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
 
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
+  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/formal-math](https://github.com/anthropics/formal-math)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [murbard/hoskison_preimage](https://github.com/murbard/hoskison_preimage)
@@ -164,5 +168,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 20:15:58 UTC*
+*Last updated at 2026-12-01 21:14:16 UTC*
 *Historical records are stored in the `archive` directory.*
