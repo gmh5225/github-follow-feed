@@ -138,10 +138,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [pmndrs/upscaler](https://github.com/pmndrs/upscaler)
   > WebGPU Temporal Upscaling evolved from AMD FS3. With Threejs Nodes!
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
-  > Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
   > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
@@ -168,5 +164,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 21:14:16 UTC*
+*Last updated at 2026-12-01 22:15:16 UTC*
 *Historical records are stored in the `archive` directory.*
