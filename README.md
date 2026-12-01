@@ -28,6 +28,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [VD171/VD-Installer](https://github.com/VD171/VD-Installer) to [CrackerCat/VD-Installer](https://github.com/CrackerCat/VD-Installer)
   > Frictionless root sideload installer, KernelSU/APatch/Magisk WebUI. Single, batch and split APKs (xa...
 
+### [chfast](https://github.com/chfast)
+- 🌟 👤 [chfast](https://github.com/chfast) Starred [misilva73/evm-gasfit](https://github.com/misilva73/evm-gasfit)
+  > A configurable pipeline for proposing EVM gas costs from runtime benchmarks
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [taviso/loadlibrary](https://github.com/taviso/loadlibrary)
   > Porting Windows Dynamic Link Libraries to Linux
@@ -118,6 +122,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
   > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/formal-math](https://github.com/anthropics/formal-math)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [murbard/hoskison_preimage](https://github.com/murbard/hoskison_preimage)
+  > Minimal zero-dependency preimage effort estimate for unsalted cryptography paper title hashes
+
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
   > a small language made by LLMs to help LLMs resist LLMs
@@ -128,5 +137,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 08:20:54 UTC*
+*Last updated at 2026-12-01 09:18:04 UTC*
 *Historical records are stored in the `archive` directory.*
