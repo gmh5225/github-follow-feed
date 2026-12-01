@@ -102,6 +102,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Build, run and test SwiftUI iPhone apps on Windows, on your real iPhone, with no Mac. Works with Cla...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Dadon-11/SwiftWin-Studio](https://github.com/Dadon-11/SwiftWin-Studio)
   > Build, run and test SwiftUI iPhone apps on Windows, on your real iPhone, with no Mac. Works with Cla...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Gh0xE9/NextAssets](https://github.com/Gh0xE9/NextAssets)
+  > A next-generation AI distributed asset scanning platform that integrates API analysis, sensitive inf...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [andrd3v/CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915) to [killvxk/CVE-2026-113915](https://github.com/killvxk/CVE-2026-113915)
+  > TOCTOU race in mediaanalysisd to exfiltrate iOS Photo Library
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [andrd3v/CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915)
+  > TOCTOU race in mediaanalysisd to exfiltrate iOS Photo Library
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [limin112/min-skill](https://github.com/limin112/min-skill)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
+  > Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) to [killvxk/CloakBrowser](https://github.com/killvxk/CloakBrowser)
+  > Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le...
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
+  > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
@@ -113,5 +128,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 07:21:39 UTC*
+*Last updated at 2026-12-01 08:20:54 UTC*
 *Historical records are stored in the `archive` directory.*
