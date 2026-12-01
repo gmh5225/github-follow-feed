@@ -12,29 +12,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton)
   > Steam Play for macOS
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tiann/art-darwin](https://github.com/tiann/art-darwin) to [CrackerCat/art-darwin](https://github.com/CrackerCat/art-darwin)
-  > Android Runtime on macOS / iOS
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) to [CrackerCat/fast-decomp](https://github.com/CrackerCat/fast-decomp)
-  > Ultrafast x86-64 decompiler
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [wjlin0/riverPass](https://github.com/wjlin0/riverPass) to [CrackerCat/riverPass](https://github.com/CrackerCat/riverPass)
-  > riverPass 是一个用Go编写的瑞数WAF绕过工具。它利用了WebSocket协议，将请求发送的自身浏览器中，从而绕过了瑞数WAF的检测。
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [mcxiaochenn/TeeForge-CD](https://github.com/mcxiaochenn/TeeForge-CD) to [CrackerCat/TeeForge-CD](https://github.com/CrackerCat/TeeForge-CD)
-  > Android TEE 隐藏环境一体化工具模块（KernelSU / Magisk）
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [RRR3d/DarkSword](https://github.com/RRR3d/DarkSword) to [CrackerCat/DarkSword](https://github.com/CrackerCat/DarkSword)
-  > DarkSword iOS Exploit Chain -- Deep Technical Analysis
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dreadnode/scopejudge](https://github.com/dreadnode/scopejudge) to [CrackerCat/scopejudge](https://github.com/CrackerCat/scopejudge)
-  > Dataset and code for reproducing ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [autozw/qemu-HyperOS](https://github.com/autozw/qemu-HyperOS) to [CrackerCat/qemu-HyperOS](https://github.com/CrackerCat/qemu-HyperOS)
-  > HyperOS 3 / Android 16 ARM64 ROM 的 QEMU 适配实验：问题分析、源码补丁、VNC/ADB/QtScrcpy 工具与复现说明；不含镜像
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) to [CrackerCat/Reims-Go](https://github.com/CrackerCat/Reims-Go)
-  > Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [VD171/VD-Installer](https://github.com/VD171/VD-Installer) to [CrackerCat/VD-Installer](https://github.com/CrackerCat/VD-Installer)
-  > Frictionless root sideload installer, KernelSU/APatch/Magisk WebUI. Single, batch and split APKs (xa...
-
-### [chfast](https://github.com/chfast)
-- 🌟 👤 [chfast](https://github.com/chfast) Starred [misilva73/evm-gasfit](https://github.com/misilva73/evm-gasfit)
-  > A configurable pipeline for proposing EVM gas costs from runtime benchmarks
+### [NUL0x4C](https://github.com/NUL0x4C)
+- 🌟 👤 [NUL0x4C](https://github.com/NUL0x4C) Starred [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
+  > Design physical products with AI
+- 🌟 👤 [NUL0x4C](https://github.com/NUL0x4C) Starred [gumyr/build123d](https://github.com/gumyr/build123d)
+  > A python CAD programming library
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [taviso/loadlibrary](https://github.com/taviso/loadlibrary)
@@ -45,6 +27,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [holly-hacker](https://github.com/holly-hacker)
 - 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [jul-sh/iosevka-charon](https://github.com/jul-sh/iosevka-charon)
   > Iosevka Charon is a quasi-proportional font excellent for technical writing and dense UI. Iosevka Ch...
+
+### [hypervisor](https://github.com/hypervisor)
+- 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [mrnugget/birdcage](https://github.com/mrnugget/birdcage)
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sfewer-r7/CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007)
@@ -138,6 +123,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/formal-math](https://github.com/anthropics/formal-math)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [murbard/hoskison_preimage](https://github.com/murbard/hoskison_preimage)
   > Minimal zero-dependency preimage effort estimate for unsalted cryptography paper title hashes
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [patrickvane/shfmt](https://github.com/patrickvane/shfmt)
+  > A shell formatter (sh/bash/mksh)
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
@@ -149,5 +136,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 11:14:33 UTC*
+*Last updated at 2026-12-01 12:23:30 UTC*
 *Historical records are stored in the `archive` directory.*
