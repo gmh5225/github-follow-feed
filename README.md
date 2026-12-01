@@ -14,11 +14,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sfewer-r7/CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007)
+  > Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay)
+  > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [killvxk/PerPay](https://github.com/killvxk/PerPay)
+  > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
+
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
+  > a small language made by LLMs to help LLMs resist LLMs
+
 ### [xiaoweiChen](https://github.com/xiaoweiChen)
 - 🌟 👤 [xiaoweiChen](https://github.com/xiaoweiChen) Starred [iam567/rich4-renew-app](https://github.com/iam567/rich4-renew-app)
   > 大富翁4 重制版 App 源码（Vite + TypeScript + Capacitor iOS）
 
 
 ---
-*Last updated at 2026-12-01 04:18:07 UTC*
+*Last updated at 2026-12-01 05:16:18 UTC*
 *Historical records are stored in the `archive` directory.*
