@@ -12,6 +12,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton)
   > Steam Play for macOS
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
+  > Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 f...
+
 ### [NUL0x4C](https://github.com/NUL0x4C)
 - 🌟 👤 [NUL0x4C](https://github.com/NUL0x4C) Starred [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
   > Design physical products with AI
@@ -23,6 +27,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Community curated list of search queries for various products across multiple search engines.
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [jasonbernier/CVE-2026-123210](https://github.com/jasonbernier/CVE-2026-123210) to [classic130/CVE-2026-123210](https://github.com/classic130/CVE-2026-123210)
   > Joomla RCE
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [googlesky/CVE-2026-120437](https://github.com/googlesky/CVE-2026-120437) to [classic130/CVE-2026-120437](https://github.com/classic130/CVE-2026-120437)
+  > Netpbm before 11.02.30 tgatoppm colormap out-of-bounds read (CVE-2026-120437, CVSS 6.9): mapped pixe...
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [taviso/loadlibrary](https://github.com/taviso/loadlibrary)
@@ -144,5 +150,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 14:14:56 UTC*
+*Last updated at 2026-12-01 15:14:56 UTC*
 *Historical records are stored in the `archive` directory.*
