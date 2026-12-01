@@ -38,6 +38,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
   > Ultrafast x86-64 decompiler
 
+### [holly-hacker](https://github.com/holly-hacker)
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [jul-sh/iosevka-charon](https://github.com/jul-sh/iosevka-charon)
+  > Iosevka Charon is a quasi-proportional font excellent for technical writing and dense UI. Iosevka Ch...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sfewer-r7/CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007)
   > Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.
@@ -122,6 +126,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
   > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [voyager-so/vork](https://github.com/voyager-so/vork)
+  > Headless 3D, VFX, and motion graphics engine for agents
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/formal-math](https://github.com/anthropics/formal-math)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [murbard/hoskison_preimage](https://github.com/murbard/hoskison_preimage)
@@ -137,5 +145,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 09:18:04 UTC*
+*Last updated at 2026-12-01 10:15:32 UTC*
 *Historical records are stored in the `archive` directory.*
