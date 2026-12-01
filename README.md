@@ -114,6 +114,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
   > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+  > Agent skills
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [voyager-so/vork](https://github.com/voyager-so/vork)
@@ -136,5 +138,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 12:23:30 UTC*
+*Last updated at 2026-12-01 13:16:41 UTC*
 *Historical records are stored in the `archive` directory.*
