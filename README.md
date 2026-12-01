@@ -40,9 +40,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [jul-sh/iosevka-charon](https://github.com/jul-sh/iosevka-charon)
   > Iosevka Charon is a quasi-proportional font excellent for technical writing and dense UI. Iosevka Ch...
 
-### [hypervisor](https://github.com/hypervisor)
-- 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [mrnugget/birdcage](https://github.com/mrnugget/birdcage)
-
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sfewer-r7/CVE-2026-123007](https://github.com/sfewer-r7/CVE-2026-123007)
   > Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGINX HTTP/2.
@@ -150,5 +147,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 15:14:56 UTC*
+*Last updated at 2026-12-01 16:17:19 UTC*
 *Historical records are stored in the `archive` directory.*
