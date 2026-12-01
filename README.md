@@ -21,6 +21,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [killvxk/PerPay](https://github.com/killvxk/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [briskets/CVE-2026-126187-poc](https://github.com/briskets/CVE-2026-126187-poc)
+  > CVE-2026-126187 Unauthenticated RCE in React Server Components - PoC and Docker lab for GHSA-xqc2-xf...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [edwardwc/ferrule-os](https://github.com/edwardwc/ferrule-os)
+  > Minimal capability-oriented x86-64 Rust microkernel with Ring 3 zero-copy DAG networking, lock-free ...
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
@@ -32,5 +36,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-01 05:16:18 UTC*
+*Last updated at 2026-12-01 06:28:26 UTC*
 *Historical records are stored in the `archive` directory.*
