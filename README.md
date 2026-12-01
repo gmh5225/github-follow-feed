@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [0xAX](https://github.com/0xAX)
 - 🍴 👤 [0xAX](https://github.com/0xAX) Forked [yakaz/yamerl](https://github.com/yakaz/yamerl) to [travelping/yamerl](https://github.com/travelping/yamerl)
   > YAML 1.2 and JSON parser in pure Erlang
+- 🌟 👤 [0xAX](https://github.com/0xAX) Starred [josevalim/lynx](https://github.com/josevalim/lynx)
+  > Formally verify Erlang/Elixir programs through embedded LEAN proofs
 
 ### [Calinou](https://github.com/Calinou)
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton)
@@ -133,6 +135,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [voyager-so/vork](https://github.com/voyager-so/vork)
   > Headless 3D, VFX, and motion graphics engine for agents
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [pmndrs/upscaler](https://github.com/pmndrs/upscaler)
+  > WebGPU Temporal Upscaling evolved from AMD FS3. With Threejs Nodes!
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
@@ -149,11 +153,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [graydon/millipede](https://github.com/graydon/millipede)
   > a small language made by LLMs to help LLMs resist LLMs
 
+### [praydog](https://github.com/praydog)
+- 🌟 👤 [praydog](https://github.com/praydog) Starred [AnirudhhRamesh/CounterStrike-Dataset](https://github.com/AnirudhhRamesh/CounterStrike-Dataset)
+
 ### [xiaoweiChen](https://github.com/xiaoweiChen)
 - 🌟 👤 [xiaoweiChen](https://github.com/xiaoweiChen) Starred [iam567/rich4-renew-app](https://github.com/iam567/rich4-renew-app)
   > 大富翁4 重制版 App 源码（Vite + TypeScript + Capacitor iOS）
 
 
 ---
-*Last updated at 2026-12-01 18:19:19 UTC*
+*Last updated at 2026-12-01 19:12:07 UTC*
 *Historical records are stored in the `archive` directory.*
