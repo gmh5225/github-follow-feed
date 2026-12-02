@@ -89,11 +89,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in R...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [wavey0x/gist](https://github.com/wavey0x/gist)
+
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
   > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
 
 
 ---
-*Last updated at 2026-12-02 20:15:48 UTC*
+*Last updated at 2026-12-02 21:15:14 UTC*
 *Historical records are stored in the `archive` directory.*
