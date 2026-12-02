@@ -17,8 +17,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
   > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [alesha-pro/Strata](https://github.com/alesha-pro/Strata)
+  > Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [j-geuter/Jeff](https://github.com/j-geuter/Jeff)
+  > Repository for serving models from the Jeff family
 
 
 ---
-*Last updated at 2026-12-02 01:24:07 UTC*
+*Last updated at 2026-12-02 02:21:51 UTC*
 *Historical records are stored in the `archive` directory.*
