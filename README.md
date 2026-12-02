@@ -46,13 +46,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)
   > Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/sleigh](https://github.com/wazabin/sleigh)
+  > SLEIGH processor specification parser and instruction decoder
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/pcode](https://github.com/wazabin/pcode)
+  > Shared p-code vocabulary, source-shaped AST, operators, and diagnostics
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/qcode](https://github.com/wazabin/qcode)
+  > Typed SSA-style p-code IR for binary analysis, modelled after Ghidra's p-code
+
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HimitsuShell/HimitsuObfuscator](https://github.com/HimitsuShell/HimitsuObfuscator)
-  > a gpl-free, whitelist-driven c/c++ obfuscator with llvm 17
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Karib0u/binfera](https://github.com/Karib0u/binfera)
-  > Drop any binary, get decompiled C, ATT&CK capabilities, code-origin attribution, and binary diffs in...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)
+  > Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSe...
 
 
 ---
-*Last updated at 2026-12-02 11:15:21 UTC*
+*Last updated at 2026-12-02 12:22:57 UTC*
 *Historical records are stored in the `archive` directory.*
