@@ -63,6 +63,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [k872351/xedr](https://github.com/k872351/xedr)
   > 一款轻小型,edr
 
+### [mlabonne](https://github.com/mlabonne)
+- 🌟 👤 [mlabonne](https://github.com/mlabonne) Starred [Liquid4All/audio-fc](https://github.com/Liquid4All/audio-fc)
+  > AudioFC: Evaluating function calling from speech
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/sleigh](https://github.com/wazabin/sleigh)
   > SLEIGH processor specification parser and instruction decoder
@@ -91,5 +95,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 17:13:09 UTC*
+*Last updated at 2026-12-02 18:19:56 UTC*
 *Historical records are stored in the `archive` directory.*
