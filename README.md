@@ -40,6 +40,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [relatedb/relate](https://github.com/relatedb/relate)
   > An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or trans...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format)
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
@@ -51,7 +52,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [poseljacob/agentic-video-editor](https://github.com/poseljacob/agentic-video-editor)
   > AI-powered video editor that turns raw footage and a creative brief into a polished ad using an ense...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [chrissotraidis/bluewake](https://github.com/chrissotraidis/bluewake)
-  > The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android.
+  > The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CyberLifeYT/mw2-crossplay](https://github.com/CyberLifeYT/mw2-crossplay)
   > MW2 (2009) Xbox 360 recompiled natively for PC (Windows/Linux) + Android (ARM64), with working local...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [PaulCombal/mw2-recompiled](https://github.com/PaulCombal/mw2-recompiled)
@@ -71,5 +72,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 07:21:18 UTC*
+*Last updated at 2026-12-02 08:20:01 UTC*
 *Historical records are stored in the `archive` directory.*
