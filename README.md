@@ -33,6 +33,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ajkhoury](https://github.com/ajkhoury) Starred [m417z/winbindex](https://github.com/m417z/winbindex)
   > An index of Windows binaries, including download links for executables such as exe, dll and sys file...
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+  > AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - th...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+  > AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [relatedb/relate](https://github.com/relatedb/relate)
+  > An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or trans...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
   > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
@@ -63,5 +71,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 06:26:34 UTC*
+*Last updated at 2026-12-02 07:21:18 UTC*
 *Historical records are stored in the `archive` directory.*
