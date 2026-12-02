@@ -46,7 +46,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)
   > Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HimitsuShell/HimitsuObfuscator](https://github.com/HimitsuShell/HimitsuObfuscator)
+  > a gpl-free, whitelist-driven c/c++ obfuscator with llvm 17
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Karib0u/binfera](https://github.com/Karib0u/binfera)
+  > Drop any binary, get decompiled C, ATT&CK capabilities, code-origin attribution, and binary diffs in...
+
 
 ---
-*Last updated at 2026-12-02 10:15:07 UTC*
+*Last updated at 2026-12-02 11:15:21 UTC*
 *Historical records are stored in the `archive` directory.*
