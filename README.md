@@ -8,6 +8,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77)
   > A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decom...
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mupq/pqm4](https://github.com/mupq/pqm4)
+  > Post-quantum crypto library for the ARM Cortex-M4
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mjosaarinen/tiny_sha3](https://github.com/mjosaarinen/tiny_sha3)
+  > Very small, readable implementation of the SHA3 hash function.
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pq-crystals/kyber](https://github.com/pq-crystals/kyber)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pq-code-package/mlkem-native](https://github.com/pq-code-package/mlkem-native)
+  > Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3kh0/portal-2](https://github.com/3kh0/portal-2) to [CrackerCat/portal-2](https://github.com/CrackerCat/portal-2)
   > The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and othe...
@@ -42,12 +51,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-  > AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - th...
+  > The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouT...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
   > AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [relatedb/relate](https://github.com/relatedb/relate)
   > An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or trans...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+  > Open-source Grok Bot alternative with a virtual machine that bots can use
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
@@ -95,5 +106,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 22:14:37 UTC*
+*Last updated at 2026-12-02 23:14:45 UTC*
 *Historical records are stored in the `archive` directory.*
