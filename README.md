@@ -67,7 +67,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)
   > Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSe...
 
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
+  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
+
 
 ---
-*Last updated at 2026-12-02 13:15:30 UTC*
+*Last updated at 2026-12-02 14:16:27 UTC*
 *Historical records are stored in the `archive` directory.*
