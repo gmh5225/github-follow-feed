@@ -27,6 +27,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LazyBonesLZY/rkp-v1-oracle](https://github.com/LazyBonesLZY/rkp-v1-oracle) to [CrackerCat/rkp-v1-oracle](https://github.com/CrackerCat/rkp-v1-oracle)
   > On-device Google keybox provisioner for V1-only Qualcomm KeyMint firmware (PureSoft HBK=0 signing or...
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [pashov/ai-web3-security](https://github.com/pashov/ai-web3-security)
+
 ### [ajkhoury](https://github.com/ajkhoury)
 - 🌟 👤 [ajkhoury](https://github.com/ajkhoury) Starred [tpm2-software/tpm2-tss](https://github.com/tpm2-software/tpm2-tss)
   > OSS implementation of the TCG TPM2 Software Stack (TSS2)
@@ -42,9 +45,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or trans...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [open-knowledge-format/open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format)
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
+  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
+
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [toyxyz/toyxyz_RGBMocap](https://github.com/toyxyz/toyxyz_RGBMocap)
   > Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [ruvnet/RuView](https://github.com/ruvnet/RuView)
+  > π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, an...
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/sleigh](https://github.com/wazabin/sleigh)
@@ -60,5 +69,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 12:22:57 UTC*
+*Last updated at 2026-12-02 13:15:30 UTC*
 *Historical records are stored in the `archive` directory.*
