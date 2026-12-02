@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Calinou](https://github.com/Calinou)
+- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77)
+  > A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decom...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3kh0/portal-2](https://github.com/3kh0/portal-2) to [CrackerCat/portal-2](https://github.com/CrackerCat/portal-2)
   > The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and othe...
@@ -55,6 +59,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [ruvnet/RuView](https://github.com/ruvnet/RuView)
   > π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, an...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [k872351/xedr](https://github.com/k872351/xedr)
+  > 一款轻小型,edr
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/sleigh](https://github.com/wazabin/sleigh)
   > SLEIGH processor specification parser and instruction decoder
@@ -66,6 +74,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)
   > Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSe...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [agiresearch/ASB](https://github.com/agiresearch/ASB)
+  > Agent Security Bench (ASB)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [uiuc-kang-lab/InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo)
+  > A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [xhOwenMa/AutoDojo](https://github.com/xhOwenMa/AutoDojo)
+  > Code for "AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents"
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SaFo-Lab/AgentDyn](https://github.com/SaFo-Lab/AgentDyn)
+  > The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in R...
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
@@ -73,5 +90,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 15:13:52 UTC*
+*Last updated at 2026-12-02 16:17:17 UTC*
 *Historical records are stored in the `archive` directory.*
