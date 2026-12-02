@@ -83,6 +83,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Code for "AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents"
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SaFo-Lab/AgentDyn](https://github.com/SaFo-Lab/AgentDyn)
   > The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in R...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
@@ -90,5 +91,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-02 16:17:17 UTC*
+*Last updated at 2026-12-02 17:13:09 UTC*
 *Historical records are stored in the `archive` directory.*
