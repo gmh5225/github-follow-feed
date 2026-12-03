@@ -47,6 +47,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/exl3-fast-quant](https://github.com/MiaAI-Lab/exl3-fast-quant)
   > Bit-exact CUDA & Python speedups for ExLlamaV3 (EXL3) quantization (1.8x-2.5x faster, zero quality r...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io)
+  > Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budg...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+  > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
@@ -78,5 +82,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 19:12:02 UTC*
+*Last updated at 2026-12-03 20:13:46 UTC*
 *Historical records are stored in the `archive` directory.*
