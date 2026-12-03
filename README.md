@@ -16,6 +16,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [drak3hft7/Cheat-Sheet---Active-Directory](https://github.com/drak3hft7/Cheat-Sheet---Active-Directory) to [classic130/Cheat-Sheet---Active-Directory](https://github.com/classic130/Cheat-Sheet---Active-Directory)
   > This cheat sheet outlines common enumeration and attack methods for Windows Active Directory using P...
 
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [ATRAPSLLC/analyssa](https://github.com/ATRAPSLLC/analyssa)
+  > Target-agnostic SSA IR, analyses, and optimization pipeline
+
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [neumovelab/diffneusim](https://github.com/neumovelab/diffneusim)
 
@@ -53,11 +57,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MichaelDipperstein/huffman](https://github.com/MichaelDipperstein/huffman)
   > huffman: An ANSI C implementation of Huffman coding
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [SequentAI/sbpf-hol](https://github.com/SequentAI/sbpf-hol)
+  > Executable sBPF instruction-set semantics in HOL4
+
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
   > One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flas...
 
 
 ---
-*Last updated at 2026-12-03 15:15:03 UTC*
+*Last updated at 2026-12-03 16:17:32 UTC*
 *Historical records are stored in the `archive` directory.*
