@@ -51,6 +51,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budg...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
   > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [doveide/dove](https://github.com/doveide/dove)
+  > The code editor with an agent team built in. Native, written in Rust, free and open source.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
@@ -82,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 20:13:46 UTC*
+*Last updated at 2026-12-03 21:12:37 UTC*
 *Historical records are stored in the `archive` directory.*
