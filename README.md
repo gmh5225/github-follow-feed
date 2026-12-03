@@ -4,6 +4,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [valeria-org/architectura](https://github.com/valeria-org/architectura) to [CrackerCat/architectura](https://github.com/CrackerCat/architectura)
+  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn) to [CrackerCat/OutsideIn](https://github.com/CrackerCat/OutsideIn)
+  > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [opastorello/hcaptcha-keys](https://github.com/opastorello/hcaptcha-keys) to [CrackerCat/hcaptcha-keys](https://github.com/CrackerCat/hcaptcha-keys)
+  > Auto-updating, independently-extracted & verified hCaptcha AES-256 keys (hsw + hsj), refreshed hourl...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) to [CrackerCat/nvdriver](https://github.com/CrackerCat/nvdriver)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) to [CrackerCat/agent-sandbox](https://github.com/CrackerCat/agent-sandbox)
+  > agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use case...
+
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [scenario-labs/skills](https://github.com/scenario-labs/skills) to [classic130/skills](https://github.com/classic130/skills)
   > Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right mode...
@@ -40,5 +55,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 05:15:40 UTC*
+*Last updated at 2026-12-03 06:27:23 UTC*
 *Historical records are stored in the `archive` directory.*
