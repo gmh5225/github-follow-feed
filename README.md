@@ -30,13 +30,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Unlocking _everything_ on the CPU with DRAM scrambling
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [ivancabrera02/AdminToSystem-HTTP.sys](https://github.com/ivancabrera02/AdminToSystem-HTTP.sys) to [killvxk/AdminToSystem-HTTP.sys](https://github.com/killvxk/AdminToSystem-HTTP.sys)
 
+### [manasij7479](https://github.com/manasij7479)
+- 🌟 👤 [manasij7479](https://github.com/manasij7479) Starred [FedericoBruzzone/papers-on-compiler-optimizations](https://github.com/FedericoBruzzone/papers-on-compiler-optimizations)
+  > A chronologically sorted list of influential papers on compiler optimization, from the seminal works...
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🚀 👤 [mgeeky](https://github.com/mgeeky) Made [outflanknl/msi-tradecraft](https://github.com/outflanknl/msi-tradecraft) public
   > MSI materials accompanying Fortra's December 2026 giveaway training
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [HackingLZ/roulette](https://github.com/HackingLZ/roulette)
+  > Proof-of-concept Python CLI for inventorying Windows components, prioritizing security research, and...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/exl3-fast-quant](https://github.com/MiaAI-Lab/exl3-fast-quant)
+  > Bit-exact CUDA & Python speedups for ExLlamaV3 (EXL3) quantization (1.8x-2.5x faster, zero quality r...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
@@ -60,6 +70,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [SequentAI/sbpf-hol](https://github.com/SequentAI/sbpf-hol)
   > Executable sBPF instruction-set semantics in HOL4
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [alloy-rs/evm2](https://github.com/alloy-rs/evm2)
 
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
@@ -67,5 +78,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 18:16:38 UTC*
+*Last updated at 2026-12-03 19:12:02 UTC*
 *Historical records are stored in the `archive` directory.*
