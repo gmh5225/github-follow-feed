@@ -53,11 +53,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
   > One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flas...
 
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [EEEEhex/main-identify](https://github.com/EEEEhex/main-identify)
-  > A ida plugin for locating the `main` entry point in C, Go, and Rust programs.
-
 
 ---
-*Last updated at 2026-12-03 13:15:26 UTC*
+*Last updated at 2026-12-03 14:15:55 UTC*
 *Historical records are stored in the `archive` directory.*
