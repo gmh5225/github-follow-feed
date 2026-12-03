@@ -13,6 +13,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Windows 11 24x7 GPU Hardware-DRM (HW_PROTECTED) + High-IL UIPI Anti-Screen-Capture & Anti-Recording ...
 - 🌟 👤 [54](https://github.com/54) Starred [mimoo/awesome-ai-security-engineer](https://github.com/mimoo/awesome-ai-security-engineer)
 
+### [CalebFenton](https://github.com/CalebFenton)
+- 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)
+  > Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / ...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
@@ -66,6 +70,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Zero-copy multi-agent LLM KV-cache serving on Apple Silicon Unified Memory
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
   > Hindsight: Agent Memory That Learns
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [adybag14-cyber/Abliteration](https://github.com/adybag14-cyber/Abliteration)
+  > The most complete abliteration handbook on the internet: every method, setup, bleeding-edge techniqu...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [andyrdt/refusal_direction](https://github.com/andyrdt/refusal_direction)
+  > Code and results accompanying the paper "Refusal in Language Models Is Mediated by a Single Directio...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/Ablagent](https://github.com/Blackfrost-AI/Ablagent)
+  > Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [YuanBoXie/DeepRefusal](https://github.com/YuanBoXie/DeepRefusal)
+  > [EMNLP2025 Findings] Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilisticall...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
@@ -101,5 +113,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 22:13:29 UTC*
+*Last updated at 2026-12-03 23:14:58 UTC*
 *Historical records are stored in the `archive` directory.*
