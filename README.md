@@ -61,7 +61,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MichaelDipperstein/huffman](https://github.com/MichaelDipperstein/huffman)
   > huffman: An ANSI C implementation of Huffman coding
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
+  > One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flas...
+
 
 ---
-*Last updated at 2026-12-03 08:20:18 UTC*
+*Last updated at 2026-12-03 09:16:57 UTC*
 *Historical records are stored in the `archive` directory.*
