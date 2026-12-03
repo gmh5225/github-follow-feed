@@ -22,6 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xoreaxeaxeax/skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts)
   > Unlocking _everything_ on the CPU with DRAM scrambling
 
+### [mgeeky](https://github.com/mgeeky)
+- 🚀 👤 [mgeeky](https://github.com/mgeeky) Made [outflanknl/msi-tradecraft](https://github.com/outflanknl/msi-tradecraft) public
+  > MSI materials accompanying Fortra's December 2026 giveaway training
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
@@ -55,5 +59,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 11:14:59 UTC*
+*Last updated at 2026-12-03 12:23:11 UTC*
 *Historical records are stored in the `archive` directory.*
