@@ -16,6 +16,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xoreaxeaxeax/skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts)
   > Unlocking _everything_ on the CPU with DRAM scrambling
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [valeria-org/taroo](https://github.com/valeria-org/taroo)
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
   > Mimic Function Code and Grammars
@@ -30,8 +33,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
 - 🍴 👤 [odzhan](https://github.com/odzhan) Forked [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine) to [odzhan/voynich-crypto-engine](https://github.com/odzhan/voynich-crypto-engine)
   > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nayuki/Reference-arithmetic-coding](https://github.com/nayuki/Reference-arithmetic-coding)
+  > Clear implementation of arithmetic coding for educational purposes in Java, Python, C++.
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MichaelDipperstein/huffman](https://github.com/MichaelDipperstein/huffman)
+  > huffman: An ANSI C implementation of Huffman coding
 
 
 ---
-*Last updated at 2026-12-03 04:17:22 UTC*
+*Last updated at 2026-12-03 05:15:40 UTC*
 *Historical records are stored in the `archive` directory.*
