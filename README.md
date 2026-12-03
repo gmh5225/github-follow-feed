@@ -4,6 +4,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [54](https://github.com/54)
+- 🌟 👤 [54](https://github.com/54) Starred [YusefSyed/tool-effect-bench](https://github.com/YusefSyed/tool-effect-bench)
+  > Inspect benchmark that scores prompt injection on tool-using LLM agents from a sandbox's database st...
+- 🌟 👤 [54](https://github.com/54) Starred [immu4989/dspy-security-bench](https://github.com/immu4989/dspy-security-bench)
+  > Open, privacy-bounded assurance for AI agents: containment provenance, identity passports, authoriza...
+- 🌟 👤 [54](https://github.com/54) Starred [verg-fe/AegisBlackout](https://github.com/verg-fe/AegisBlackout)
+  > Windows 11 24x7 GPU Hardware-DRM (HW_PROTECTED) + High-IL UIPI Anti-Screen-Capture & Anti-Recording ...
+- 🌟 👤 [54](https://github.com/54) Starred [mimoo/awesome-ai-security-engineer](https://github.com/mimoo/awesome-ai-security-engineer)
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
@@ -53,6 +62,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [doveide/dove](https://github.com/doveide/dove)
   > The code editor with an agent team built in. Native, written in Rust, free and open source.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [v-code01/phantom](https://github.com/v-code01/phantom)
+  > Zero-copy multi-agent LLM KV-cache serving on Apple Silicon Unified Memory
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+  > Hindsight: Agent Memory That Learns
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
@@ -82,7 +95,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
   > One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flas...
 
+### [tklengyel](https://github.com/tklengyel)
+- 🌟 👤 [tklengyel](https://github.com/tklengyel) Starred [morluto/rea](https://github.com/morluto/rea)
+  > Reverse engineer anything with agents, from app behavior down to native binaries.
+
 
 ---
-*Last updated at 2026-12-03 21:12:37 UTC*
+*Last updated at 2026-12-03 22:13:29 UTC*
 *Historical records are stored in the `archive` directory.*
