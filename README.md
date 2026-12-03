@@ -16,11 +16,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [drak3hft7/Cheat-Sheet---Active-Directory](https://github.com/drak3hft7/Cheat-Sheet---Active-Directory) to [classic130/Cheat-Sheet---Active-Directory](https://github.com/classic130/Cheat-Sheet---Active-Directory)
   > This cheat sheet outlines common enumeration and attack methods for Windows Active Directory using P...
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [neumovelab/diffneusim](https://github.com/neumovelab/diffneusim)
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [maddiedreese/shard](https://github.com/maddiedreese/shard)
   > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xoreaxeaxeax/skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts)
   > Unlocking _everything_ on the CPU with DRAM scrambling
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [ivancabrera02/AdminToSystem-HTTP.sys](https://github.com/ivancabrera02/AdminToSystem-HTTP.sys) to [killvxk/AdminToSystem-HTTP.sys](https://github.com/killvxk/AdminToSystem-HTTP.sys)
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🚀 👤 [mgeeky](https://github.com/mgeeky) Made [outflanknl/msi-tradecraft](https://github.com/outflanknl/msi-tradecraft) public
@@ -55,5 +59,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 14:15:55 UTC*
+*Last updated at 2026-12-03 15:15:03 UTC*
 *Historical records are stored in the `archive` directory.*
