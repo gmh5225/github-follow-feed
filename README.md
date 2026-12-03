@@ -4,17 +4,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [valeria-org/architectura](https://github.com/valeria-org/architectura) to [CrackerCat/architectura](https://github.com/CrackerCat/architectura)
-  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn) to [CrackerCat/OutsideIn](https://github.com/CrackerCat/OutsideIn)
-  > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [opastorello/hcaptcha-keys](https://github.com/opastorello/hcaptcha-keys) to [CrackerCat/hcaptcha-keys](https://github.com/CrackerCat/hcaptcha-keys)
-  > Auto-updating, independently-extracted & verified hCaptcha AES-256 keys (hsw + hsj), refreshed hourl...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) to [CrackerCat/nvdriver](https://github.com/CrackerCat/nvdriver)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) to [CrackerCat/agent-sandbox](https://github.com/CrackerCat/agent-sandbox)
-  > agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use case...
-
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
@@ -24,16 +13,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right mode...
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [finktheartist/aura-clash-ui](https://github.com/finktheartist/aura-clash-ui) to [classic130/aura-clash-ui](https://github.com/classic130/aura-clash-ui)
   > Twelve web controls with real-time anime fighting-game effects. Drop-in custom elements, WebGL2, no ...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [drak3hft7/Cheat-Sheet---Active-Directory](https://github.com/drak3hft7/Cheat-Sheet---Active-Directory) to [classic130/Cheat-Sheet---Active-Directory](https://github.com/classic130/Cheat-Sheet---Active-Directory)
+  > This cheat sheet outlines common enumeration and attack methods for Windows Active Directory using P...
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [maddiedreese/shard](https://github.com/maddiedreese/shard)
   > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xoreaxeaxeax/skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts)
   > Unlocking _everything_ on the CPU with DRAM scrambling
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [valeria-org/architectura](https://github.com/valeria-org/architectura)
-  > Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
@@ -62,7 +49,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [soniciso1/CivSwitchFS-kaiHEN-Safe-Edition](https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition)
   > One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flas...
 
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [EEEEhex/main-identify](https://github.com/EEEEhex/main-identify)
+  > A ida plugin for locating the `main` entry point in C, Go, and Rust programs.
+
 
 ---
-*Last updated at 2026-12-03 10:15:08 UTC*
+*Last updated at 2026-12-03 11:14:59 UTC*
 *Historical records are stored in the `archive` directory.*
