@@ -39,9 +39,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [valeria-org/taroo](https://github.com/valeria-org/taroo)
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
   > Mimic Function Code and Grammars
@@ -67,5 +64,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-03 09:16:57 UTC*
+*Last updated at 2026-12-03 10:15:08 UTC*
 *Historical records are stored in the `archive` directory.*
