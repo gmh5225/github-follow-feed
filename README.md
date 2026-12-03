@@ -22,7 +22,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [YusefSyed/tool-effect-bench](https://github.com/YusefSyed/tool-effect-bench)
   > Inspect benchmark that scores prompt injection on tool-using LLM agents from a sandbox's database st...
 
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pwayner/mimic](https://github.com/pwayner/mimic)
+  > Mimic Function Code and Grammars
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [RemiRosenthal/TextStegano](https://github.com/RemiRosenthal/TextStegano)
+  > Basic text and linguistic steganography algorithms.
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ab300819/applied-cryptography](https://github.com/ab300819/applied-cryptography)
+  > Applied Cryptography: Protocols, Algorithms, and Source Code in C
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [poseidon-research/stego-bench-open](https://github.com/poseidon-research/stego-bench-open)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [rebrandsoftware/reverseHuffman](https://github.com/rebrandsoftware/reverseHuffman)
+  > decode huffman encoded text, given a key
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine)
+  > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
+- 🍴 👤 [odzhan](https://github.com/odzhan) Forked [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine) to [odzhan/voynich-crypto-engine](https://github.com/odzhan/voynich-crypto-engine)
+  > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
+
 
 ---
-*Last updated at 2026-12-03 02:22:58 UTC*
+*Last updated at 2026-12-03 03:18:28 UTC*
 *Historical records are stored in the `archive` directory.*
