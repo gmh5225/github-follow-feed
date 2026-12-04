@@ -8,20 +8,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [0xcpu](https://github.com/0xcpu) Starred [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos)
   > Compile Linux into eBPF and make it a dynamically composable operating system
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [marcosd4h/wesp-research](https://github.com/marcosd4h/wesp-research) to [CrackerCat/wesp-research](https://github.com/CrackerCat/wesp-research)
-  > Technical documentation, reverse engineering research, and tools for the Windows Endpoint Security P...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [moyunseclab/Gatyusha](https://github.com/moyunseclab/Gatyusha) to [CrackerCat/Gatyusha](https://github.com/CrackerCat/Gatyusha)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine) to [CrackerCat/voynich-crypto-engine](https://github.com/CrackerCat/voynich-crypto-engine)
-  > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gatsby-sec/llm-sec-range](https://github.com/gatsby-sec/llm-sec-range) to [CrackerCat/llm-sec-range](https://github.com/CrackerCat/llm-sec-range)
-  > 🛡️ 大模型攻防渗透测试靶场 · 提示注入CTF / OWASP LLM Top10 / 脆弱Agent / 资料聚合。目标模型可切换：DeepSeek直连、OpenRouter中转站(国产+国外十余...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Bouteillepleine/OnePlus-SukiSu_NMS](https://github.com/Bouteillepleine/OnePlus-SukiSu_NMS) to [CrackerCat/OnePlus-SukiSu_NMS](https://github.com/CrackerCat/OnePlus-SukiSu_NMS)
-  > OnePlus kernel · SukiSU Nova 🫥 NoMount
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CHNwangyu/tls-profile](https://github.com/CHNwangyu/tls-profile) to [CrackerCat/tls-profile](https://github.com/CrackerCat/tls-profile)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
-  > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
-
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [freebasic/fbc](https://github.com/freebasic/fbc)
   > FreeBASIC is a completely free, open-source, multi-platform BASIC compiler, with syntax similar to M...
@@ -104,6 +90,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Agent skills
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [fitchmultz/pi-posthorse](https://github.com/fitchmultz/pi-posthorse)
   > Posthorse: fresh context, same journey. No-summary context rollover for the Pi coding agent (officia...
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [huggingface/Repo2RLEnv](https://github.com/huggingface/Repo2RLEnv)
+  > Turn any repository into verifiable RL environments for coding agents - Harbor tasks you can train o...
+
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener)
+  > A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop un...
 
 ### [zouxianyu](https://github.com/zouxianyu)
 - 🌟 👤 [zouxianyu](https://github.com/zouxianyu) Starred [dofastted/vm2api](https://github.com/dofastted/vm2api)
@@ -111,5 +103,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 21:10:29 UTC*
+*Last updated at 2026-12-04 22:09:45 UTC*
 *Historical records are stored in the `archive` directory.*
