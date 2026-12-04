@@ -22,6 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
   > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [freebasic/fbc](https://github.com/freebasic/fbc)
+  > FreeBASIC is a completely free, open-source, multi-platform BASIC compiler, with syntax similar to M...
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [Rhalekey/ProjectDivaRecomp](https://github.com/Rhalekey/ProjectDivaRecomp)
   > Static recompilation of Hatsune Miku: Project DIVA (PSP) for PC. Bring your own copy of the game.
@@ -45,12 +49,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Database-Backed Durable Python Workflows
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [restatedev/restate](https://github.com/restatedev/restate)
   > Restate is the platform for building resilient applications that tolerate all infrastructure faults ...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
+  > Reference honeytoken implementation using inference hooks
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
   > Sail x86 model automatically translated from the ACL2 model
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Th0rgal/qualcomm-airdrop](https://github.com/Th0rgal/qualcomm-airdrop)
   > Native Apple AirDrop (AWDL) on rooted Qualcomm Android phones — stock Wi-Fi FW, zero /boot or /vendo...
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
+  > A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing su...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [BehiSecc/HuntProxy](https://github.com/BehiSecc/HuntProxy)
+  > A web security workbench built for AI agents.
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
@@ -83,5 +95,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 18:14:02 UTC*
+*Last updated at 2026-12-04 19:08:58 UTC*
 *Historical records are stored in the `archive` directory.*
