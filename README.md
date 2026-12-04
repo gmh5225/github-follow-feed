@@ -7,18 +7,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot)
   > Honeypots that hack the hacking agent back
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)
+  > Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English defau...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
+  > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [kindlingai/gr8](https://github.com/kindlingai/gr8)
-  > A from-scratch CUDA inference engine for local AI on consumer hardware
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [msuiche/weightproof](https://github.com/msuiche/weightproof)
-  > Provable LLM inference: zero-knowledge proofs that committed weights (+ GLP steering) produced serve...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [msuiche/DeepSeek-V4.1-Flash-1017-Dual-Spark](https://github.com/msuiche/DeepSeek-V4.1-Flash-1017-Dual-Spark)
-  > DeepSeek V4.1 Flash 1017 on dual DGX Spark: TensorFold and vLLM recipes, matching Engrams, and C1–C8...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [msuiche/nanokrnl](https://github.com/msuiche/nanokrnl)
-  > The end of an era
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mlabonne/llm-course](https://github.com/mlabonne/llm-course)
+  > Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
 
 
 ---
-*Last updated at 2026-12-04 00:47:41 UTC*
+*Last updated at 2026-12-04 01:32:22 UTC*
 *Historical records are stored in the `archive` directory.*
