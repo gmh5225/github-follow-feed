@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xcpu](https://github.com/0xcpu)
+- 🌟 👤 [0xcpu](https://github.com/0xcpu) Starred [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos)
+  > Compile Linux into eBPF and make it a dynamically composable operating system
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [marcosd4h/wesp-research](https://github.com/marcosd4h/wesp-research) to [CrackerCat/wesp-research](https://github.com/CrackerCat/wesp-research)
   > Technical documentation, reverse engineering research, and tools for the Windows Endpoint Security P...
@@ -65,11 +69,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [schroederdewitt/perfectly-secure-steganography](https://github.com/schroederdewitt/perfectly-secure-steganography)
   > Contains open source code for the paper "Perfectly-secure Steganography using Minimum Entropy Coupli...
 
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
+  > C and C++ with memory safety guarantees as strong as Rust
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+  > Agent skills
+
 ### [zouxianyu](https://github.com/zouxianyu)
 - 🌟 👤 [zouxianyu](https://github.com/zouxianyu) Starred [dofastted/vm2api](https://github.com/dofastted/vm2api)
   > vm2api 使用虚拟机完全拟真方案的订阅转api
 
 
 ---
-*Last updated at 2026-12-04 15:11:13 UTC*
+*Last updated at 2026-12-04 16:14:02 UTC*
 *Historical records are stored in the `archive` directory.*
