@@ -83,6 +83,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS)
   > From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB k...
 
+### [petercunha](https://github.com/petercunha)
+- 🌟 👤 [petercunha](https://github.com/petercunha) Starred [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG)
+  > LeechBlock NG (Next Generation) for Firefox is a simple productivity tool designed to block those ti...
+
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
   > C and C++ with memory safety guarantees as strong as Rust
@@ -103,5 +107,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 22:09:45 UTC*
+*Last updated at 2026-12-04 23:10:14 UTC*
 *Historical records are stored in the `archive` directory.*
