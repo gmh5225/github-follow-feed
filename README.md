@@ -4,6 +4,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [marcosd4h/wesp-research](https://github.com/marcosd4h/wesp-research) to [CrackerCat/wesp-research](https://github.com/CrackerCat/wesp-research)
+  > Technical documentation, reverse engineering research, and tools for the Windows Endpoint Security P...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [moyunseclab/Gatyusha](https://github.com/moyunseclab/Gatyusha) to [CrackerCat/Gatyusha](https://github.com/CrackerCat/Gatyusha)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Doble-2/voynich-crypto-engine](https://github.com/Doble-2/voynich-crypto-engine) to [CrackerCat/voynich-crypto-engine](https://github.com/CrackerCat/voynich-crypto-engine)
+  > A deterministic steganographic engine based on binary entropy injection and natural dialect simulati...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gatsby-sec/llm-sec-range](https://github.com/gatsby-sec/llm-sec-range) to [CrackerCat/llm-sec-range](https://github.com/CrackerCat/llm-sec-range)
+  > 🛡️ 大模型攻防渗透测试靶场 · 提示注入CTF / OWASP LLM Top10 / 脆弱Agent / 资料聚合。目标模型可切换：DeepSeek直连、OpenRouter中转站(国产+国外十余...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Bouteillepleine/OnePlus-SukiSu_NMS](https://github.com/Bouteillepleine/OnePlus-SukiSu_NMS) to [CrackerCat/OnePlus-SukiSu_NMS](https://github.com/CrackerCat/OnePlus-SukiSu_NMS)
+  > OnePlus kernel · SukiSU Nova 🫥 NoMount
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CHNwangyu/tls-profile](https://github.com/CHNwangyu/tls-profile) to [CrackerCat/tls-profile](https://github.com/CrackerCat/tls-profile)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
+  > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
+
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
   > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
@@ -35,5 +49,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 04:11:51 UTC*
+*Last updated at 2026-12-04 05:12:36 UTC*
 *Historical records are stored in the `archive` directory.*
