@@ -43,8 +43,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Sail x86 model automatically translated from the ACL2 model
 
 ### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
-  > Sail x86 model automatically translated from the ACL2 model
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
+  > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mikkolehtisalo/perniciosavulpis](https://github.com/mikkolehtisalo/perniciosavulpis)
@@ -61,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 11:10:55 UTC*
+*Last updated at 2026-12-04 12:17:18 UTC*
 *Historical records are stored in the `archive` directory.*
