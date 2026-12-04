@@ -18,6 +18,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
   > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
 
+### [Obsidian200](https://github.com/Obsidian200)
+- 🌟 👤 [Obsidian200](https://github.com/Obsidian200) Starred [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)
+  > An AI prompt optimizer for writing better prompts and getting better AI results.
+
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
   > 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS,...
@@ -29,6 +33,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English defau...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [dbos-inc/dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py)
+  > Database-Backed Durable Python Workflows
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [restatedev/restate](https://github.com/restatedev/restate)
+  > Restate is the platform for building resilient applications that tolerate all infrastructure faults ...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mikkolehtisalo/perniciosavulpis](https://github.com/mikkolehtisalo/perniciosavulpis)
@@ -45,5 +53,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 09:13:25 UTC*
+*Last updated at 2026-12-04 10:11:44 UTC*
 *Historical records are stored in the `archive` directory.*
