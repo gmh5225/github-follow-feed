@@ -42,6 +42,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
   > Sail x86 model automatically translated from the ACL2 model
 
+### [ggerganov](https://github.com/ggerganov)
+- 🌟 👤 [ggerganov](https://github.com/ggerganov) Starred [ogukei/virtgpu-container](https://github.com/ogukei/virtgpu-container)
+  > GPU in containers on macOS: llama.cpp (GGML) at near-native speed.
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
   > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
@@ -59,7 +63,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [schroederdewitt/perfectly-secure-steganography](https://github.com/schroederdewitt/perfectly-secure-steganography)
   > Contains open source code for the paper "Perfectly-secure Steganography using Minimum Entropy Coupli...
 
+### [zouxianyu](https://github.com/zouxianyu)
+- 🌟 👤 [zouxianyu](https://github.com/zouxianyu) Starred [dofastted/vm2api](https://github.com/dofastted/vm2api)
+  > vm2api 使用虚拟机完全拟真方案的订阅转api
+
 
 ---
-*Last updated at 2026-12-04 13:12:06 UTC*
+*Last updated at 2026-12-04 14:12:27 UTC*
 *Historical records are stored in the `archive` directory.*
