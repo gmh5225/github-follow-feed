@@ -25,8 +25,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Repository for "StrongREJECT for Empty Jailbreaks" paper
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [llm-attacks/llm-attacks](https://github.com/llm-attacks/llm-attacks)
   > Universal and Transferable Attacks on Aligned Language Models
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Lexsi-Labs/AuditKIT](https://github.com/Lexsi-Labs/AuditKIT)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Hinln/ARTEX](https://github.com/Hinln/ARTEX)
+  > ARTEX 源码备份：基于 Autumn-27/ARTEX v0.3.15，保留原始提交历史与 AGPL-3.0 许可证。
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [observer04/refusal-direction-quantization-study](https://github.com/observer04/refusal-direction-quantization-study)
+  > Literature review and exploratory Qwen3.5-9B refusal-edit reproduction with semantic evaluation and ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Infatoshi/full-game-rl](https://github.com/Infatoshi/full-game-rl)
+  > High-compute, bit-exact whole-game simulator & RL agent skill/recipe
 
 
 ---
-*Last updated at 2026-12-04 02:18:28 UTC*
+*Last updated at 2026-12-04 03:15:06 UTC*
 *Historical records are stored in the `archive` directory.*
