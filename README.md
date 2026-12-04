@@ -68,6 +68,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 基于互联网的多对多网络即时通讯工具，实现登录、注册、消息加解密、密钥保护与签名认证。
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [schroederdewitt/perfectly-secure-steganography](https://github.com/schroederdewitt/perfectly-secure-steganography)
   > Contains open source code for the paper "Perfectly-secure Steganography using Minimum Entropy Coupli...
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS)
+  > From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB k...
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
@@ -81,5 +83,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 17:10:54 UTC*
+*Last updated at 2026-12-04 18:14:02 UTC*
 *Historical records are stored in the `archive` directory.*
