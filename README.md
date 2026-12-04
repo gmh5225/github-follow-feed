@@ -33,6 +33,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Obsidian200](https://github.com/Obsidian200)
 - 🌟 👤 [Obsidian200](https://github.com/Obsidian200) Starred [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)
   > An AI prompt optimizer for writing better prompts and getting better AI results.
+- 🌟 👤 [Obsidian200](https://github.com/Obsidian200) Starred [Awesome-AI-Pedia/Awesome-AI-Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia)
+  > 🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vib...
 
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [qybaihe/bla](https://github.com/qybaihe/bla)
@@ -100,6 +102,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > C and C++ with memory safety guarantees as strong as Rust
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
   > Agent skills
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [fitchmultz/pi-posthorse](https://github.com/fitchmultz/pi-posthorse)
+  > Posthorse: fresh context, same journey. No-summary context rollover for the Pi coding agent (officia...
 
 ### [zouxianyu](https://github.com/zouxianyu)
 - 🌟 👤 [zouxianyu](https://github.com/zouxianyu) Starred [dofastted/vm2api](https://github.com/dofastted/vm2api)
@@ -107,5 +111,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 20:11:41 UTC*
+*Last updated at 2026-12-04 21:10:29 UTC*
 *Historical records are stored in the `archive` directory.*
