@@ -51,12 +51,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Restate is the platform for building resilient applications that tolerate all infrastructure faults ...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
   > Reference honeytoken implementation using inference hooks
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [wagnerjt/okf-relate](https://github.com/wagnerjt/okf-relate)
+  > Open Knowledge Format compatible with RelateDB
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
   > Sail x86 model automatically translated from the ACL2 model
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Th0rgal/qualcomm-airdrop](https://github.com/Th0rgal/qualcomm-airdrop)
   > Native Apple AirDrop (AWDL) on rooted Qualcomm Android phones — stock Wi-Fi FW, zero /boot or /vendo...
+
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [miao-org/awesome-supermimic](https://github.com/miao-org/awesome-supermimic)
+  > A curated collection of SuperMimic implementations, extensions, demos, and resources.
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
@@ -67,6 +73,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
   > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [huskydoge/Awesome-Loop-Models](https://github.com/huskydoge/Awesome-Loop-Models)
+  > A curated list of papers and selected technical blogs on Loop Models.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache)
+  > Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mikkolehtisalo/perniciosavulpis](https://github.com/mikkolehtisalo/perniciosavulpis)
@@ -95,5 +107,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 19:08:58 UTC*
+*Last updated at 2026-12-04 20:11:41 UTC*
 *Historical records are stored in the `archive` directory.*
