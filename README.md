@@ -18,6 +18,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [maddiedreese/shard](https://github.com/maddiedreese/shard) to [CrackerCat/shard](https://github.com/CrackerCat/shard)
   > Pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally ...
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [Rhalekey/ProjectDivaRecomp](https://github.com/Rhalekey/ProjectDivaRecomp)
+  > Static recompilation of Hatsune Miku: Project DIVA (PSP) for PC. Bring your own copy of the game.
+
 ### [Obsidian200](https://github.com/Obsidian200)
 - 🌟 👤 [Obsidian200](https://github.com/Obsidian200) Starred [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)
   > An AI prompt optimizer for writing better prompts and getting better AI results.
@@ -41,10 +45,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
   > Sail x86 model automatically translated from the ACL2 model
-
-### [ggerganov](https://github.com/ggerganov)
-- 🌟 👤 [ggerganov](https://github.com/ggerganov) Starred [ogukei/virtgpu-container](https://github.com/ogukei/virtgpu-container)
-  > GPU in containers on macOS: llama.cpp (GGML) at near-native speed.
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Th0rgal/qualcomm-airdrop](https://github.com/Th0rgal/qualcomm-airdrop)
+  > Native Apple AirDrop (AWDL) on rooted Qualcomm Android phones — stock Wi-Fi FW, zero /boot or /vendo...
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
@@ -69,5 +71,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 14:12:27 UTC*
+*Last updated at 2026-12-04 15:11:13 UTC*
 *Historical records are stored in the `archive` directory.*
