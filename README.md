@@ -38,6 +38,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [restatedev/restate](https://github.com/restatedev/restate)
   > Restate is the platform for building resilient applications that tolerate all infrastructure faults ...
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
+  > Sail x86 model automatically translated from the ACL2 model
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [rems-project/sail-x86-from-acl2](https://github.com/rems-project/sail-x86-from-acl2)
+  > Sail x86 model automatically translated from the ACL2 model
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mikkolehtisalo/perniciosavulpis](https://github.com/mikkolehtisalo/perniciosavulpis)
   > Meteor steganography library and CLI.
@@ -53,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-04 10:11:44 UTC*
+*Last updated at 2026-12-04 11:10:55 UTC*
 *Historical records are stored in the `archive` directory.*
