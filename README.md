@@ -25,6 +25,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Modern LLVM Obfuscator
 - 🌟 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Starred [und3ath/xollvm](https://github.com/und3ath/xollvm)
   > Modern LLVM Obfuscator
+- 🍴 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Forked [llvm/llvm-project](https://github.com/llvm/llvm-project) to [DoranekoSystems/llvm-project](https://github.com/DoranekoSystems/llvm-project)
+  > The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) to [Mr-xn/ruoji6-ARTEX](https://github.com/Mr-xn/ruoji6-ARTEX)
@@ -37,6 +39,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
 - 🍴 👤 [ahmet](https://github.com/ahmet) Forked [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye) to [tr-check/kunye](https://github.com/tr-check/kunye)
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
+
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [weavon/weavon](https://github.com/weavon/weavon)
+  > Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG ...
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Dannners/CVE-2025-27740_POC](https://github.com/Dannners/CVE-2025-27740_POC) to [classic130/CVE-2025-27740_POC](https://github.com/classic130/CVE-2025-27740_POC)
@@ -75,7 +81,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [peperunas](https://github.com/peperunas) Starred [jcartu/WARMIND](https://github.com/jcartu/WARMIND)
   > WARMIND: Abstention- & capability-evaluated refusal-reduced local checkpoints, NVIDIA/LiL Flare SM12...
 
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+
 
 ---
-*Last updated at 2026-12-05 15:09:58 UTC*
+*Last updated at 2026-12-05 16:11:05 UTC*
 *Historical records are stored in the `archive` directory.*
