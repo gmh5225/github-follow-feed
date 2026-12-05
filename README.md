@@ -23,6 +23,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) to [Mr-xn/ruoji6-ARTEX](https://github.com/Mr-xn/ruoji6-ARTEX)
   > Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the ope...
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [3kh0/portal-2](https://github.com/3kh0/portal-2) to [Mr-xn/portal-2](https://github.com/Mr-xn/portal-2)
+  > The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and othe...
 
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye)
@@ -69,5 +71,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 12:15:17 UTC*
+*Last updated at 2026-12-05 13:09:45 UTC*
 *Historical records are stored in the `archive` directory.*
