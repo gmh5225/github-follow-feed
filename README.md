@@ -4,6 +4,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite) to [CrackerCat/open-suite](https://github.com/CrackerCat/open-suite)
+  > A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing su...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [outflanknl/seccomp-notify-injection](https://github.com/outflanknl/seccomp-notify-injection) to [CrackerCat/seccomp-notify-injection](https://github.com/CrackerCat/seccomp-notify-injection)
+  > Linux Process Injection via Seccomp Notifier
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [aapplle/uhidroot](https://github.com/aapplle/uhidroot) to [CrackerCat/uhidroot](https://github.com/CrackerCat/uhidroot)
+  > 基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dukk1deveua/0xCr0ssCrush](https://github.com/dukk1deveua/0xCr0ssCrush) to [CrackerCat/0xCr0ssCrush](https://github.com/CrackerCat/0xCr0ssCrush)
+  > Windows BYOVD research on DCRCVDrv.sys and Alinubx.sys, reverse engineering their kernel primitives,...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [hyugogirubato/KeyDive](https://github.com/hyugogirubato/KeyDive) to [CrackerCat/KeyDive](https://github.com/CrackerCat/KeyDive)
+  > Extract Widevine L3 keys from Android devices effortlessly, spanning multiple Android versions for D...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures) to [CrackerCat/ai-agent-attack-signatures](https://github.com/CrackerCat/ai-agent-attack-signatures)
+  > Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 f...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dan1t0/MitraStar-HGU-RCE](https://github.com/dan1t0/MitraStar-HGU-RCE) to [CrackerCat/MitraStar-HGU-RCE](https://github.com/CrackerCat/MitraStar-HGU-RCE)
+  > Hexacon 2026 PoC - Pre-auth RCE over Wi-Fi (WPS) MitraStar GPT-2541GNAC (Broadcom)
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) to [Mr-xn/ruoji6-ARTEX](https://github.com/Mr-xn/ruoji6-ARTEX)
   > Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the ope...
@@ -18,6 +34,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Dannners/CVE-2025-27740_POC](https://github.com/Dannners/CVE-2025-27740_POC) to [classic130/CVE-2025-27740_POC](https://github.com/classic130/CVE-2025-27740_POC)
   > CVE-2025-27740 — AD CS Subject Key Identifier Injection
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt)
+  > Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validat...
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
@@ -31,5 +51,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 09:11:12 UTC*
+*Last updated at 2026-12-05 10:10:36 UTC*
 *Historical records are stored in the `archive` directory.*
