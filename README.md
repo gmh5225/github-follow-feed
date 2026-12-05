@@ -10,11 +10,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [ahmet](https://github.com/ahmet) Forked [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye) to [tr-check/kunye](https://github.com/tr-check/kunye)
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [Dannners/CVE-2025-27740_POC](https://github.com/Dannners/CVE-2025-27740_POC) to [classic130/CVE-2025-27740_POC](https://github.com/classic130/CVE-2025-27740_POC)
+  > CVE-2025-27740 — AD CS Subject Key Identifier Injection
+
 ### [simonw](https://github.com/simonw)
 - 🌟 👤 [simonw](https://github.com/simonw) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
   > MCP Filesystem Tools
 
 
 ---
-*Last updated at 2026-12-05 03:12:59 UTC*
+*Last updated at 2026-12-05 04:12:42 UTC*
 *Historical records are stored in the `archive` directory.*
