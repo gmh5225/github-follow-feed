@@ -4,6 +4,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [kozmer/backstitch](https://github.com/kozmer/backstitch)
+  > linux x86-64 call stack spoofing poc
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite) to [CrackerCat/open-suite](https://github.com/CrackerCat/open-suite)
   > A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing su...
@@ -71,6 +77,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [BermudaBay/safu](https://github.com/BermudaBay/safu)
+  > PQAI Safe
+
 ### [peperunas](https://github.com/peperunas)
 - 🌟 👤 [peperunas](https://github.com/peperunas) Starred [jcartu/WARMIND](https://github.com/jcartu/WARMIND)
   > WARMIND: Abstention- & capability-evaluated refusal-reduced local checkpoints, NVIDIA/LiL Flare SM12...
@@ -81,5 +91,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 18:12:54 UTC*
+*Last updated at 2026-12-05 19:08:38 UTC*
 *Historical records are stored in the `archive` directory.*
