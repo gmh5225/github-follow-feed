@@ -20,6 +20,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dan1t0/MitraStar-HGU-RCE](https://github.com/dan1t0/MitraStar-HGU-RCE) to [CrackerCat/MitraStar-HGU-RCE](https://github.com/CrackerCat/MitraStar-HGU-RCE)
   > Hexacon 2026 PoC - Pre-auth RCE over Wi-Fi (WPS) MitraStar GPT-2541GNAC (Broadcom)
 
+### [DoranekoSystems](https://github.com/DoranekoSystems)
+- 🍴 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Forked [und3ath/xollvm](https://github.com/und3ath/xollvm) to [DoranekoSystems/xollvm](https://github.com/DoranekoSystems/xollvm)
+  > Modern LLVM Obfuscator
+- 🌟 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Starred [und3ath/xollvm](https://github.com/und3ath/xollvm)
+  > Modern LLVM Obfuscator
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) to [Mr-xn/ruoji6-ARTEX](https://github.com/Mr-xn/ruoji6-ARTEX)
   > Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the ope...
@@ -55,6 +61,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache)
   > Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
@@ -69,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 14:10:32 UTC*
+*Last updated at 2026-12-05 15:09:58 UTC*
 *Historical records are stored in the `archive` directory.*
