@@ -34,6 +34,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Dannners/CVE-2025-27740_POC](https://github.com/Dannners/CVE-2025-27740_POC) to [classic130/CVE-2025-27740_POC](https://github.com/classic130/CVE-2025-27740_POC)
   > CVE-2025-27740 — AD CS Subject Key Identifier Injection
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+
+### [hzqst](https://github.com/hzqst)
+- 🍴 👤 [hzqst](https://github.com/hzqst) Forked [anjo76/angelscript](https://github.com/anjo76/angelscript) to [HLND2T/angelscript](https://github.com/HLND2T/angelscript)
+  > The AngelCode Scripting Library, or AngelScript as it is also known, is an extremely flexible cross-...
+
+### [jhscheer](https://github.com/jhscheer)
+- 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt)
   > Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validat...
@@ -41,6 +53,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache)
+  > Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
@@ -49,7 +63,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
+### [peperunas](https://github.com/peperunas)
+- 🌟 👤 [peperunas](https://github.com/peperunas) Starred [jcartu/WARMIND](https://github.com/jcartu/WARMIND)
+  > WARMIND: Abstention- & capability-evaluated refusal-reduced local checkpoints, NVIDIA/LiL Flare SM12...
+
 
 ---
-*Last updated at 2026-12-05 11:09:12 UTC*
+*Last updated at 2026-12-05 12:15:17 UTC*
 *Historical records are stored in the `archive` directory.*
