@@ -74,6 +74,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [GodGMN/tintero](https://github.com/GodGMN/tintero)
+  > Local inference server for open-weight LLMs on NVIDIA, AMD, and Apple Silicon, across Linux, Windows...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Megla123/Scream-P100](https://github.com/Megla123/Scream-P100)
+  > 😱 Scream P100: big MoE models on two old Tesla P100 cards. Qwen4-35B-A3B at 121 tok/s writing, 1,594...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
@@ -87,5 +95,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 16:11:05 UTC*
+*Last updated at 2026-12-05 17:08:50 UTC*
 *Historical records are stored in the `archive` directory.*
