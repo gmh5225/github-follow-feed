@@ -39,6 +39,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
 - 🍴 👤 [ahmet](https://github.com/ahmet) Forked [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye) to [tr-check/kunye](https://github.com/tr-check/kunye)
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [aels/redcat](https://github.com/aels/redcat)
+  > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [weavon/weavon](https://github.com/weavon/weavon)
@@ -62,25 +64,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [tuyetloanpham08-png/jianfang](https://github.com/tuyetloanpham08-png/jianfang)
   > 剪坊：用 AI 做出来的本地 macOS 视频剪辑软件，不登录、不订阅、断网可用、素材不上传
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
-  > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache)
-  > Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
-  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
-
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [GodGMN/tintero](https://github.com/GodGMN/tintero)
-  > Local inference server for open-weight LLMs on NVIDIA, AMD, and Apple Silicon, across Linux, Windows...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
-  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Megla123/Scream-P100](https://github.com/Megla123/Scream-P100)
-  > 😱 Scream P100: big MoE models on two old Tesla P100 cards. Qwen4-35B-A3B at 121 tok/s writing, 1,594...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
@@ -95,5 +81,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 17:08:50 UTC*
+*Last updated at 2026-12-05 18:12:54 UTC*
 *Historical records are stored in the `archive` directory.*
