@@ -40,17 +40,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
   > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
 
-### [hzqst](https://github.com/hzqst)
-- 🍴 👤 [hzqst](https://github.com/hzqst) Forked [anjo76/angelscript](https://github.com/anjo76/angelscript) to [HLND2T/angelscript](https://github.com/HLND2T/angelscript)
-  > The AngelCode Scripting Library, or AngelScript as it is also known, is an extremely flexible cross-...
-
 ### [jhscheer](https://github.com/jhscheer)
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
   > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
 
-### [mgeeky](https://github.com/mgeeky)
-- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt)
-  > Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validat...
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos)
+  > A microkernel os for edge computing and AI, well ported on many platforms
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [tuyetloanpham08-png/jianfang](https://github.com/tuyetloanpham08-png/jianfang)
+  > 剪坊：用 AI 做出来的本地 macOS 视频剪辑软件，不登录、不订阅、断网可用、素材不上传
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
@@ -71,5 +69,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 13:09:45 UTC*
+*Last updated at 2026-12-05 14:10:32 UTC*
 *Historical records are stored in the `archive` directory.*
