@@ -74,6 +74,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
   > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Tsotchke-Corporation/GeoRefine](https://github.com/Tsotchke-Corporation/GeoRefine)
+  > GeoRefine lossless and mixed-precision model codec, C17/CUDA/HIP/Eshkol GLC-UNI1 decode runtime, com...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ibelick/skills](https://github.com/ibelick/skills)
+  > Making things with agents.
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
@@ -91,5 +97,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 19:08:38 UTC*
+*Last updated at 2026-12-05 20:10:41 UTC*
 *Historical records are stored in the `archive` directory.*
