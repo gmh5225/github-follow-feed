@@ -47,6 +47,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [aels/redcat](https://github.com/aels/redcat)
   > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research)
+  > 🔌 Claude Code Plugin for institutional-grade equity research.   Install with /plugin marketplace add...
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [weavon/weavon](https://github.com/weavon/weavon)
@@ -103,5 +105,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 21:09:15 UTC*
+*Last updated at 2026-12-05 22:09:35 UTC*
 *Historical records are stored in the `archive` directory.*
