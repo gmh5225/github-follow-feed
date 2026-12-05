@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) to [Mr-xn/ruoji6-ARTEX](https://github.com/Mr-xn/ruoji6-ARTEX)
+  > Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the ope...
+
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye)
   > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
@@ -21,13 +25,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
-### [simonw](https://github.com/simonw)
-- 🌟 👤 [simonw](https://github.com/simonw) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
-  > MCP Filesystem Tools
-- 🌟 👤 [simonw](https://github.com/simonw) Starred [tinybrowser-dev/tinybrowser](https://github.com/tinybrowser-dev/tinybrowser)
-  > A pretty tiny browser you can embed anywhere.
-
 
 ---
-*Last updated at 2026-12-05 06:17:53 UTC*
+*Last updated at 2026-12-05 07:11:16 UTC*
 *Historical records are stored in the `archive` directory.*
