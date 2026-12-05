@@ -4,11 +4,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [Drums-Labs/drumsd](https://github.com/Drums-Labs/drumsd)
-  > Host daemon for the Drums shared runtime: many isolated Linux desktops per server, with CRIU restore...
+### [ahmet](https://github.com/ahmet)
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye)
+  > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
+- 🍴 👤 [ahmet](https://github.com/ahmet) Forked [CodeByPinar/kunye](https://github.com/CodeByPinar/kunye) to [tr-check/kunye](https://github.com/tr-check/kunye)
+  > KVKK uyum aracı: işleme envanteri, aydınlatma ve açık rıza metinleri, ilgili kişi başvuruları, sakla...
 
 
 ---
-*Last updated at 2026-12-05 00:29:30 UTC*
+*Last updated at 2026-12-05 01:11:56 UTC*
 *Historical records are stored in the `archive` directory.*
