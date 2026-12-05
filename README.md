@@ -14,6 +14,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Dannners/CVE-2025-27740_POC](https://github.com/Dannners/CVE-2025-27740_POC) to [classic130/CVE-2025-27740_POC](https://github.com/classic130/CVE-2025-27740_POC)
   > CVE-2025-27740 — AD CS Subject Key Identifier Injection
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
+  > WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Goo...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
 
@@ -25,5 +29,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-05 05:11:14 UTC*
+*Last updated at 2026-12-05 06:17:53 UTC*
 *Historical records are stored in the `archive` directory.*
