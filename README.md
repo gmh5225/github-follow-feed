@@ -69,6 +69,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A microkernel os for edge computing and AI, well ported on many platforms
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [tuyetloanpham08-png/jianfang](https://github.com/tuyetloanpham08-png/jianfang)
   > 剪坊：用 AI 做出来的本地 macOS 视频剪辑软件，不登录、不订阅、断网可用、素材不上传
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [huilang-me/CF-Server-Monitor](https://github.com/huilang-me/CF-Server-Monitor)
+  > 一个基于 Cloudflare Workers + D1 + Durable Objects 的免费多服务器监控探针系统，支持实时监控、离线告警，到期通知，历史数据查看、延迟追踪、地图展示等功能。兼容...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [wesmar/wsa-next](https://github.com/wesmar/wsa-next)
@@ -95,7 +97,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
   > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+  > Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit an...
+
 
 ---
-*Last updated at 2026-12-05 20:10:41 UTC*
+*Last updated at 2026-12-05 21:09:15 UTC*
 *Historical records are stored in the `archive` directory.*
