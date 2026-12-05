@@ -83,9 +83,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > GeoRefine lossless and mixed-precision model codec, C17/CUDA/HIP/Eshkol GLC-UNI1 decode runtime, com...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ibelick/skills](https://github.com/ibelick/skills)
   > Making things with agents.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [stvemillertime/staticbench](https://github.com/stvemillertime/staticbench)
+  > Static malware analysis + detection workbench using YARA, FLOSS, Capa and your local coding agent.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [bkerler/emu-rpc](https://github.com/bkerler/emu-rpc)
+  > Emulation Framework with AI RPC support
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [MiniMax-AI/Research](https://github.com/MiniMax-AI/Research)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [halfinney/bitcoin](https://github.com/halfinney/bitcoin)
+  > Bitcoin integration/staging tree
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [BermudaBay/safu](https://github.com/BermudaBay/safu)
@@ -103,7 +109,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI)
   > Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit an...
 
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+
 
 ---
-*Last updated at 2026-12-05 22:09:35 UTC*
+*Last updated at 2026-12-05 23:09:16 UTC*
 *Historical records are stored in the `archive` directory.*
