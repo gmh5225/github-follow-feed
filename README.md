@@ -8,6 +8,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [RetiaLLC/DroneSim](https://github.com/RetiaLLC/DroneSim)
   > Bench source of drone-like test signals on one ESP32-C5 touch board: synthetic Remote ID, a lab Wi-F...
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike)
+  > Open-source AI-powered offensive security harness for automated penetration testing.
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [JoasASantos/awesome-cybersecurity-MCP](https://github.com/JoasASantos/awesome-cybersecurity-MCP)
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [novaspivack/eos](https://github.com/novaspivack/eos)
   > Epic Operating System
@@ -20,5 +25,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 05:11:09 UTC*
+*Last updated at 2026-12-06 06:18:35 UTC*
 *Historical records are stored in the `archive` directory.*
