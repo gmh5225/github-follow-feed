@@ -72,6 +72,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [jhump/protoreflect](https://github.com/jhump/protoreflect)
   > Reflection (Rich Descriptors) for Go Protocol Buffers
 
+### [holly-hacker](https://github.com/holly-hacker)
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [solderparty/rp2350_stamp_xl_hw](https://github.com/solderparty/rp2350_stamp_xl_hw)
+
 ### [jhscheer](https://github.com/jhscheer)
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
   > Hands-on security analysis courses for beginners who want to learn to do it themselves.
@@ -82,6 +85,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [mdpsec/huntdeck](https://github.com/mdpsec/huntdeck)
   > Self-hosted bug bounty scope tracker: every HackerOne, Bugcrowd, Intigriti and YesWeHack program you...
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh)
+  > Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Ra...
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [marcofugaro/webgpu-trace](https://github.com/marcofugaro/webgpu-trace)
+  > Profile your WebGPU scenes, with Xcode
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saileaxh/cpueaxh](https://github.com/saileaxh/cpueaxh)
   > Lightweight, dependency-free x86-64 CPU emulation library with Unicorn-like guest mode and direct ho...
@@ -91,6 +100,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Configurable AI chat with TTS/STT
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [Garfield1002/open_sleigh](https://github.com/Garfield1002/open_sleigh) to [mrexodia/open_sleigh](https://github.com/mrexodia/open_sleigh)
   > Community-maintained SLEIGH processor specifications for Ghidra
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro)
+  > Infrastructure to enable deployment of ML models to low-power resource-constrained embedded targets ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SorcererOfPickles/qwen4-loop-adapter-results](https://github.com/SorcererOfPickles/qwen4-loop-adapter-results)
+  > Negative results: adaptive loop depth on Qwen4-35B-A3B with 28GB VRAM (Chinese/English)
 
 ### [mubix](https://github.com/mubix)
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
@@ -102,5 +115,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 14:10:28 UTC*
+*Last updated at 2026-12-06 15:09:32 UTC*
 *Historical records are stored in the `archive` directory.*
