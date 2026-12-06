@@ -74,10 +74,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [jhump/protoreflect](https://github.com/jhump/protoreflect)
   > Reflection (Rich Descriptors) for Go Protocol Buffers
 
-### [holly-hacker](https://github.com/holly-hacker)
-- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [solderparty/rp2350_stamp_xl_hw](https://github.com/solderparty/rp2350_stamp_xl_hw)
-- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [solderparty/rp2xxx_stamp_footprints](https://github.com/solderparty/rp2xxx_stamp_footprints)
-
 ### [jhscheer](https://github.com/jhscheer)
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
   > Hands-on security analysis courses for beginners who want to learn to do it themselves.
@@ -122,11 +118,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [n01e0](https://github.com/n01e0) Starred [v0Ch/vfk-001](https://github.com/v0Ch/vfk-001)
   > Valkyrie folded keyboard (folded vertical dactyl on full size mx silent swityches) with removable st...
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)
-  > Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ZKNoxHQ/ChallengeBN160](https://github.com/ZKNoxHQ/ChallengeBN160)
+  > A simpler than BN254 challenge to prove AI supremacy
 
 
 ---
-*Last updated at 2026-12-06 22:10:02 UTC*
+*Last updated at 2026-12-06 23:09:55 UTC*
 *Historical records are stored in the `archive` directory.*
