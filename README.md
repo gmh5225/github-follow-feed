@@ -49,11 +49,28 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [aels/redcat](https://github.com/aels/redcat)
   > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [arjun988/blender-skills](https://github.com/arjun988/blender-skills) to [classic130/blender-skills](https://github.com/classic130/blender-skills)
+  > 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipelin...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) to [classic130/pixelfx](https://github.com/classic130/pixelfx)
+  > 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) to [classic130/ACE-Step-1.5](https://github.com/classic130/ACE-Step-1.5)
+  > The most powerful local music generation model that outperforms almost all commercial alternatives, ...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) to [classic130/threejs-game-skills](https://github.com/classic130/threejs-game-skills)
+  > Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphic...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) to [classic130/unity-mcp](https://github.com/classic130/unity-mcp)
+  > Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manag...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [hi-godot/godot-ai](https://github.com/hi-godot/godot-ai) to [classic130/godot-ai](https://github.com/classic130/godot-ai)
+  > Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and f...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) to [classic130/unreal-engine-skills-for-claude-code-plugin](https://github.com/classic130/unreal-engine-skills-for-claude-code-plugin)
+
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou)
   > A material you designed app for your ADB needs
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [bmax121/APatch](https://github.com/bmax121/APatch)
   > The patching of Android kernel and Android system
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [jhump/protoreflect](https://github.com/jhump/protoreflect)
+  > Reflection (Rich Descriptors) for Go Protocol Buffers
 
 ### [jhscheer](https://github.com/jhscheer)
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
@@ -68,12 +85,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saileaxh/cpueaxh](https://github.com/saileaxh/cpueaxh)
   > Lightweight, dependency-free x86-64 CPU emulation library with Unicorn-like guest mode and direct ho...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [inclusionAI/Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts)
+  > Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, support...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [scorbo2/TalkWithMe](https://github.com/scorbo2/TalkWithMe)
+  > Configurable AI chat with TTS/STT
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [Garfield1002/open_sleigh](https://github.com/Garfield1002/open_sleigh) to [mrexodia/open_sleigh](https://github.com/mrexodia/open_sleigh)
+  > Community-maintained SLEIGH processor specifications for Ghidra
 
 ### [mubix](https://github.com/mubix)
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
   > Save game editor for No Asteroids
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
+  > A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing su...
+
 
 ---
-*Last updated at 2026-12-06 13:09:33 UTC*
+*Last updated at 2026-12-06 14:10:28 UTC*
 *Historical records are stored in the `archive` directory.*
