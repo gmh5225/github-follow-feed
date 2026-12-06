@@ -8,6 +8,28 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [RetiaLLC/DroneSim](https://github.com/RetiaLLC/DroneSim)
   > Bench source of drone-like test signals on one ESP32-C5 touch board: synthetic Remote ID, a lab Wi-F...
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk) to [CrackerCat/kraftwerk](https://github.com/CrackerCat/kraftwerk)
+  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Rat5ak/BPF-VERIFIER-COMMUTED-PTR_UNTRUSTED-EoP](https://github.com/Rat5ak/BPF-VERIFIER-COMMUTED-PTR_UNTRUSTED-EoP) to [CrackerCat/BPF-VERIFIER-COMMUTED-PTR_UNTRUSTED-EoP](https://github.com/CrackerCat/BPF-VERIFIER-COMMUTED-PTR_UNTRUSTED-EoP)
+  > Linux BPF verifier - commuted scalar += untrusted pointer. CAP_BPF+CAP_PERFMON to root on 6.18, and ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kozmer/backstitch](https://github.com/kozmer/backstitch) to [CrackerCat/backstitch](https://github.com/CrackerCat/backstitch)
+  > linux x86-64 call stack spoofing poc
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader) to [CrackerCat/qc-hawi-customloader](https://github.com/CrackerCat/qc-hawi-customloader)
+  > Customize the boot chain on any hawi device
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos) to [CrackerCat/ewokos](https://github.com/CrackerCat/ewokos)
+  > A microkernel os for edge computing and AI, well ported on many platforms
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [jesdga95/basalt](https://github.com/jesdga95/basalt) to [CrackerCat/basalt](https://github.com/CrackerCat/basalt)
+  > Local inference engine optimized for NVIDIA Blackwell
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [aliasmode/aliasmode](https://github.com/aliasmode/aliasmode) to [CrackerCat/aliasmode](https://github.com/CrackerCat/aliasmode)
+  > Free, open-source antidetect browser with its own open-source Firefox engine, Chromium support, unli...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [bogdanfinn/fhttp](https://github.com/bogdanfinn/fhttp) to [CrackerCat/fhttp](https://github.com/CrackerCat/fhttp)
+  > fork of fhttp with fixed window_update and removal of gzip/flate/brotli decoding
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [hax0r31337/vuln-driver-neacsafe64](https://github.com/hax0r31337/vuln-driver-neacsafe64) to [CrackerCat/vuln-driver-neacsafe64](https://github.com/CrackerCat/vuln-driver-neacsafe64)
+  > NeacSafe64, a vulnerable kernel level anticheat driver
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ADWMC/helm-d](https://github.com/ADWMC/helm-d) to [CrackerCat/helm-d](https://github.com/CrackerCat/helm-d)
+  > DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundl...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike)
   > Open-source AI-powered offensive security harness for automated penetration testing.
@@ -21,5 +43,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 08:13:41 UTC*
+*Last updated at 2026-12-06 09:11:22 UTC*
 *Historical records are stored in the `archive` directory.*
