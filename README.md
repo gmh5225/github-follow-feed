@@ -55,11 +55,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
   > Hands-on security analysis courses for beginners who want to learn to do it themselves.
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [NusaSec/Hackbot-Arena](https://github.com/NusaSec/Hackbot-Arena)
+  > ⚔️ Benchmark your AI agent with 30 Docker-based web security labs inspired by real bug bounty findin...
+
 ### [mubix](https://github.com/mubix)
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
   > Save game editor for No Asteroids
 
 
 ---
-*Last updated at 2026-12-06 11:09:20 UTC*
+*Last updated at 2026-12-06 12:15:13 UTC*
 *Historical records are stored in the `archive` directory.*
