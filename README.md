@@ -87,12 +87,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > ⚔️ Benchmark your AI agent with 30 Docker-based web security labs inspired by real bug bounty findin...
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [mdpsec/huntdeck](https://github.com/mdpsec/huntdeck)
   > Self-hosted bug bounty scope tracker: every HackerOne, Bugcrowd, Intigriti and YesWeHack program you...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+  > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh)
   > Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Ra...
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [marcofugaro/webgpu-trace](https://github.com/marcofugaro/webgpu-trace)
   > Profile your WebGPU scenes, with Xcode
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
+  > Game-Anything: Play Games. Learn Anything
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saileaxh/cpueaxh](https://github.com/saileaxh/cpueaxh)
@@ -118,7 +122,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [n01e0](https://github.com/n01e0) Starred [v0Ch/vfk-001](https://github.com/v0Ch/vfk-001)
   > Valkyrie folded keyboard (folded vertical dactyl on full size mx silent swityches) with removable st...
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)
+  > Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff
+
 
 ---
-*Last updated at 2026-12-06 21:09:47 UTC*
+*Last updated at 2026-12-06 22:10:02 UTC*
 *Historical records are stored in the `archive` directory.*
