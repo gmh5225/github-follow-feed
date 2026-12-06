@@ -35,6 +35,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open-source AI-powered offensive security harness for automated penetration testing.
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [JoasASantos/awesome-cybersecurity-MCP](https://github.com/JoasASantos/awesome-cybersecurity-MCP)
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [SohamTilekar/llvm-ir-studio](https://github.com/SohamTilekar/llvm-ir-studio)
+  > LLVM IR Language Server with editor integration & visualizer. Lightweight, pure Rust, version-aware ...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [novaspivack/eos](https://github.com/novaspivack/eos)
   > Epic Operating System
@@ -57,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 10:10:43 UTC*
+*Last updated at 2026-12-06 11:09:20 UTC*
 *Historical records are stored in the `archive` directory.*
