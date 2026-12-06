@@ -114,11 +114,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
   > Save game editor for No Asteroids
 
+### [n01e0](https://github.com/n01e0)
+- 🌟 👤 [n01e0](https://github.com/n01e0) Starred [v0Ch/vfk-001](https://github.com/v0Ch/vfk-001)
+  > Valkyrie folded keyboard (folded vertical dactyl on full size mx silent swityches) with removable st...
+
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
   > A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing su...
 
 
 ---
-*Last updated at 2026-12-06 19:08:50 UTC*
+*Last updated at 2026-12-06 20:10:56 UTC*
 *Historical records are stored in the `archive` directory.*
