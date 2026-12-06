@@ -12,7 +12,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [hzqst](https://github.com/hzqst) Forked [mikke89/RmlUi](https://github.com/mikke89/RmlUi) to [HLND2T/RmlUi](https://github.com/HLND2T/RmlUi)
   > RmlUi - The HTML/CSS User Interface library evolved
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [aels/redcat](https://github.com/aels/redcat)
+  > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
+
 
 ---
-*Last updated at 2026-12-06 02:16:39 UTC*
+*Last updated at 2026-12-06 03:14:29 UTC*
 *Historical records are stored in the `archive` directory.*
