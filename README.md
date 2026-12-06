@@ -30,6 +30,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ADWMC/helm-d](https://github.com/ADWMC/helm-d) to [CrackerCat/helm-d](https://github.com/CrackerCat/helm-d)
   > DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundl...
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [arwidcool/BetterSPICE](https://github.com/arwidcool/BetterSPICE)
+  > Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and ful...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike)
   > Open-source AI-powered offensive security harness for automated penetration testing.
@@ -58,6 +62,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [NusaSec/Hackbot-Arena](https://github.com/NusaSec/Hackbot-Arena)
   > ⚔️ Benchmark your AI agent with 30 Docker-based web security labs inspired by real bug bounty findin...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [mdpsec/huntdeck](https://github.com/mdpsec/huntdeck)
+  > Self-hosted bug bounty scope tracker: every HackerOne, Bugcrowd, Intigriti and YesWeHack program you...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saileaxh/cpueaxh](https://github.com/saileaxh/cpueaxh)
+  > Lightweight, dependency-free x86-64 CPU emulation library with Unicorn-like guest mode and direct ho...
 
 ### [mubix](https://github.com/mubix)
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
@@ -65,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 12:15:13 UTC*
+*Last updated at 2026-12-06 13:09:33 UTC*
 *Historical records are stored in the `archive` directory.*
