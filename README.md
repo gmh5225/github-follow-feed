@@ -41,7 +41,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [aels/redcat](https://github.com/aels/redcat)
   > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
 
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou)
+  > A material you designed app for your ADB needs
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [bmax121/APatch](https://github.com/bmax121/APatch)
+  > The patching of Android kernel and Android system
+
+### [jhscheer](https://github.com/jhscheer)
+- 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
+  > Hands-on security analysis courses for beginners who want to learn to do it themselves.
+
+### [mubix](https://github.com/mubix)
+- 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
+  > Save game editor for No Asteroids
+
 
 ---
-*Last updated at 2026-12-06 09:11:22 UTC*
+*Last updated at 2026-12-06 10:10:43 UTC*
 *Historical records are stored in the `archive` directory.*
