@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [RetiaLLC/DroneSim](https://github.com/RetiaLLC/DroneSim)
   > Bench source of drone-like test signals on one ESP32-C5 touch board: synthetic Remote ID, a lab Wi-F...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [rubyattack3r/beaconcast](https://github.com/rubyattack3r/beaconcast)
+  > Render scripted Cobalt Strike Beacon console demos as animated SVG and GIF
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk) to [CrackerCat/kraftwerk](https://github.com/CrackerCat/kraftwerk)
@@ -74,6 +76,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [holly-hacker](https://github.com/holly-hacker)
 - 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [solderparty/rp2350_stamp_xl_hw](https://github.com/solderparty/rp2350_stamp_xl_hw)
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [solderparty/rp2xxx_stamp_footprints](https://github.com/solderparty/rp2xxx_stamp_footprints)
 
 ### [jhscheer](https://github.com/jhscheer)
 - 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [kernullist/analysis-by-hand](https://github.com/kernullist/analysis-by-hand)
@@ -104,6 +107,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Infrastructure to enable deployment of ML models to low-power resource-constrained embedded targets ...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SorcererOfPickles/qwen4-loop-adapter-results](https://github.com/SorcererOfPickles/qwen4-loop-adapter-results)
   > Negative results: adaptive loop depth on Qwen4-35B-A3B with 28GB VRAM (Chinese/English)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [justrach/nanoattention](https://github.com/justrach/nanoattention) to [mrexodia/nanoattention](https://github.com/mrexodia/nanoattention)
+  > Native Zig and Metal inference for Flint with checked execution contracts
 
 ### [mubix](https://github.com/mubix)
 - 🚀 👤 [mubix](https://github.com/mubix) Made [mubix/no_asteroids_editor](https://github.com/mubix/no_asteroids_editor) public
@@ -115,5 +120,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-06 15:09:32 UTC*
+*Last updated at 2026-12-06 16:10:43 UTC*
 *Historical records are stored in the `archive` directory.*
