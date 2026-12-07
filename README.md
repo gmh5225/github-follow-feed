@@ -45,9 +45,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [MxIris-Reverse-Engineering/RuntimeViewer](https://github.com/MxIris-Reverse-Engineering/RuntimeViewer)
   > Objective-C & Swift Runtime Viewer for macOS and iOS
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [FiveDirections/OpTC-data](https://github.com/FiveDirections/OpTC-data)
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) to [classic130/ZERO-X-Bypass-Jailbreak](https://github.com/classic130/ZERO-X-Bypass-Jailbreak)
   > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
+
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
+  > Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [google/netkat](https://github.com/google/netkat)
+  > Domain specific language (DSL) and system for specifying, programming, and reasoning about packet-sw...
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
@@ -68,9 +77,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
   > Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd...
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [sungkue/FormFrame](https://github.com/sungkue/FormFrame)
+  > Zero-dependency pure-Rust (0% GPU) cross-platform headless 3D CLI (Windows/macOS/Linux) for AI agent...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [thebabush/turboflex](https://github.com/thebabush/turboflex)
+  > Reflexion models 🦀
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mrbeandev/dsh-hypercompact](https://github.com/mrbeandev/dsh-hypercompact)
+  > Deterministic, zero-LLM, byte-budget context compaction for DeepSeek Harness, with byte-exact recall...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zouyee/dmlx](https://github.com/zouyee/dmlx)
+  > Big models. Small Macs. Zero excuses.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
@@ -90,5 +107,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 18:13:59 UTC*
+*Last updated at 2026-12-07 19:09:38 UTC*
 *Historical records are stored in the `archive` directory.*
