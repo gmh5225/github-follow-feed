@@ -71,6 +71,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Dafny is a verification-aware programming language
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [astrio-labs/veripy](https://github.com/astrio-labs/veripy)
   > A verification toolchain for Typed Python [Research Prototype]
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [boxed/mutmut](https://github.com/boxed/mutmut)
+  > Mutation testing system
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [sixty-north/cosmic-ray](https://github.com/sixty-north/cosmic-ray)
+  > Mutation testing for Python
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [supercorp-ai/supercov](https://github.com/supercorp-ai/supercov)
+  > Coverage for coding agents
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) to [classic130/ZERO-X-Bypass-Jailbreak](https://github.com/classic130/ZERO-X-Bypass-Jailbreak)
@@ -85,6 +91,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
   > An MLIR-based lifter and deobfuscator for obfuscated code. x86-64 · i386 · AArch64 · ARMv7 · eBPF · ...
+
+### [funkemunky](https://github.com/funkemunky)
+- 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [HarvsG/ha-glinet4-integration](https://github.com/HarvsG/ha-glinet4-integration) to [funkemunky/ha-glinet4-integration](https://github.com/funkemunky/ha-glinet4-integration)
+  > Home Assistant custom component for GL.iNet routers running 4.X firmware.
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
@@ -106,12 +116,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx)
   > Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [superSniper4576154/shader-extract](https://github.com/superSniper4576154/shader-extract)
-  > Scan a directory tree for embedded binaries by file extension and byte signature, and extract them w...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [uditgoenka/ubench](https://github.com/uditgoenka/ubench)
-  > Four agent skills for Claude Code and Codex: plan, build, bug-hunt and restructure code with measure...
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
   > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
@@ -130,5 +134,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 21:10:21 UTC*
+*Last updated at 2026-12-07 22:10:55 UTC*
 *Historical records are stored in the `archive` directory.*
