@@ -45,7 +45,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
-  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+  > An MLIR-based lifter and deobfuscator for obfuscated code. x86-64 · i386 · AArch64 · ARMv7 · eBPF · ...
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
@@ -59,9 +59,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
   > FinRL®:  Financial Reinforcement Learning. 🔥
 
-### [minaminao](https://github.com/minaminao)
-- 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
-  > A serving & post-training framework for AWS Trainium
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+  > Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT)
@@ -84,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 15:11:34 UTC*
+*Last updated at 2026-12-07 16:12:52 UTC*
 *Historical records are stored in the `archive` directory.*
