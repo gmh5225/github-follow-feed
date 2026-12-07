@@ -47,6 +47,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [FiveDirections/OpTC-data](https://github.com/FiveDirections/OpTC-data)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [openrewrite/rewrite](https://github.com/openrewrite/rewrite)
+  > Automated mass refactoring of source code.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [pyrefly-org/pyrefly](https://github.com/pyrefly-org/pyrefly)
+  > A fast type checker and language server for Python
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [schemathesis/schemathesis](https://github.com/schemathesis/schemathesis)
+  > Catch API bugs before your users do
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [tach-org/tach](https://github.com/tach-org/tach)
+  > A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Instal...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [opengrep/opengrep](https://github.com/opengrep/opengrep)
+  > 🔎 Static code analysis engine to find security issues in code.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [dafny-lang/dafny](https://github.com/dafny-lang/dafny)
+  > Dafny is a verification-aware programming language
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) to [classic130/ZERO-X-Bypass-Jailbreak](https://github.com/classic130/ZERO-X-Bypass-Jailbreak)
@@ -79,15 +91,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd...
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [sungkue/FormFrame](https://github.com/sungkue/FormFrame)
   > Zero-dependency pure-Rust (0% GPU) cross-platform headless 3D CLI (Windows/macOS/Linux) for AI agent...
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx)
+  > Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [thebabush/turboflex](https://github.com/thebabush/turboflex)
-  > Reflexion models 🦀
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mrbeandev/dsh-hypercompact](https://github.com/mrbeandev/dsh-hypercompact)
-  > Deterministic, zero-LLM, byte-budget context compaction for DeepSeek Harness, with byte-exact recall...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zouyee/dmlx](https://github.com/zouyee/dmlx)
-  > Big models. Small Macs. Zero excuses.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [superSniper4576154/shader-extract](https://github.com/superSniper4576154/shader-extract)
+  > Scan a directory tree for embedded binaries by file extension and byte signature, and extract them w...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [uditgoenka/ubench](https://github.com/uditgoenka/ubench)
+  > Four agent skills for Claude Code and Codex: plan, build, bug-hunt and restructure code with measure...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
@@ -107,5 +118,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 19:09:38 UTC*
+*Last updated at 2026-12-07 20:10:46 UTC*
 *Historical records are stored in the `archive` directory.*
