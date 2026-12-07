@@ -46,13 +46,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
   > Game-Anything: Play Games. Learn Anything
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [garrytan/gstack](https://github.com/garrytan/gstack)
+  > Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry th...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [garrytan/gbrain](https://github.com/garrytan/gbrain)
+  > Garry's Opinionated OpenClaw/Hermes Agent Brain
+
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [joeldeteves/qwengine](https://github.com/joeldeteves/qwengine)
-  > C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
@@ -68,5 +70,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 08:18:01 UTC*
+*Last updated at 2026-12-07 09:16:39 UTC*
 *Historical records are stored in the `archive` directory.*
