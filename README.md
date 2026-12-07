@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)
+  > Fullstack app framework for web, desktop, and mobile.
+
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Cloud-Architekt/EntraOps](https://github.com/Cloud-Architekt/EntraOps)
   > Community project to classify, identify and protect your privileges based on Enterprise Access Model...
@@ -47,6 +51,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [grittygrease/ecdlp.live](https://github.com/grittygrease/ecdlp.live)
   > Daily Elliptic Curve Discrete Log Arena & Cryptographic Canary anchored to drand quicknet
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [hdevalence/libmerlin](https://github.com/hdevalence/libmerlin)
+  > A single-file C library providing Merlin transcripts.
 
 ### [simonw](https://github.com/simonw)
 - 🌟 👤 [simonw](https://github.com/simonw) Starred [ChetasLua/pelican-ride](https://github.com/ChetasLua/pelican-ride)
@@ -54,5 +60,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 05:13:45 UTC*
+*Last updated at 2026-12-07 06:28:22 UTC*
 *Historical records are stored in the `archive` directory.*
