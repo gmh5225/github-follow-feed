@@ -42,6 +42,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [joeldeteves/qwengine](https://github.com/joeldeteves/qwengine)
+  > C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
   > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
@@ -54,11 +58,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [hdevalence/libmerlin](https://github.com/hdevalence/libmerlin)
   > A single-file C library providing Merlin transcripts.
 
-### [simonw](https://github.com/simonw)
-- 🌟 👤 [simonw](https://github.com/simonw) Starred [ChetasLua/pelican-ride](https://github.com/ChetasLua/pelican-ride)
-  > pelican.ride -- a 100% pure-code, zero-asset, pure-ASCII 3D SDF raymarched pelican on a bicycle rend...
-
 
 ---
-*Last updated at 2026-12-07 06:28:22 UTC*
+*Last updated at 2026-12-07 07:16:03 UTC*
 *Historical records are stored in the `archive` directory.*
