@@ -15,6 +15,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Community project to classify, identify and protect your privileges based on Enterprise Access Model...
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [fr4nsyz/PAC](https://github.com/fr4nsyz/PAC)
   > Pointer Authentication Codes (MacOS)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [TheManticoreProject/Manticore](https://github.com/TheManticoreProject/Manticore)
+  > A cross platform library to write offensive and defensive security tools in Go
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) to [CrackerCat/vphone-windows](https://github.com/CrackerCat/vphone-windows)
@@ -84,5 +86,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 16:12:52 UTC*
+*Last updated at 2026-12-07 17:10:44 UTC*
 *Historical records are stored in the `archive` directory.*
