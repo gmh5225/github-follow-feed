@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Ben-Lichtman](https://github.com/Ben-Lichtman)
 - 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)
   > Fullstack app framework for web, desktop, and mobile.
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [laravel/rust](https://github.com/laravel/rust)
+  > Laravel Rust is a full-stack web framework for ambitious applications.
 
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Cloud-Architekt/EntraOps](https://github.com/Cloud-Architekt/EntraOps)
@@ -59,6 +61,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
   > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Componentopierce/redec](https://github.com/Componentopierce/redec)
+  > Fast multithreaded x86/x64 decompiler in Rust. Headless CLI and MCP server for Claude, a quick helpe...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn)
+  > Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of H...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic)
+  > Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and ...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
@@ -70,5 +78,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 09:16:39 UTC*
+*Last updated at 2026-12-07 10:12:21 UTC*
 *Historical records are stored in the `archive` directory.*
