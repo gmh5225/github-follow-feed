@@ -63,6 +63,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT)
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
   > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
@@ -71,11 +74,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [hdevalence/libmerlin](https://github.com/hdevalence/libmerlin)
   > A single-file C library providing Merlin transcripts.
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [attaxr/skill-studio](https://github.com/attaxr/skill-studio)
+  > Write, review and export agent skills (SKILL.md files) in one place.
+
 ### [tiann](https://github.com/tiann)
 - 🌟 👤 [tiann](https://github.com/tiann) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
   > macOS sandbox escape via MediaLibraryServicevia symlink substitution (macOS 27.2.1)
 
 
 ---
-*Last updated at 2026-12-07 14:13:02 UTC*
+*Last updated at 2026-12-07 15:11:34 UTC*
 *Historical records are stored in the `archive` directory.*
