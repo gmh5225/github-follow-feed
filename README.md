@@ -18,7 +18,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
 
+### [mrexodia](https://github.com/mrexodia)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
+  > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
+  > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
+
 
 ---
-*Last updated at 2026-12-07 03:16:43 UTC*
+*Last updated at 2026-12-07 04:15:18 UTC*
 *Historical records are stored in the `archive` directory.*
