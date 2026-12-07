@@ -53,10 +53,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry th...
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [garrytan/gbrain](https://github.com/garrytan/gbrain)
   > Garry's Opinionated OpenClaw/Hermes Agent Brain
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
+  > FinRL®:  Financial Reinforcement Learning. 🔥
 
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction)
+  > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
@@ -78,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 11:11:24 UTC*
+*Last updated at 2026-12-07 12:17:03 UTC*
 *Historical records are stored in the `archive` directory.*
