@@ -115,6 +115,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Zero-dependency pure-Rust (0% GPU) cross-platform headless 3D CLI (Windows/macOS/Linux) for AI agent...
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [francosae/maneki-vfx](https://github.com/francosae/maneki-vfx)
   > Game VFX for Godot 4, written as JSON that compiles to GLSL. A Godot addon and an agent skill. MIT.
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [zortos293/Lichii](https://github.com/zortos293/Lichii)
+  > VERY experimental Nintendo Switch 2 emulator
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [miuuyy/Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS)
+  > A self-evolving agentic OS. A new architecture for agent execution, built on operating-system princi...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [spelabs-ai/tstt](https://github.com/spelabs-ai/tstt)
+  > Speech to text that never leaves your device. Tiny, fast C99 engine for CPU and WebAssembly.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [jraw95/llama-flashalign](https://github.com/jraw95/llama-flashalign)
+  > Live FP32 orthogonal residual projection (FlashAlign) and single-load GGUF direction extractor for l...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
@@ -127,6 +137,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [attaxr/skill-studio](https://github.com/attaxr/skill-studio)
   > Write, review and export agent skills (SKILL.md files) in one place.
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [0xfe-project/eta](https://github.com/0xfe-project/eta)
+  > Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
 
 ### [tiann](https://github.com/tiann)
 - 🌟 👤 [tiann](https://github.com/tiann) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
@@ -134,5 +146,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 22:10:55 UTC*
+*Last updated at 2026-12-07 23:11:01 UTC*
 *Historical records are stored in the `archive` directory.*
