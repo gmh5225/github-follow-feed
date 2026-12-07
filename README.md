@@ -36,6 +36,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) to [CrackerCat/nekodrop](https://github.com/CrackerCat/nekodrop)
   > 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或...
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [jasonbrianhall/nes2cpp](https://github.com/jasonbrianhall/nes2cpp)
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) to [classic130/ZERO-X-Bypass-Jailbreak](https://github.com/classic130/ZERO-X-Bypass-Jailbreak)
   > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
@@ -60,20 +63,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [uw-syfi/merlin](https://github.com/uw-syfi/merlin)
   > A serving & post-training framework for AWS Trainium
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction)
-  > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
-
-### [mrexodia](https://github.com/mrexodia)
-- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [nicobailon/pi-cached-compaction](https://github.com/nicobailon/pi-cached-compaction) to [mrexodia/pi-cached-compaction](https://github.com/mrexodia/pi-cached-compaction)
-  > Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Componentopierce/redec](https://github.com/Componentopierce/redec)
-  > Fast multithreaded x86/x64 decompiler in Rust. Headless CLI and MCP server for Claude, a quick helpe...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn)
-  > Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of H...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic)
-  > Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and ...
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [adrbn/bo2-mac](https://github.com/adrbn/bo2-mac)
   > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
@@ -82,7 +71,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [hdevalence/libmerlin](https://github.com/hdevalence/libmerlin)
   > A single-file C library providing Merlin transcripts.
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
+  > macOS sandbox escape via MediaLibraryServicevia symlink substitution (macOS 27.2.1)
+
 
 ---
-*Last updated at 2026-12-07 12:17:03 UTC*
+*Last updated at 2026-12-07 13:13:13 UTC*
 *Historical records are stored in the `archive` directory.*
