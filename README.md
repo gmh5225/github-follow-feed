@@ -17,6 +17,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Pointer Authentication Codes (MacOS)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [TheManticoreProject/Manticore](https://github.com/TheManticoreProject/Manticore)
   > A cross platform library to write offensive and defensive security tools in Go
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Pwnsat/FlatSat](https://github.com/Pwnsat/FlatSat)
+  > Flatsat v1.0 is a hardware based platform for aerospace cybersecurity research
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) to [CrackerCat/vphone-windows](https://github.com/CrackerCat/vphone-windows)
@@ -45,6 +47,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [MxIris-Reverse-Engineering/RuntimeViewer](https://github.com/MxIris-Reverse-Engineering/RuntimeViewer)
   > Objective-C & Swift Runtime Viewer for macOS and iOS
 
+### [ahmet](https://github.com/ahmet)
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [alesha-pro/inference-optimization-playbook](https://github.com/alesha-pro/inference-optimization-playbook)
+  > 97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): w...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+  > Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on ...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia)
+  > Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 to...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [FiveDirections/OpTC-data](https://github.com/FiveDirections/OpTC-data)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [openrewrite/rewrite](https://github.com/openrewrite/rewrite)
@@ -59,6 +69,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 🔎 Static code analysis engine to find security issues in code.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [dafny-lang/dafny](https://github.com/dafny-lang/dafny)
   > Dafny is a verification-aware programming language
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [astrio-labs/veripy](https://github.com/astrio-labs/veripy)
+  > A verification toolchain for Typed Python [Research Prototype]
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) to [classic130/ZERO-X-Bypass-Jailbreak](https://github.com/classic130/ZERO-X-Bypass-Jailbreak)
@@ -118,5 +130,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-07 20:10:46 UTC*
+*Last updated at 2026-12-07 21:10:21 UTC*
 *Historical records are stored in the `archive` directory.*
