@@ -19,10 +19,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [CrackerCat/zword](https://github.com/CrackerCat/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
-### [MaskRay](https://github.com/MaskRay)
-- 🍴 👤 [MaskRay](https://github.com/MaskRay) Forked [u-boot/u-boot](https://github.com/u-boot/u-boot) to [MaskRay/u-boot](https://github.com/MaskRay/u-boot)
-  > "Das U-Boot" Source Tree
-
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sgi-demos/sgi-demos](https://github.com/sgi-demos/sgi-demos)
   > SGI demos from long ago, running in your browser today.
@@ -75,6 +71,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
   > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
+  > MCP Filesystem Tools
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
   > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
@@ -92,11 +92,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [semihcevik/hwidspoofer](https://github.com/semihcevik/hwidspoofer)
   > HardwareID Spoofer using kernelmode
 
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [asg017/dbshare.town](https://github.com/asg017/dbshare.town)
+  > ATProto site for sharing databases with others
+
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
 
 ---
-*Last updated at 2026-12-08 18:14:12 UTC*
+*Last updated at 2026-12-08 19:09:34 UTC*
 *Historical records are stored in the `archive` directory.*
