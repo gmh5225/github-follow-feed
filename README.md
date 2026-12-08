@@ -76,21 +76,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > DFIR analyzer for Windows forensic artifacts
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jundot/omlx](https://github.com/jundot/omlx)
   > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DhruvAtreja/open-uncensored-desktop](https://github.com/DhruvAtreja/open-uncensored-desktop)
+  > Desktop agent for uncensored models: chat, or let it read, write and run code. From openuncensored.c...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
   > MCP Filesystem Tools
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
-  > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HawkBearPig/ergo-exl3](https://github.com/HawkBearPig/ergo-exl3)
-- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [larpcity/larp](https://github.com/larpcity/larp) to [mrexodia/larp](https://github.com/mrexodia/larp)
-  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [BradleyFarquharson/cohere-metal](https://github.com/BradleyFarquharson/cohere-metal)
-  > Cohere Transcribe 2.0 Nano on hand-written Metal kernels: 397x real time on an M5 Pro, same accuracy...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [PcificLtd/perence](https://github.com/PcificLtd/perence)
-  > Native Rust + CUDA inference engine for Qwen4-35B-A3B-NVFP4 + DFlash2 on NVIDIA Blackwell GPUs
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
@@ -104,5 +99,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 20:11:34 UTC*
+*Last updated at 2026-12-08 21:10:37 UTC*
 *Historical records are stored in the `archive` directory.*
