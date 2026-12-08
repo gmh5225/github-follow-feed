@@ -35,6 +35,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [killvxk/CVE-2026-118148_POC](https://github.com/killvxk/CVE-2026-118148_POC) to [classic130/CVE-2026-118148_POC](https://github.com/classic130/CVE-2026-118148_POC)
   > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
 
+### [dcbuild3r](https://github.com/dcbuild3r)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [google/anneal](https://github.com/google/anneal)
+  > Formal verification for Rust programs in Lean 4
+
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [gfire-sigs/gvx](https://github.com/gfire-sigs/gvx)
   > gVisor Everywhere!
@@ -43,9 +47,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [nanocodexyz/nanorust](https://github.com/nanocodexyz/nanorust)
+  > A Rust compiler backend for agent swarms: rustc MIR to its own SSA IR, x86-64 and AArch64 machine co...
+
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [verse-lab/loom](https://github.com/verse-lab/loom)
   > Loom is a framework for automated generation of foundational multi-modal verifiers. This repository ...
+- 🍴 👤 [keiichiw](https://github.com/keiichiw) Forked [weltling/virtio-villain](https://github.com/weltling/virtio-villain) to [keiichiw/virtio-villain](https://github.com/keiichiw/virtio-villain)
+  > Battle test virtio device models
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC)
@@ -93,11 +103,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [semihcevik/hwidspoofer](https://github.com/semihcevik/hwidspoofer)
   > HardwareID Spoofer using kernelmode
 
-### [swisskyrepo](https://github.com/swisskyrepo)
-- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
-  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
-
 
 ---
-*Last updated at 2026-12-08 21:10:37 UTC*
+*Last updated at 2026-12-08 22:09:30 UTC*
 *Historical records are stored in the `archive` directory.*
