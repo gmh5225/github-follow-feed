@@ -48,6 +48,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me)
   > A side channel attack on the Cell Broadband Engine SPE rom
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
@@ -59,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 10:11:44 UTC*
+*Last updated at 2026-12-08 11:10:53 UTC*
 *Historical records are stored in the `archive` directory.*
