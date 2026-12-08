@@ -4,12 +4,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [0xSero](https://github.com/0xSero)
-- 🍴 👤 [0xSero](https://github.com/0xSero) Forked [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) to [0xSero/x-algorithm](https://github.com/0xSero/x-algorithm)
-  > Algorithm powering the For You feed on X
-- 🌟 👤 [0xSero](https://github.com/0xSero) Starred [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)
-  > Algorithm powering the For You feed on X
-
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT) to [CrackerCat/ObfuscationGT](https://github.com/CrackerCat/ObfuscationGT)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService) to [CrackerCat/MediaLibraryService](https://github.com/CrackerCat/MediaLibraryService)
@@ -24,6 +18,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Call of Duty: Black Ops II statically recompiled from 32-bit x86 Windows to native ARM64 macOS: Remi...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [CrackerCat/zword](https://github.com/CrackerCat/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
+### [MaskRay](https://github.com/MaskRay)
+- 🍴 👤 [MaskRay](https://github.com/MaskRay) Forked [u-boot/u-boot](https://github.com/u-boot/u-boot) to [MaskRay/u-boot](https://github.com/MaskRay/u-boot)
+  > "Das U-Boot" Source Tree
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sgi-demos/sgi-demos](https://github.com/sgi-demos/sgi-demos)
@@ -85,6 +83,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [BradleyFarquharson/cohere-metal](https://github.com/BradleyFarquharson/cohere-metal)
   > Cohere Transcribe 2.0 Nano on hand-written Metal kernels: 397x real time on an M5 Pro, same accuracy...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [PcificLtd/perence](https://github.com/PcificLtd/perence)
+  > Native Rust + CUDA inference engine for Qwen4-35B-A3B-NVFP4 + DFlash2 on NVIDIA Blackwell GPUs
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
@@ -98,5 +98,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 17:10:37 UTC*
+*Last updated at 2026-12-08 18:14:12 UTC*
 *Historical records are stored in the `archive` directory.*
