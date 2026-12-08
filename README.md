@@ -19,11 +19,25 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [CrackerCat/zword](https://github.com/CrackerCat/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [killvxk/CVE-2026-118148_POC](https://github.com/killvxk/CVE-2026-118148_POC) to [classic130/CVE-2026-118148_POC](https://github.com/classic130/CVE-2026-118148_POC)
+  > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
+
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [verse-lab/loom](https://github.com/verse-lab/loom)
   > Loom is a framework for automated generation of foundational multi-modal verifiers. This repository ...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC)
+  > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) to [killvxk/CVE-2026-118148_POC](https://github.com/killvxk/CVE-2026-118148_POC)
+  > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mofan6/Moect](https://github.com/mofan6/Moect)
+  > Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me)
+  > A side channel attack on the Cell Broadband Engine SPE rom
+
 
 ---
-*Last updated at 2026-12-08 08:15:24 UTC*
+*Last updated at 2026-12-08 09:13:12 UTC*
 *Historical records are stored in the `archive` directory.*
