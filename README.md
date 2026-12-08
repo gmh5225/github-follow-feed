@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [google/anneal](https://github.com/google/anneal)
+  > Formal verification for Rust programs in Lean 4
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT) to [CrackerCat/ObfuscationGT](https://github.com/CrackerCat/ObfuscationGT)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService) to [CrackerCat/MediaLibraryService](https://github.com/CrackerCat/MediaLibraryService)
@@ -31,6 +35,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [nfzerox/VirtualIntelMacOnAppleSilicon](https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon)
   > Run every Intel version of macOS between Mac OS X Tiger 10.4 and macOS Tahoe 26 on Apple silicon wit...
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [killvxk/CVE-2026-118148_POC](https://github.com/killvxk/CVE-2026-118148_POC) to [classic130/CVE-2026-118148_POC](https://github.com/classic130/CVE-2026-118148_POC)
   > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
@@ -47,9 +55,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [nanocodexyz/nanorust](https://github.com/nanocodexyz/nanorust)
-  > A Rust compiler backend for agent swarms: rustc MIR to its own SSA IR, x86-64 and AArch64 machine co...
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
+  > Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.
 
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [verse-lab/loom](https://github.com/verse-lab/loom)
@@ -103,7 +111,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [semihcevik/hwidspoofer](https://github.com/semihcevik/hwidspoofer)
   > HardwareID Spoofer using kernelmode
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [seeARMS/keystone](https://github.com/seeARMS/keystone)
+  > A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descri...
+
 
 ---
-*Last updated at 2026-12-08 22:09:30 UTC*
+*Last updated at 2026-12-08 23:10:34 UTC*
 *Historical records are stored in the `archive` directory.*
