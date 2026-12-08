@@ -4,11 +4,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mxfp0/Qwen4-35B-A3B-NVFP4-RTX-5090](https://github.com/mxfp0/Qwen4-35B-A3B-NVFP4-RTX-5090)
-  > Serve Qwen4 35B-A3B NVFP4 on one RTX 5090 with Hyperflare, DFlash2, vision, 479K KV pool and 16 stre...
-
+Tracked users have no public activity today that matches the filter criteria.
 
 ---
-*Last updated at 2026-12-08 04:12:58 UTC*
+*Last updated at 2026-12-08 05:12:30 UTC*
 *Historical records are stored in the `archive` directory.*
