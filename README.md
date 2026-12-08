@@ -77,16 +77,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
   > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
-  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
-
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
   > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HawkBearPig/ergo-exl3](https://github.com/HawkBearPig/ergo-exl3)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [larpcity/larp](https://github.com/larpcity/larp) to [mrexodia/larp](https://github.com/mrexodia/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [BradleyFarquharson/cohere-metal](https://github.com/BradleyFarquharson/cohere-metal)
+  > Cohere Transcribe 2.0 Nano on hand-written Metal kernels: 397x real time on an M5 Pro, same accuracy...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
@@ -100,5 +98,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 16:13:30 UTC*
+*Last updated at 2026-12-08 17:10:37 UTC*
 *Historical records are stored in the `archive` directory.*
