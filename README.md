@@ -64,6 +64,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A side channel attack on the Cell Broadband Engine SPE rom
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal)
+  > OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) to [killvxk/awesome-osint-arsenal](https://github.com/killvxk/awesome-osint-arsenal)
+  > OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sleepy-zone/sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab)
+  > Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose ass...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [bts-io/codehawk](https://github.com/bts-io/codehawk)
+  > Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own mod...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow)
+  > 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-promp...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
+  > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
@@ -88,5 +100,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 14:11:47 UTC*
+*Last updated at 2026-12-08 15:11:16 UTC*
 *Historical records are stored in the `archive` directory.*
