@@ -70,6 +70,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-promp...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak)
   > ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · ...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos)
+  > Compile Linux into eBPF and make it a dynamically composable operating system
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Yamato-Security/juntei](https://github.com/Yamato-Security/juntei)
+  > DFIR analyzer for Windows forensic artifacts
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jundot/omlx](https://github.com/jundot/omlx)
+  > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
@@ -92,15 +98,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [semihcevik/hwidspoofer](https://github.com/semihcevik/hwidspoofer)
   > HardwareID Spoofer using kernelmode
 
-### [simonw](https://github.com/simonw)
-- 🌟 👤 [simonw](https://github.com/simonw) Starred [asg017/dbshare.town](https://github.com/asg017/dbshare.town)
-  > ATProto site for sharing databases with others
-
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
 
 ---
-*Last updated at 2026-12-08 19:09:34 UTC*
+*Last updated at 2026-12-08 20:11:34 UTC*
 *Historical records are stored in the `archive` directory.*
