@@ -19,7 +19,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [CrackerCat/zword](https://github.com/CrackerCat/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
+### [keiichiw](https://github.com/keiichiw)
+- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [verse-lab/loom](https://github.com/verse-lab/loom)
+  > Loom is a framework for automated generation of foundational multi-modal verifiers. This repository ...
+
 
 ---
-*Last updated at 2026-12-08 06:19:25 UTC*
+*Last updated at 2026-12-08 07:12:29 UTC*
 *Historical records are stored in the `archive` directory.*
