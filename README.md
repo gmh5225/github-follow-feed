@@ -19,9 +19,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [CrackerCat/zword](https://github.com/CrackerCat/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
+### [RicBent](https://github.com/RicBent)
+- 🌟 👤 [RicBent](https://github.com/RicBent) Starred [nfzerox/VirtualIntelMacOnAppleSilicon](https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon)
+  > Run every Intel version of macOS between Mac OS X Tiger 10.4 and macOS Tahoe 26 on Apple silicon wit...
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [killvxk/CVE-2026-118148_POC](https://github.com/killvxk/CVE-2026-118148_POC) to [classic130/CVE-2026-118148_POC](https://github.com/classic130/CVE-2026-118148_POC)
   > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
+
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [gfire-sigs/gvx](https://github.com/gfire-sigs/gvx)
+  > gVisor Everywhere!
+
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [larpcity/larp](https://github.com/larpcity/larp)
+  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [verse-lab/loom](https://github.com/verse-lab/loom)
@@ -37,7 +49,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me)
   > A side channel attack on the Cell Broadband Engine SPE rom
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
+  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
+
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 
 ---
-*Last updated at 2026-12-08 09:13:12 UTC*
+*Last updated at 2026-12-08 10:11:44 UTC*
 *Historical records are stored in the `archive` directory.*
