@@ -4,6 +4,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xSero](https://github.com/0xSero)
+- 🍴 👤 [0xSero](https://github.com/0xSero) Forked [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) to [0xSero/x-algorithm](https://github.com/0xSero/x-algorithm)
+  > Algorithm powering the For You feed on X
+- 🌟 👤 [0xSero](https://github.com/0xSero) Starred [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)
+  > Algorithm powering the For You feed on X
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [CDL-AsTra/ObfuscationGT](https://github.com/CDL-AsTra/ObfuscationGT) to [CrackerCat/ObfuscationGT](https://github.com/CrackerCat/ObfuscationGT)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService) to [CrackerCat/MediaLibraryService](https://github.com/CrackerCat/MediaLibraryService)
@@ -63,6 +69,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
+  > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HawkBearPig/ergo-exl3](https://github.com/HawkBearPig/ergo-exl3)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [larpcity/larp](https://github.com/larpcity/larp) to [mrexodia/larp](https://github.com/mrexodia/larp)
+  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
@@ -75,5 +88,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-08 12:17:11 UTC*
+*Last updated at 2026-12-08 13:11:57 UTC*
 *Historical records are stored in the `archive` directory.*
