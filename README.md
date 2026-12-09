@@ -51,9 +51,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
   > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
 
+### [hugsy](https://github.com/hugsy)
+- 🌟 👤 [hugsy](https://github.com/hugsy) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
+  > A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [getzep/graphiti](https://github.com/getzep/graphiti)
   > Build Real-Time Knowledge Graphs for AI Agents
+- 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [earendil-works/pi](https://github.com/earendil-works/pi)
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 ### [karalabe](https://github.com/karalabe)
 - 🌟 👤 [karalabe](https://github.com/karalabe) Starred [jundot/omlx](https://github.com/jundot/omlx)
@@ -116,5 +122,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 21:12:19 UTC*
+*Last updated at 2026-12-09 22:12:12 UTC*
 *Historical records are stored in the `archive` directory.*
