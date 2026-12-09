@@ -18,11 +18,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [857seif/don-pe-analyzer](https://github.com/857seif/don-pe-analyzer)
   > Dissect On Neutralized Static PE analyzer in Rust with GUI and CLI: triage, unpacking, entropy, beha...
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🚀 👤 [JoasASantos](https://github.com/JoasASantos) Made [JoasASantos/synapse](https://github.com/JoasASantos/synapse) public
+  > Multi-agent workflow orchestration: a visual canvas of agents, any model, bring your own subscriptio...
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
   > macOS sandbox escape via MediaLibraryService symlink substitution
+
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+  > Autonomous Hacking Agent for Red Team
 
 ### [can1357](https://github.com/can1357)
 - 🚀 👤 [can1357](https://github.com/can1357) Made [can1357/x2](https://github.com/can1357/x2) public
@@ -93,13 +101,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [34306/LLM_TFT](https://github.com/34306/LLM_TFT)
   > Pre-trained LLM (Qwen) to let it auto play TFT, trained with at least 40+ matched based on pro playe...
 
-### [weltling](https://github.com/weltling)
-- 🍴 👤 [weltling](https://github.com/weltling) Forked [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) to [weltling/rust-vmm](https://github.com/weltling/rust-vmm)
-  > The rust-vmm monorepo
-
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [acheron2302/trex-ida](https://github.com/acheron2302/trex-ida)
-
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
@@ -107,5 +108,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 18:14:32 UTC*
+*Last updated at 2026-12-09 19:10:02 UTC*
 *Historical records are stored in the `archive` directory.*
