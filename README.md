@@ -4,8 +4,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
+  > Suite and crypto challenge consisting of tiny to medium-sized Montgomery curve designed for the ECDL...
+
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 
 ---
-*Last updated at 2026-12-09 00:30:08 UTC*
+*Last updated at 2026-12-09 01:12:32 UTC*
 *Historical records are stored in the `archive` directory.*
