@@ -4,6 +4,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CalebFenton](https://github.com/CalebFenton)
+- 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
+  > Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),...
+- 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [fikrilal/agy-auth](https://github.com/fikrilal/agy-auth)
+  > Multi-account switcher for Google Antigravity CLI & Desktop (agy)
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) to [CrackerCat/CVE-2026-118148_POC](https://github.com/CrackerCat/CVE-2026-118148_POC)
   > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
@@ -34,11 +40,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
   > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
 
+### [karalabe](https://github.com/karalabe)
+- 🌟 👤 [karalabe](https://github.com/karalabe) Starred [jundot/omlx](https://github.com/jundot/omlx)
+  > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac...
+
+### [mattgodbolt](https://github.com/mattgodbolt)
+- 🍴 👤 [mattgodbolt](https://github.com/mattgodbolt) Forked [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) to [mattgodbolt/oss-scanner](https://github.com/mattgodbolt/oss-scanner)
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
   > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748)
   > PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request ...
+
+### [ocornut](https://github.com/ocornut)
+- 🌟 👤 [ocornut](https://github.com/ocornut) Starred [leegramling/imguiQtui](https://github.com/leegramling/imguiQtui)
+  > test with vsg imgui and qt ui files
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
@@ -48,6 +65,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [KOWX712/KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone)
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [VD171/VD-Google](https://github.com/VD171/VD-Google)
   > Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations...
+
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [paul-snively/mean-bean](https://github.com/paul-snively/mean-bean)
+  > Bean and Mean: the Ballmer's Peak Lean Verifiers.
+
+### [weltling](https://github.com/weltling)
+- 🍴 👤 [weltling](https://github.com/weltling) Forked [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) to [weltling/rust-vmm](https://github.com/weltling/rust-vmm)
+  > The rust-vmm monorepo
 
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [acheron2302/trex-ida](https://github.com/acheron2302/trex-ida)
@@ -59,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 12:20:15 UTC*
+*Last updated at 2026-12-09 13:13:56 UTC*
 *Historical records are stored in the `archive` directory.*
