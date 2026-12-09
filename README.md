@@ -44,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [karalabe](https://github.com/karalabe) Starred [jundot/omlx](https://github.com/jundot/omlx)
   > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac...
 
+### [keiichiw](https://github.com/keiichiw)
+- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [google/anneal](https://github.com/google/anneal)
+  > Formal verification for Rust programs in Lean 4
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
   > Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.
@@ -95,5 +99,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 14:14:26 UTC*
+*Last updated at 2026-12-09 15:13:28 UTC*
 *Historical records are stored in the `archive` directory.*
