@@ -23,10 +23,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
-
-### [danbev](https://github.com/danbev)
-- 🍴 👤 [danbev](https://github.com/danbev) Forked [ggml-org/llama-pages](https://github.com/ggml-org/llama-pages) to [danbev/llama-pages](https://github.com/danbev/llama-pages)
-  > The website for Llama (llama.app), the app that runs open models on your computer, powered by llama....
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
+  > macOS sandbox escape via MediaLibraryServicevia symlink substitution (macOS 27.2.1)
 
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
@@ -59,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 09:15:30 UTC*
+*Last updated at 2026-12-09 10:13:42 UTC*
 *Historical records are stored in the `archive` directory.*
