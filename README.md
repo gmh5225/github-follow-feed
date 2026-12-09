@@ -14,6 +14,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [fikrilal/agy-auth](https://github.com/fikrilal/agy-auth)
   > Multi-account switcher for Google Antigravity CLI & Desktop (agy)
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pornin/c-fn-dsa](https://github.com/pornin/c-fn-dsa)
+
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [857seif/don-pe-analyzer](https://github.com/857seif/don-pe-analyzer)
   > Dissect On Neutralized Static PE analyzer in Rust with GUI and CLI: triage, unpacking, entropy, beha...
@@ -47,6 +50,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
   > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
+
+### [jtriley2p](https://github.com/jtriley2p)
+- 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [getzep/graphiti](https://github.com/getzep/graphiti)
+  > Build Real-Time Knowledge Graphs for AI Agents
 
 ### [karalabe](https://github.com/karalabe)
 - 🌟 👤 [karalabe](https://github.com/karalabe) Starred [jundot/omlx](https://github.com/jundot/omlx)
@@ -84,10 +91,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [ocornut](https://github.com/ocornut)
 - 🌟 👤 [ocornut](https://github.com/ocornut) Starred [leegramling/imguiQtui](https://github.com/leegramling/imguiQtui)
   > test with vsg imgui and qt ui files
+- 🌟 👤 [ocornut](https://github.com/ocornut) Starred [Patitotective/ImThemes](https://github.com/Patitotective/ImThemes)
+  > Dear ImGui style browser and editor written in Nim
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
   > Suite and crypto challenge consisting of tiny to medium-sized Montgomery curve designed for the ECDL...
+
+### [oleavr](https://github.com/oleavr)
+- 🍴 👤 [oleavr](https://github.com/oleavr) Forked [lasarux/cfabric](https://github.com/lasarux/cfabric) to [frida-forks/cfabric](https://github.com/frida-forks/cfabric)
+  > Zero-dependency quad-target C99 JIT compiler, HLS→Verilog emitter, and bare-metal kernel compiler
 
 ### [osm0sis](https://github.com/osm0sis)
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [KOWX712/KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone)
@@ -108,5 +121,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 19:10:02 UTC*
+*Last updated at 2026-12-09 20:12:47 UTC*
 *Historical records are stored in the `archive` directory.*
