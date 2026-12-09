@@ -20,6 +20,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zhuchongba-01/dsh-breach](https://github.com/zhuchongba-01/dsh-breach) to [CrackerCat/dsh-breach](https://github.com/CrackerCat/dsh-breach)
   > DSH 插件：由 dsh-purge 剥离出的破甲单件 —— 提示词注入 + 可回滚宿主补丁引擎（本机结算 72 项）
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
+  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
+
 ### [danbev](https://github.com/danbev)
 - 🍴 👤 [danbev](https://github.com/danbev) Forked [ggml-org/llama-pages](https://github.com/ggml-org/llama-pages) to [danbev/llama-pages](https://github.com/danbev/llama-pages)
   > The website for Llama (llama.app), the app that runs open models on your computer, powered by llama....
@@ -27,6 +31,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
   > A next-generation test runner for Rust.
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
+  > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
@@ -40,8 +48,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack)
 
 
 ---
-*Last updated at 2026-12-09 07:15:04 UTC*
+*Last updated at 2026-12-09 08:18:12 UTC*
 *Historical records are stored in the `archive` directory.*
