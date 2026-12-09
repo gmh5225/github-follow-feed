@@ -30,7 +30,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
-  > macOS sandbox escape via MediaLibraryServicevia symlink substitution (macOS 27.2.1)
+  > macOS sandbox escape via MediaLibraryService symlink substitution
 
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
@@ -44,6 +44,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [karalabe](https://github.com/karalabe) Starred [jundot/omlx](https://github.com/jundot/omlx)
   > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
+  > Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [heluhule/sound-of-system](https://github.com/heluhule/sound-of-system)
+  > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [heluhule/sound-of-system](https://github.com/heluhule/sound-of-system) to [killvxk/sound-of-system](https://github.com/killvxk/sound-of-system)
+  > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
+
 ### [mattgodbolt](https://github.com/mattgodbolt)
 - 🍴 👤 [mattgodbolt](https://github.com/mattgodbolt) Forked [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) to [mattgodbolt/oss-scanner](https://github.com/mattgodbolt/oss-scanner)
 
@@ -52,6 +60,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748)
   > PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request ...
+
+### [n01e0](https://github.com/n01e0)
+- 🌟 👤 [n01e0](https://github.com/n01e0) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
+  > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
 
 ### [ocornut](https://github.com/ocornut)
 - 🌟 👤 [ocornut](https://github.com/ocornut) Starred [leegramling/imguiQtui](https://github.com/leegramling/imguiQtui)
@@ -66,9 +78,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [VD171/VD-Google](https://github.com/VD171/VD-Google)
   > Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations...
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [paul-snively/mean-bean](https://github.com/paul-snively/mean-bean)
-  > Bean and Mean: the Ballmer's Peak Lean Verifiers.
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Philogy/stupidly-simple-pq-signatures-solidity](https://github.com/Philogy/stupidly-simple-pq-signatures-solidity)
 
 ### [weltling](https://github.com/weltling)
 - 🍴 👤 [weltling](https://github.com/weltling) Forked [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) to [weltling/rust-vmm](https://github.com/weltling/rust-vmm)
@@ -84,5 +95,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 13:13:56 UTC*
+*Last updated at 2026-12-09 14:14:26 UTC*
 *Historical records are stored in the `archive` directory.*
