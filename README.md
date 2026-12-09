@@ -30,13 +30,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
   > A next-generation test runner for Rust.
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [vul337/CiRCLE](https://github.com/vul337/CiRCLE)
+  > CiRCLE: Recovering Complex Data Structures in Binaries beyond Fragmentation (IEEE S&P 2026)
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
   > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [antirez/cohere-asr.c](https://github.com/antirez/cohere-asr.c)
-  > Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
@@ -57,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 10:13:42 UTC*
+*Last updated at 2026-12-09 11:12:34 UTC*
 *Historical records are stored in the `archive` directory.*
