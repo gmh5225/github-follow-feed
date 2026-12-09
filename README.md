@@ -37,6 +37,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust ....
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [justrach/codegraff](https://github.com/justrach/codegraff)
   > graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia)
+  > Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 to...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
@@ -53,5 +55,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 05:14:42 UTC*
+*Last updated at 2026-12-09 06:23:23 UTC*
 *Historical records are stored in the `archive` directory.*
