@@ -36,6 +36,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
   > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [antirez/cohere-asr.c](https://github.com/antirez/cohere-asr.c)
+  > Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
   > Suite and crypto challenge consisting of tiny to medium-sized Montgomery curve designed for the ECDL...
@@ -45,6 +49,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [VD171/VD-Google](https://github.com/VD171/VD-Google)
   > Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations...
 
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [acheron2302/trex-ida](https://github.com/acheron2302/trex-ida)
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
@@ -52,5 +59,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 08:18:12 UTC*
+*Last updated at 2026-12-09 09:15:30 UTC*
 *Historical records are stored in the `archive` directory.*
