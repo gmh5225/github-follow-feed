@@ -72,6 +72,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [heluhule/sound-of-system](https://github.com/heluhule/sound-of-system) to [killvxk/sound-of-system](https://github.com/killvxk/sound-of-system)
   > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) to [killvxk/magnitude](https://github.com/killvxk/magnitude)
+  > Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
@@ -98,17 +100,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
   > Suite and crypto challenge consisting of tiny to medium-sized Montgomery curve designed for the ECDL...
 
-### [oleavr](https://github.com/oleavr)
-- 🍴 👤 [oleavr](https://github.com/oleavr) Forked [lasarux/cfabric](https://github.com/lasarux/cfabric) to [frida-forks/cfabric](https://github.com/frida-forks/cfabric)
-  > Zero-dependency quad-target C99 JIT compiler, HLS→Verilog emitter, and bare-metal kernel compiler
-
 ### [osm0sis](https://github.com/osm0sis)
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [KOWX712/KsuWebUIStandalone](https://github.com/KOWX712/KsuWebUIStandalone)
 - 🌟 👤 [osm0sis](https://github.com/osm0sis) Starred [VD171/VD-Google](https://github.com/VD171/VD-Google)
   > Your Google services (RCS, Gemini, Google Wallet, DroidGuard timestamps, Play Integrity attestations...
-
-### [pcaversaccio](https://github.com/pcaversaccio)
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Philogy/stupidly-simple-pq-signatures-solidity](https://github.com/Philogy/stupidly-simple-pq-signatures-solidity)
 
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [34306/LLM_TFT](https://github.com/34306/LLM_TFT)
@@ -121,5 +116,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 20:12:47 UTC*
+*Last updated at 2026-12-09 21:12:19 UTC*
 *Historical records are stored in the `archive` directory.*
