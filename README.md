@@ -10,27 +10,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [fikrilal/agy-auth](https://github.com/fikrilal/agy-auth)
   > Multi-account switcher for Google Antigravity CLI & Desktop (agy)
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Dannners/CVE-2026-118148_POC](https://github.com/Dannners/CVE-2026-118148_POC) to [CrackerCat/CVE-2026-118148_POC](https://github.com/CrackerCat/CVE-2026-118148_POC)
-  > PoC for CVE-2026-118148 - Active Directory msDS-HostServiceAccount link hijack leading to SPN-jackin...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [imjustprism/borer](https://github.com/imjustprism/borer) to [CrackerCat/borer](https://github.com/CrackerCat/borer)
-  > Blazing fast, Rust-based reverse engineering tool built for humans and AI. Next-generation binary an...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [EgeBalci/DriveLock-DiskProtection-LPE-PoC](https://github.com/EgeBalci/DriveLock-DiskProtection-LPE-PoC) to [CrackerCat/DriveLock-DiskProtection-LPE-PoC](https://github.com/CrackerCat/DriveLock-DiskProtection-LPE-PoC)
-  > DriveLock DiskProtection LPE PoC for DLCrypt.sys, the DriveLock SE “Encryption driver” (version 26.2...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [weidu12123/agy-route](https://github.com/weidu12123/agy-route) to [CrackerCat/agy-route](https://github.com/CrackerCat/agy-route)
-  > Per-account isolated egress router, Camoufox browser capsule, round-robin scheduler, and concurrent ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [chainreactors/cyber-harness](https://github.com/chainreactors/cyber-harness) to [CrackerCat/cyber-harness](https://github.com/CrackerCat/cyber-harness)
-  > AI-driven pi-like agent for cyber security — single binary for  pentest, red team, bug  bounty
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Cracked5pider/CodeCave](https://github.com/Cracked5pider/CodeCave) to [CrackerCat/CodeCave](https://github.com/CrackerCat/CodeCave)
-  > A bunch of scripts and code i wrote. 
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zhuchongba-01/dsh-breach](https://github.com/zhuchongba-01/dsh-breach) to [CrackerCat/dsh-breach](https://github.com/CrackerCat/dsh-breach)
-  > DSH 插件：由 dsh-purge 剥离出的破甲单件 —— 提示词注入 + 可回滚宿主补丁引擎（本机结算 72 项）
-
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
   > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
   > macOS sandbox escape via MediaLibraryService symlink substitution
+
+### [can1357](https://github.com/can1357)
+- 🚀 👤 [can1357](https://github.com/can1357) Made [can1357/x2](https://github.com/can1357/x2) public
+  > A Python 3.15 interpreter and Bun-compatible JavaScript/TypeScript runtime in Rust, with a tracing J...
 
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
@@ -47,6 +35,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [google/anneal](https://github.com/google/anneal)
   > Formal verification for Rust programs in Lean 4
+- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [google/lean-virtio](https://github.com/google/lean-virtio)
+  > An Executable Formal Specification of VIRTIO 1.4 in Lean 4
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
@@ -64,6 +54,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A powerful tool for automated LLM fuzzing. It is designed to help developers and security researcher...
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748)
   > PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request ...
+
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [x86rc/unthemidator](https://github.com/x86rc/unthemidator)
+  > An automated Themida / Code Virtualizer / WinLicense (v3.0-v4) unpacker and dump fixer tool
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack)
 
 ### [n01e0](https://github.com/n01e0)
 - 🌟 👤 [n01e0](https://github.com/n01e0) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
@@ -85,6 +80,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Philogy/stupidly-simple-pq-signatures-solidity](https://github.com/Philogy/stupidly-simple-pq-signatures-solidity)
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [34306/LLM_TFT](https://github.com/34306/LLM_TFT)
+  > Pre-trained LLM (Qwen) to let it auto play TFT, trained with at least 40+ matched based on pro playe...
+
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [rust-rocksdb/rust-rocksdb](https://github.com/rust-rocksdb/rust-rocksdb) to [lambdaclass/rust-rocksdb](https://github.com/lambdaclass/rust-rocksdb)
+  > rust wrapper for rocksdb
+
 ### [weltling](https://github.com/weltling)
 - 🍴 👤 [weltling](https://github.com/weltling) Forked [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) to [weltling/rust-vmm](https://github.com/weltling/rust-vmm)
   > The rust-vmm monorepo
@@ -99,5 +102,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 15:13:28 UTC*
+*Last updated at 2026-12-09 16:15:33 UTC*
 *Historical records are stored in the `archive` directory.*
