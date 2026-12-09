@@ -16,14 +16,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pornin/c-fn-dsa](https://github.com/pornin/c-fn-dsa)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack)
 
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [857seif/don-pe-analyzer](https://github.com/857seif/don-pe-analyzer)
   > Dissect On Neutralized Static PE analyzer in Rust with GUI and CLI: triage, unpacking, entropy, beha...
-
-### [JoasASantos](https://github.com/JoasASantos)
-- 🚀 👤 [JoasASantos](https://github.com/JoasASantos) Made [JoasASantos/synapse](https://github.com/JoasASantos/synapse) public
-  > Multi-agent workflow orchestration: a visual canvas of agents, any model, bring your own subscriptio...
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
@@ -38,6 +35,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [can1357](https://github.com/can1357)
 - 🚀 👤 [can1357](https://github.com/can1357) Made [can1357/x2](https://github.com/can1357/x2) public
   > A Python 3.15 interpreter and Bun-compatible JavaScript/TypeScript runtime in Rust, with a tracing J...
+
+### [dcbuild3r](https://github.com/dcbuild3r)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [reilabs/freigen](https://github.com/reilabs/freigen)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [Hugo0/voiceio](https://github.com/Hugo0/voiceio)
+  > Local, offline voice dictation for Linux & macOS that learns your voice. Runs Cohere Transcribe 2.0,...
 
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard)
@@ -122,5 +124,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 22:12:12 UTC*
+*Last updated at 2026-12-09 23:11:28 UTC*
 *Historical records are stored in the `archive` directory.*
