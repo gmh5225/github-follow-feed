@@ -20,25 +20,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zhuchongba-01/dsh-breach](https://github.com/zhuchongba-01/dsh-breach) to [CrackerCat/dsh-breach](https://github.com/CrackerCat/dsh-breach)
   > DSH 插件：由 dsh-purge 剥离出的破甲单件 —— 提示词注入 + 可回滚宿主补丁引擎（本机结算 72 项）
 
+### [danbev](https://github.com/danbev)
+- 🍴 👤 [danbev](https://github.com/danbev) Forked [ggml-org/llama-pages](https://github.com/ggml-org/llama-pages) to [danbev/llama-pages](https://github.com/danbev/llama-pages)
+  > The website for Llama (llama.app), the app that runs open models on your computer, powered by llama....
+
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
   > A next-generation test runner for Rust.
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [huangzhuzhu75-bit/game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard)
-  > Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [benthecarman/parity-bench](https://github.com/benthecarman/parity-bench)
-  > Standalone OpenAI-compatible evaluator for ReasonParity & VoiceParity v1.0
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [benthecarman/spellbreaker](https://github.com/benthecarman/spellbreaker)
-  > Attention-only uncensoring (Zero-SFT Bounded-IPO) and held-out evaluation suite for open-weight LLMs
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [existential-birds/merlin](https://github.com/existential-birds/merlin)
-  > Native Rust + Metal text-only LLM inference engine for Apple Silicon — direct safetensors/MLX loadin...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)
-  > Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust ....
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [justrach/codegraff](https://github.com/justrach/codegraff)
-  > graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia)
-  > Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 to...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [bikeshedders/littlemonty-suite](https://github.com/bikeshedders/littlemonty-suite)
@@ -55,5 +43,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 06:23:23 UTC*
+*Last updated at 2026-12-09 07:15:04 UTC*
 *Historical records are stored in the `archive` directory.*
