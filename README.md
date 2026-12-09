@@ -4,11 +4,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [ntdlll/ScyllaKilla](https://github.com/ntdlll/ScyllaKilla)
+  > windows x64 userland library that kills scyllahide. it uses direct syscalls, raw vs hooked api check...
+
 ### [CalebFenton](https://github.com/CalebFenton)
 - 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
   > Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),...
 - 🌟 👤 [CalebFenton](https://github.com/CalebFenton) Starred [fikrilal/agy-auth](https://github.com/fikrilal/agy-auth)
   > Multi-account switcher for Google Antigravity CLI & Desktop (agy)
+
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [857seif/don-pe-analyzer](https://github.com/857seif/don-pe-analyzer)
+  > Dissect On Neutralized Static PE analyzer in Rust with GUI and CLI: triage, unpacking, entropy, beha...
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
@@ -84,10 +92,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [34306/LLM_TFT](https://github.com/34306/LLM_TFT)
   > Pre-trained LLM (Qwen) to let it auto play TFT, trained with at least 40+ matched based on pro playe...
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [rust-rocksdb/rust-rocksdb](https://github.com/rust-rocksdb/rust-rocksdb) to [lambdaclass/rust-rocksdb](https://github.com/lambdaclass/rust-rocksdb)
-  > rust wrapper for rocksdb
-
 ### [weltling](https://github.com/weltling)
 - 🍴 👤 [weltling](https://github.com/weltling) Forked [rust-vmm/rust-vmm](https://github.com/rust-vmm/rust-vmm) to [weltling/rust-vmm](https://github.com/weltling/rust-vmm)
   > The rust-vmm monorepo
@@ -102,5 +106,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 16:15:33 UTC*
+*Last updated at 2026-12-09 17:10:59 UTC*
 *Historical records are stored in the `archive` directory.*
