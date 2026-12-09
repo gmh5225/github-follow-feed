@@ -28,6 +28,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🚀 👤 [can1357](https://github.com/can1357) Made [can1357/x2](https://github.com/can1357/x2) public
   > A Python 3.15 interpreter and Bun-compatible JavaScript/TypeScript runtime in Rust, with a tracing J...
 
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard)
+  > Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CP...
+
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [nextest-rs/nextest](https://github.com/nextest-rs/nextest)
   > A next-generation test runner for Rust.
@@ -53,9 +57,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [heluhule/sound-of-system](https://github.com/heluhule/sound-of-system) to [killvxk/sound-of-system](https://github.com/killvxk/sound-of-system)
   > Windows 11 standard-user to SYSTEM elevation-of-privilege chain write-up (CVE-2026-97799, CVE-2026-1...
-
-### [mattgodbolt](https://github.com/mattgodbolt)
-- 🍴 👤 [mattgodbolt](https://github.com/mattgodbolt) Forked [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) to [mattgodbolt/oss-scanner](https://github.com/mattgodbolt/oss-scanner)
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [cyberark/FuzzyAI](https://github.com/cyberark/FuzzyAI)
@@ -106,5 +107,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-09 17:10:59 UTC*
+*Last updated at 2026-12-09 18:14:32 UTC*
 *Historical records are stored in the `archive` directory.*
