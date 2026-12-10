@@ -41,14 +41,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > ELF-MN1 を Mac につないで、iOS 向け Unity アプリを立体表示するための補助アプリ（非公式）
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/RIFT](https://github.com/microsoft/RIFT)
-  > Rust Library Recognition Project for Rust Malware by the MSTIC-MIRAGE Team
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [lxe/inference-optimization](https://github.com/lxe/inference-optimization)
-  > A Markdown-first library of inference optimization techniques, with ranked search and a read-only AP...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [alesha-pro/video-memory-ctf](https://github.com/alesha-pro/video-memory-ctf)
-  > Video Memory CTF: decode a 16 MB AV1 video back into Qwen4-35B's live KV cache
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mrexodia/logging-proxy](https://github.com/mrexodia/logging-proxy)
-  > High performance reverse proxy for logging LLM traces (OpenRouter/LiteLLM)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gpillon/ignis](https://github.com/gpillon/ignis)
+  > An inference engine for NVIDIA RTX card card family, built for a coding agent and its subagents, and...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+  > Autonomous Hacking Agent for Red Team
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [scarface-decomp/scarface_decomp](https://github.com/scarface-decomp/scarface_decomp)
+  > Matching decompilation of Scarface: The World Is Yours (2006), PC version. For mods, fixes and prese...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zeroKilo/DebugInfoWorkbench](https://github.com/zeroKilo/DebugInfoWorkbench)
+  > AI-oriented Python toolkit for binary analysis, PDB and DWARF generation, debug information reconstr...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ioallocate/twilight-lib](https://github.com/ioallocate/twilight-lib)
+  > Twilight speeds up and makes the process of creating bin2bin packers/obfuscators way easier.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
@@ -57,6 +59,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [google/anneal](https://github.com/google/anneal)
   > Formal verification for Rust programs in Lean 4
+
+### [praeclarum](https://github.com/praeclarum)
+- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [nebari-dev/nebari-infrastructure-core](https://github.com/nebari-dev/nebari-infrastructure-core) to [praeclarum/nebari-infrastructure-core](https://github.com/praeclarum/nebari-infrastructure-core)
+  > CLI tool for managing Nebari cloud infrastructure using OpenTofu, ArgoCD, and GitOps
 
 ### [rui314](https://github.com/rui314)
 - 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
@@ -68,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 17:12:32 UTC*
+*Last updated at 2026-12-10 18:15:37 UTC*
 *Historical records are stored in the `archive` directory.*
