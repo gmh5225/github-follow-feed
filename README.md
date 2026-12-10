@@ -40,18 +40,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [YamaguchiAHI/MN1Hub](https://github.com/YamaguchiAHI/MN1Hub)
   > ELF-MN1 を Mac につないで、iOS 向け Unity アプリを立体表示するための補助アプリ（非公式）
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gpillon/ignis](https://github.com/gpillon/ignis)
-  > An inference engine for NVIDIA RTX card card family, built for a coding agent and its subagents, and...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-  > Autonomous Hacking Agent for Red Team
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [scarface-decomp/scarface_decomp](https://github.com/scarface-decomp/scarface_decomp)
-  > Matching decompilation of Scarface: The World Is Yours (2006), PC version. For mods, fixes and prese...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zeroKilo/DebugInfoWorkbench](https://github.com/zeroKilo/DebugInfoWorkbench)
-  > AI-oriented Python toolkit for binary analysis, PDB and DWARF generation, debug information reconstr...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ioallocate/twilight-lib](https://github.com/ioallocate/twilight-lib)
-  > Twilight speeds up and makes the process of creating bin2bin packers/obfuscators way easier.
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
   > Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode ...
@@ -64,6 +52,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [nebari-dev/nebari-infrastructure-core](https://github.com/nebari-dev/nebari-infrastructure-core) to [praeclarum/nebari-infrastructure-core](https://github.com/praeclarum/nebari-infrastructure-core)
   > CLI tool for managing Nebari cloud infrastructure using OpenTofu, ArgoCD, and GitOps
 
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [tinyBigGAMES/AdamLang](https://github.com/tinyBigGAMES/AdamLang)
+  > Adam is a self-hosted, Pascal/Oberon-inspired systems programming language. Its single-executable co...
+
 ### [rui314](https://github.com/rui314)
 - 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
   > Website for viewing the executable IA specification (external view). This combines data from the SDM...
@@ -74,5 +66,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 19:11:33 UTC*
+*Last updated at 2026-12-10 20:12:14 UTC*
 *Historical records are stored in the `archive` directory.*
