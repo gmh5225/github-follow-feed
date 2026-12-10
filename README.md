@@ -28,9 +28,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)
   > Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
 
+### [chfast](https://github.com/chfast)
+- 🍴 👤 [chfast](https://github.com/chfast) Forked [ethereum/lean-sphincs](https://github.com/ethereum/lean-sphincs) to [chfast/lean-sphincs](https://github.com/chfast/lean-sphincs)
+
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [lyramakesmusic/neuralese-leaker](https://github.com/lyramakesmusic/neuralese-leaker)
   > web app for chatting with llms on openrouter with leaked unabridged reasoning
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [nicosuave/memex](https://github.com/nicosuave/memex)
+  > Search Claude Code, Codex, Pi, OpenCode, Github Copilot & Cursor transcripts. Resume sessions. Track...
 
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [YamaguchiAHI/MN1Hub](https://github.com/YamaguchiAHI/MN1Hub)
@@ -50,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 09:15:18 UTC*
+*Last updated at 2026-12-10 10:13:51 UTC*
 *Historical records are stored in the `archive` directory.*
