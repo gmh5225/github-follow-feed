@@ -43,6 +43,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/RIFT](https://github.com/microsoft/RIFT)
   > Rust Library Recognition Project for Rust Malware by the MSTIC-MIRAGE Team
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [lxe/inference-optimization](https://github.com/lxe/inference-optimization)
+  > A Markdown-first library of inference optimization techniques, with ranked search and a read-only AP...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [alesha-pro/video-memory-ctf](https://github.com/alesha-pro/video-memory-ctf)
+  > Video Memory CTF: decode a 16 MB AV1 video back into Qwen4-35B's live KV cache
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
@@ -54,5 +58,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 11:12:43 UTC*
+*Last updated at 2026-12-10 12:21:08 UTC*
 *Historical records are stored in the `archive` directory.*
