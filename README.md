@@ -6,6 +6,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tiann/iDroid](https://github.com/tiann/iDroid) to [CrackerCat/iDroid](https://github.com/CrackerCat/iDroid)
+  > Open an app. You're in iOS.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) to [CrackerCat/NemesIIS-CVE-2026-142748](https://github.com/CrackerCat/NemesIIS-CVE-2026-142748)
   > NemesIIS-CVE-2026-142748-Exploit
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [heluhule/sound-of-system](https://github.com/heluhule/sound-of-system) to [CrackerCat/sound-of-system](https://github.com/CrackerCat/sound-of-system)
@@ -23,6 +24,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
   > Agent skills
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)
+  > Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
+
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [lyramakesmusic/neuralese-leaker](https://github.com/lyramakesmusic/neuralese-leaker)
   > web app for chatting with llms on openrouter with leaked unabridged reasoning
@@ -31,13 +36,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [YamaguchiAHI/MN1Hub](https://github.com/YamaguchiAHI/MN1Hub)
   > ELF-MN1 を Mac につないで、iOS 向け Unity アプリを立体表示するための補助アプリ（非公式）
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [oritera/Cairn](https://github.com/oritera/Cairn)
-  > Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration t...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [nefarius/nefcon](https://github.com/nefarius/nefcon)
-  > Windows device driver installation and management tool.
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiroKaku/Musa.Veil](https://github.com/MiroKaku/Musa.Veil)
-  > Collection of undocumented Windows API declarations.
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [intel/SDM](https://github.com/intel/SDM)
+  > Website for viewing the executable IA specification (external view). This combines data from the SDM...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
@@ -47,7 +48,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
   > Website for viewing the executable IA specification (external view). This combines data from the SDM...
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
+  > 📨 The ultimate agentic social media scheduling tool 🤖
+
 
 ---
-*Last updated at 2026-12-10 05:15:22 UTC*
+*Last updated at 2026-12-10 06:24:26 UTC*
 *Historical records are stored in the `archive` directory.*
