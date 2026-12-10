@@ -4,6 +4,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Calinou](https://github.com/Calinou)
+- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [tombi-toml/tombi](https://github.com/tombi-toml/tombi)
+  > TOML Formatter / Linter / Language Server
+- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [owenlamont/ryl](https://github.com/owenlamont/ryl)
+  > Fast YAML linter and formatter written in Rust
+- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [jdx/hk](https://github.com/jdx/hk)
+  > git hooks and project lints
+
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [radkawar/falco-forged-syscalls-poc](https://github.com/radkawar/falco-forged-syscalls-poc)
+  > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tiann/iDroid](https://github.com/tiann/iDroid) to [CrackerCat/iDroid](https://github.com/CrackerCat/iDroid)
   > Open an app. You're in iOS.
@@ -62,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 13:13:58 UTC*
+*Last updated at 2026-12-10 14:14:38 UTC*
 *Historical records are stored in the `archive` directory.*
