@@ -58,7 +58,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
   > Website for viewing the executable IA specification (external view). This combines data from the SDM...
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [falsidge/bedROP](https://github.com/falsidge/bedROP)
+  > Minecraft Bedrock switch entrypoint
+
 
 ---
-*Last updated at 2026-12-10 15:12:56 UTC*
+*Last updated at 2026-12-10 16:13:31 UTC*
 *Historical records are stored in the `archive` directory.*
