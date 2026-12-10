@@ -12,6 +12,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [jdx/hk](https://github.com/jdx/hk)
   > git hooks and project lints
 
+### [Coldzer0](https://github.com/Coldzer0)
+- 🍴 👤 [Coldzer0](https://github.com/Coldzer0) Forked [stefanoginella/herdr-powertools](https://github.com/stefanoginella/herdr-powertools) to [Coldzer0/herdr-powertools](https://github.com/Coldzer0/herdr-powertools)
+  > Collection of tools for the Herdr desktop app to feel closer to the code without constantly switchin...
+
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [radkawar/falco-forged-syscalls-poc](https://github.com/radkawar/falco-forged-syscalls-poc)
   > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
@@ -64,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 16:13:31 UTC*
+*Last updated at 2026-12-10 17:12:32 UTC*
 *Historical records are stored in the `archive` directory.*
