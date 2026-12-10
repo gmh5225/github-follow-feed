@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [jtriley2p](https://github.com/jtriley2p)
+- 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [lyramakesmusic/neuralese-leaker](https://github.com/lyramakesmusic/neuralese-leaker)
+  > web app for chatting with llms on openrouter with leaked unabridged reasoning
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [oritera/Cairn](https://github.com/oritera/Cairn)
   > Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration t...
@@ -18,5 +22,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 02:21:00 UTC*
+*Last updated at 2026-12-10 03:17:44 UTC*
 *Historical records are stored in the `archive` directory.*
