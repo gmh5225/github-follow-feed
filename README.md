@@ -36,6 +36,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [YamaguchiAHI/MN1Hub](https://github.com/YamaguchiAHI/MN1Hub)
   > ELF-MN1 を Mac につないで、iOS 向け Unity アプリを立体表示するための補助アプリ（非公式）
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/RIFT](https://github.com/microsoft/RIFT)
+  > Rust Library Recognition Project for Rust Malware by the MSTIC-MIRAGE Team
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
   > Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode ...
@@ -46,5 +50,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 08:18:13 UTC*
+*Last updated at 2026-12-10 09:15:18 UTC*
 *Historical records are stored in the `archive` directory.*
