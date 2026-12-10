@@ -52,11 +52,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
   > Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode ...
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [google/anneal](https://github.com/google/anneal)
+  > Formal verification for Rust programs in Lean 4
+
 ### [rui314](https://github.com/rui314)
 - 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
   > Website for viewing the executable IA specification (external view). This combines data from the SDM...
 
 
 ---
-*Last updated at 2026-12-10 12:21:08 UTC*
+*Last updated at 2026-12-10 13:13:58 UTC*
 *Historical records are stored in the `archive` directory.*
