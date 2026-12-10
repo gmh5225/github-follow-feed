@@ -19,6 +19,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [radkawar/falco-forged-syscalls-poc](https://github.com/radkawar/falco-forged-syscalls-poc)
   > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [idkhidden/lift8080](https://github.com/idkhidden/lift8080)
+  > lifting i8080 machine code to LLVM IR.
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
@@ -66,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-10 21:12:10 UTC*
+*Last updated at 2026-12-10 22:12:23 UTC*
 *Historical records are stored in the `archive` directory.*
