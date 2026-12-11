@@ -31,6 +31,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dopaxio/DopaDroid](https://github.com/dopaxio/DopaDroid) to [CrackerCat/DopaDroid](https://github.com/CrackerCat/DopaDroid)
   > Write code on an APK, elegantly.
 
+### [XINCGer](https://github.com/XINCGer)
+- 🌟 👤 [XINCGer](https://github.com/XINCGer) Starred [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Ernket/CodeScan-Artex](https://github.com/Ernket/CodeScan-Artex)
   > 二开artex的代码审计平台 | 新增本地反编译java依赖库 | 多账号管理     Code audit platform based on secondary development of Ar...
@@ -46,6 +49,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it soun...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
   > Open an app. You're in iOS.
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [benpturner/IISniperBOF](https://github.com/benpturner/IISniperBOF)
+  > BOF (Beacon Object File) implementation of [IISniper](https://github.com/ynsmroztas/IISniper)
 
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [Wataru-Nakata/mtsidon-fast](https://github.com/Wataru-Nakata/mtsidon-fast)
@@ -67,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 09:14:53 UTC*
+*Last updated at 2026-12-11 10:13:38 UTC*
 *Historical records are stored in the `archive` directory.*
