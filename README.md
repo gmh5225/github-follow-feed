@@ -71,6 +71,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on RTX 3090, 4090 & 5090 — auto DFlash2 (50...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [kindlingai/tessera](https://github.com/kindlingai/tessera)
   > A multi-platform inference engine (Metal, ROCm, CUDA, CPU) in Rust
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+  > Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+  > Fully autonomous AI Agents system capable of performing complex penetration testing tasks
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
+  > A tool to create a JScript file which loads a .NET v2 assembly from memory.
 
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
@@ -78,5 +86,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 13:13:01 UTC*
+*Last updated at 2026-12-11 14:14:43 UTC*
 *Historical records are stored in the `archive` directory.*
