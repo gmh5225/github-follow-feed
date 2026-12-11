@@ -123,6 +123,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > License-clean (MIT/Apache-2.0/CC-BY-4.0) verified on-policy dataset & reproduction scripts for 5-tar...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DavidBuchanan314/pcileech-fpga](https://github.com/DavidBuchanan314/pcileech-fpga)
   > FPGA modules used together with the PCILeech Direct Memory Access (DMA) Attack Software
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Morrowmake/fitq](https://github.com/Morrowmake/fitq)
+  > FITQ (Fewest-Instruction Trellis Quantization) — open weight-compression format, GPU quantizer, self...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
@@ -132,7 +134,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
 
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [prime-radiant-inc/toolsmith](https://github.com/prime-radiant-inc/toolsmith)
+  > Stops coding agents from writing throwaway helper scripts: a toolsmith subagent builds and catalogs ...
+
 
 ---
-*Last updated at 2026-12-11 20:13:12 UTC*
+*Last updated at 2026-12-11 21:11:48 UTC*
 *Historical records are stored in the `archive` directory.*
