@@ -29,11 +29,29 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Kaorrosi/A2AHound](https://github.com/Kaorrosi/A2AHound) to [CrackerCat/A2AHound](https://github.com/CrackerCat/A2AHound)
   > A2AHound maps the agents in your Agent2Agent (A2A) ecosystem into BloodHound as an OpenGraph extensi...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Ernket/CodeScan-Artex](https://github.com/Ernket/CodeScan-Artex)
+  > 二开artex的代码审计平台 | 新增本地反编译java依赖库 | 多账号管理     Code audit platform based on secondary development of Ar...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Cirius0310/qwen-engine-llama.cpp](https://github.com/Cirius0310/qwen-engine-llama.cpp)
+  > Private llama.cpp fork tuned for one model on one machine
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [CtrlcvsNya/QwenMacLab](https://github.com/CtrlcvsNya/QwenMacLab)
+  > 在一台 M1 Max 64GB 的 MacBook Pro 上，完全离线地跑 Qwen4-35B-A3B
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [chenwainuo/qwen4_fast](https://github.com/chenwainuo/qwen4_fast)
+  > Qwen4-35B-A3B compiled for your machine: native CUDA and Metal engines for 12 to 32 GB NVIDIA GPUs a...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop)
+  > 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it soun...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [youssofal/MTPLX](https://github.com/youssofal/MTPLX)
   > The project that brought MTP to the Mac, rebuilt in custom Metal. Run Qwen4-35B-A3B (Qwen 4 35B) at ...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [random-llama/dgx-spark-dsv41-1000gbs-recipe](https://github.com/random-llama/dgx-spark-dsv41-1000gbs-recipe)
   > BeastLlama v2 (Phase 17.1): Clean-room 2x DGX Spark setup playbook & profiles for DeepSeek-V4.1-Flas...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [satellitedown/qwengine](https://github.com/satellitedown/qwengine)
+  > Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on RTX 3090, 4090 & 5090 — auto DFlash2 (50...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [kindlingai/tessera](https://github.com/kindlingai/tessera)
+  > A multi-platform inference engine (Metal, ROCm, CUDA, CPU) in Rust
 
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
@@ -41,5 +59,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 05:14:54 UTC*
+*Last updated at 2026-12-11 06:23:52 UTC*
 *Historical records are stored in the `archive` directory.*
