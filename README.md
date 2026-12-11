@@ -28,6 +28,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Kaorrosi/A2AHound](https://github.com/Kaorrosi/A2AHound) to [CrackerCat/A2AHound](https://github.com/CrackerCat/A2AHound)
   > A2AHound maps the agents in your Agent2Agent (A2A) ecosystem into BloodHound as an OpenGraph extensi...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dopaxio/DopaDroid](https://github.com/dopaxio/DopaDroid) to [CrackerCat/DopaDroid](https://github.com/CrackerCat/DopaDroid)
+  > Write code on an APK, elegantly.
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Ernket/CodeScan-Artex](https://github.com/Ernket/CodeScan-Artex)
@@ -42,6 +44,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop)
   > 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it soun...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
+  > Open an app. You're in iOS.
+
+### [minaminao](https://github.com/minaminao)
+- 🌟 👤 [minaminao](https://github.com/minaminao) Starred [Wataru-Nakata/mtsidon-fast](https://github.com/Wataru-Nakata/mtsidon-fast)
+  > Fast standalone inference for MT-Sidon: TensorRT, Triton kernels and CUDA graph replay, with single ...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [youssofal/MTPLX](https://github.com/youssofal/MTPLX)
@@ -59,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 06:23:52 UTC*
+*Last updated at 2026-12-11 07:14:52 UTC*
 *Historical records are stored in the `archive` directory.*
