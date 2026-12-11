@@ -28,11 +28,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Kaorrosi/A2AHound](https://github.com/Kaorrosi/A2AHound) to [CrackerCat/A2AHound](https://github.com/CrackerCat/A2AHound)
   > A2AHound maps the agents in your Agent2Agent (A2A) ecosystem into BloodHound as an OpenGraph extensi...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dopaxio/DopaDroid](https://github.com/dopaxio/DopaDroid) to [CrackerCat/DopaDroid](https://github.com/CrackerCat/DopaDroid)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [GOD-XINGCHEN/DopaDroid-dopaxio](https://github.com/GOD-XINGCHEN/DopaDroid-dopaxio) to [CrackerCat/DopaDroid](https://github.com/CrackerCat/DopaDroid)
   > Write code on an APK, elegantly.
 
 ### [XINCGer](https://github.com/XINCGer)
 - 🌟 👤 [XINCGer](https://github.com/XINCGer) Starred [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+
+### [hypervisor](https://github.com/hypervisor)
+- 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
+  > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Ernket/CodeScan-Artex](https://github.com/Ernket/CodeScan-Artex)
@@ -74,5 +78,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 11:12:34 UTC*
+*Last updated at 2026-12-11 12:18:56 UTC*
 *Historical records are stored in the `archive` directory.*
