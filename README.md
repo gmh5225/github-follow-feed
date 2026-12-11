@@ -121,6 +121,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JordiPosthumus/spark-ds41f-loop-data](https://github.com/JordiPosthumus/spark-ds41f-loop-data)
   > License-clean (MIT/Apache-2.0/CC-BY-4.0) verified on-policy dataset & reproduction scripts for 5-tar...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DavidBuchanan314/pcileech-fpga](https://github.com/DavidBuchanan314/pcileech-fpga)
+  > FPGA modules used together with the PCILeech Direct Memory Access (DMA) Attack Software
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
@@ -132,5 +134,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 19:11:34 UTC*
+*Last updated at 2026-12-11 20:13:12 UTC*
 *Historical records are stored in the `archive` directory.*
