@@ -68,6 +68,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [shteeve3d/blender-wiggle-2](https://github.com/shteeve3d/blender-wiggle-2) to [classic130/blender-wiggle-2](https://github.com/classic130/blender-wiggle-2)
   > Rewrite of blender-wiggle with new features and physics
 
+### [eteran](https://github.com/eteran)
+- 🌟 👤 [eteran](https://github.com/eteran) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 ### [funkemunky](https://github.com/funkemunky)
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [DonSidro/LocalRock](https://github.com/DonSidro/LocalRock) to [funkemunky/LocalRock](https://github.com/funkemunky/LocalRock)
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [DonSidro/LocalRock-Web](https://github.com/DonSidro/LocalRock-Web) to [funkemunky/LocalRock-Web](https://github.com/funkemunky/LocalRock-Web)
@@ -130,6 +134,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
   > A tool to create a JScript file which loads a .NET v2 assembly from memory.
 
+### [praeclarum](https://github.com/praeclarum)
+- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [nebari-dev/nebi](https://github.com/nebari-dev/nebi) to [praeclarum/nebi](https://github.com/praeclarum/nebi)
+  > Server and CLI for managing multi-user Pixi environments
+
 ### [secretsquirrel](https://github.com/secretsquirrel)
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
@@ -140,5 +148,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 21:11:48 UTC*
+*Last updated at 2026-12-11 22:12:28 UTC*
 *Historical records are stored in the `archive` directory.*
