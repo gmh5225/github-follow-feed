@@ -68,9 +68,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [shteeve3d/blender-wiggle-2](https://github.com/shteeve3d/blender-wiggle-2) to [classic130/blender-wiggle-2](https://github.com/classic130/blender-wiggle-2)
   > Rewrite of blender-wiggle with new features and physics
 
+### [funkemunky](https://github.com/funkemunky)
+- 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [DonSidro/LocalRock](https://github.com/DonSidro/LocalRock) to [funkemunky/LocalRock](https://github.com/funkemunky/LocalRock)
+
 ### [hypervisor](https://github.com/hypervisor)
 - 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
   > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
+
+### [keiichiw](https://github.com/keiichiw)
+- 🍴 👤 [keiichiw](https://github.com/keiichiw) Forked [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) to [keiichiw/firecracker](https://github.com/keiichiw/firecracker)
+  > Secure and fast microVMs for serverless computing.
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Ernket/CodeScan-Artex](https://github.com/Ernket/CodeScan-Artex)
@@ -124,5 +131,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 17:12:07 UTC*
+*Last updated at 2026-12-11 18:15:52 UTC*
 *Historical records are stored in the `archive` directory.*
