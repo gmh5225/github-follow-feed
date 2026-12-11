@@ -1,72 +1,16 @@
-# Daily GitHub Activity (2026-12-10)
+# Daily GitHub Activity (2026-12-11)
 
 Today's public activity from users I follow plus `custom_users.txt` (updated every 15 minutes).
 
 ## Today's Activity
 
-### [Calinou](https://github.com/Calinou)
-- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [tombi-toml/tombi](https://github.com/tombi-toml/tombi)
-  > TOML Formatter / Linter / Language Server
-- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [owenlamont/ryl](https://github.com/owenlamont/ryl)
-  > Fast YAML linter and formatter written in Rust
-- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [jdx/hk](https://github.com/jdx/hk)
-  > git hooks and project lints
-
-### [Coldzer0](https://github.com/Coldzer0)
-- 🍴 👤 [Coldzer0](https://github.com/Coldzer0) Forked [stefanoginella/herdr-powertools](https://github.com/stefanoginella/herdr-powertools) to [Coldzer0/herdr-powertools](https://github.com/Coldzer0/herdr-powertools)
-  > Collection of tools for the Herdr desktop app to feel closer to the code without constantly switchin...
-
-### [Cracked5pider](https://github.com/Cracked5pider)
-- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [radkawar/falco-forged-syscalls-poc](https://github.com/radkawar/falco-forged-syscalls-poc)
-  > PoCs for three Falco 0.45.2 bugs: forged syscalls, spoofed paths, overwritten process state
-- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [idkhidden/lift8080](https://github.com/idkhidden/lift8080)
-  > lifting i8080 machine code to LLVM IR.
-
-### [Naville](https://github.com/Naville)
-- 🌟 👤 [Naville](https://github.com/Naville) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-  > Agent skills
-
-### [byt3bl33d3r](https://github.com/byt3bl33d3r)
-- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)
-  > Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
-
-### [jtriley2p](https://github.com/jtriley2p)
-- 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [lyramakesmusic/neuralese-leaker](https://github.com/lyramakesmusic/neuralese-leaker)
-  > web app for chatting with llms on openrouter with leaked unabridged reasoning
-
-### [mgeeky](https://github.com/mgeeky)
-- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [nicosuave/memex](https://github.com/nicosuave/memex)
-  > Search Claude Code, Codex, Pi, OpenCode, Github Copilot & Cursor transcripts. Resume sessions. Track...
-
-### [minaminao](https://github.com/minaminao)
-- 🌟 👤 [minaminao](https://github.com/minaminao) Starred [YamaguchiAHI/MN1Hub](https://github.com/YamaguchiAHI/MN1Hub)
-  > ELF-MN1 を Mac につないで、iOS 向け Unity アプリを立体表示するための補助アプリ（非公式）
-
-### [odzhan](https://github.com/odzhan)
-- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [zero2504/unhooking-from-pre-frozen-process](https://github.com/zero2504/unhooking-from-pre-frozen-process)
-  > Unhooking ntdll by reading clean syscall stubs from a process frozen via Job Object before usermode ...
-
-### [pcaversaccio](https://github.com/pcaversaccio)
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [google/anneal](https://github.com/google/anneal)
-  > Formal verification for Rust programs in Lean 4
-
-### [praeclarum](https://github.com/praeclarum)
-- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [nebari-dev/nebari-infrastructure-core](https://github.com/nebari-dev/nebari-infrastructure-core) to [praeclarum/nebari-infrastructure-core](https://github.com/praeclarum/nebari-infrastructure-core)
-  > CLI tool for managing Nebari cloud infrastructure using OpenTofu, ArgoCD, and GitOps
-
-### [raysan5](https://github.com/raysan5)
-- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [tinyBigGAMES/AdamLang](https://github.com/tinyBigGAMES/AdamLang)
-  > Adam is a self-hosted, Pascal/Oberon-inspired systems programming language. Its single-executable co...
-
-### [rui314](https://github.com/rui314)
-- 🌟 👤 [rui314](https://github.com/rui314) Starred [intel/SDM](https://github.com/intel/SDM)
-  > Website for viewing the executable IA specification (external view). This combines data from the SDM...
-
-### [swisskyrepo](https://github.com/swisskyrepo)
-- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [falsidge/bedROP](https://github.com/falsidge/bedROP)
-  > Minecraft Bedrock switch entrypoint
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [youssofal/MTPLX](https://github.com/youssofal/MTPLX)
+  > The project that brought MTP to the Mac, rebuilt in custom Metal. Run Qwen 4 35B (up to 274 tok/s lo...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [random-llama/dgx-spark-dsv41-1000gbs-recipe](https://github.com/random-llama/dgx-spark-dsv41-1000gbs-recipe)
+  > BeastLlama v2 (Phase 17.1): Clean-room 2x DGX Spark setup playbook & profiles for DeepSeek-V4.1-Flas...
 
 
 ---
-*Last updated at 2026-12-10 23:12:47 UTC*
+*Last updated at 2026-12-11 00:33:45 UTC*
 *Historical records are stored in the `archive` directory.*
