@@ -41,6 +41,30 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [ahmet](https://github.com/ahmet)
 - 🌟 👤 [ahmet](https://github.com/ahmet) Starred [CodeByPinar/damga](https://github.com/CodeByPinar/damga)
   > 5651 log imzalama aracı: güvenlik duvarı, DHCP ve hotspot kayıtlarını syslog ile toplar, her günü SH...
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
+
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) to [classic130/CVE-2026-142748](https://github.com/classic130/CVE-2026-142748)
+  > PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framework. One GET request ...
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [artellblender/springbones](https://github.com/artellblender/springbones) to [classic130/springbones](https://github.com/classic130/springbones)
+  > Blender addon to add spring/bouncy dynamic effect to bones
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [EricGuo5513/momask-codes](https://github.com/EricGuo5513/momask-codes) to [classic130/momask-codes](https://github.com/classic130/momask-codes)
+  > Official implementation of "MoMask: Generative Masked Modeling of 3D Human Motions (CVPR2024)"
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [GuyTevet/motion-diffusion-model](https://github.com/GuyTevet/motion-diffusion-model) to [classic130/motion-diffusion-model](https://github.com/classic130/motion-diffusion-model)
+  > The official PyTorch implementation of the paper "Human Motion Diffusion Model"
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) to [classic130/glTF-Transform](https://github.com/classic130/glTF-Transform)
+  > glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) to [classic130/TripoSR](https://github.com/classic130/TripoSR)
+  > TripoSR: Fast 3D Object Reconstruction from a Single Image
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [Stability-AI/stable-fast-3d](https://github.com/Stability-AI/stable-fast-3d) to [classic130/stable-fast-3d](https://github.com/classic130/stable-fast-3d)
+  > SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) to [classic130/UniRig](https://github.com/classic130/UniRig)
+  > [SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [Seed3D/MagicArticulate](https://github.com/Seed3D/MagicArticulate) to [classic130/MagicArticulate](https://github.com/classic130/MagicArticulate)
+  > [CVPR 2025] Official repository for “MagicArticulate: Make Your 3D Models Articulation-Ready”
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [shteeve3d/blender-wiggle-2](https://github.com/shteeve3d/blender-wiggle-2) to [classic130/blender-wiggle-2](https://github.com/classic130/blender-wiggle-2)
+  > Rewrite of blender-wiggle with new features and physics
 
 ### [hypervisor](https://github.com/hypervisor)
 - 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
@@ -85,6 +109,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [allenai/wildguard](https://github.com/allenai/wildguard)
   > Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JordiPosthumus/spark-ds41f-loop-data](https://github.com/JordiPosthumus/spark-ds41f-loop-data)
+  > License-clean (MIT/Apache-2.0/CC-BY-4.0) verified on-policy dataset & reproduction scripts for 5-tar...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
@@ -94,7 +120,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [leanEthereum/leanVM](https://github.com/leanEthereum/leanVM)
+  > Minimal zkVM for Ethereum.
+
 
 ---
-*Last updated at 2026-12-11 15:13:03 UTC*
+*Last updated at 2026-12-11 16:15:26 UTC*
 *Historical records are stored in the `archive` directory.*
