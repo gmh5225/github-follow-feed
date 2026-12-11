@@ -11,6 +11,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Read-only mirror of https://review.coreboot.org/coreboot.git. Synced every hour. We don't handle Pul...
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [google/wuffs](https://github.com/google/wuffs)
   > Wrangling Untrusted File Formats Safely
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [hackedteam/vector-edk](https://github.com/hackedteam/vector-edk)
+  > EFI Development Kit
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748) to [CrackerCat/CVE-2026-142748](https://github.com/CrackerCat/CVE-2026-142748)
@@ -120,11 +122,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [secretsquirrel](https://github.com/secretsquirrel) Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) to [secretsquirrel/artex](https://github.com/secretsquirrel/artex)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [leanEthereum/leanVM](https://github.com/leanEthereum/leanVM)
-  > Minimal zkVM for Ethereum.
-
 
 ---
-*Last updated at 2026-12-11 16:15:26 UTC*
+*Last updated at 2026-12-11 17:12:07 UTC*
 *Historical records are stored in the `archive` directory.*
