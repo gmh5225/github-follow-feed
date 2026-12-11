@@ -7,6 +7,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [openai/skills](https://github.com/openai/skills)
   > Skills Catalog for Codex
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [coreboot/coreboot](https://github.com/coreboot/coreboot)
+  > Read-only mirror of https://review.coreboot.org/coreboot.git. Synced every hour. We don't handle Pul...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [google/wuffs](https://github.com/google/wuffs)
+  > Wrangling Untrusted File Formats Safely
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748) to [CrackerCat/CVE-2026-142748](https://github.com/CrackerCat/CVE-2026-142748)
@@ -33,6 +37,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [XINCGer](https://github.com/XINCGer)
 - 🌟 👤 [XINCGer](https://github.com/XINCGer) Starred [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)
+
+### [ahmet](https://github.com/ahmet)
+- 🌟 👤 [ahmet](https://github.com/ahmet) Starred [CodeByPinar/damga](https://github.com/CodeByPinar/damga)
+  > 5651 log imzalama aracı: güvenlik duvarı, DHCP ve hotspot kayıtlarını syslog ile toplar, her günü SH...
 
 ### [hypervisor](https://github.com/hypervisor)
 - 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
@@ -75,6 +83,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
   > Fully autonomous AI Agents system capable of performing complex penetration testing tasks
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [allenai/wildguard](https://github.com/allenai/wildguard)
+  > Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [tyranid/DotNetToJScript](https://github.com/tyranid/DotNetToJScript)
@@ -86,5 +96,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-11 14:14:43 UTC*
+*Last updated at 2026-12-11 15:13:03 UTC*
 *Historical records are stored in the `archive` directory.*
