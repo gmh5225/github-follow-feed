@@ -29,6 +29,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [YOLOP0wn/iis2bleed-exploit](https://github.com/YOLOP0wn/iis2bleed-exploit) to [CrackerCat/iis2bleed-exploit](https://github.com/CrackerCat/iis2bleed-exploit)
   > Exploit for CVE-2026-145705 aka iis2bleed
 
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
+  > reims-vgpu is an experimental virtual GPU for macOS guests
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
+  > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
   > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
@@ -39,11 +45,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
   > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
+  > Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock ...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
   > A post exploitation framework / C2 for advanced Red Team operations
 
 
 ---
-*Last updated at 2026-12-12 12:17:27 UTC*
+*Last updated at 2026-12-12 13:11:47 UTC*
 *Historical records are stored in the `archive` directory.*
