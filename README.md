@@ -4,9 +4,30 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CR3Swapper](https://github.com/CR3Swapper)
+- 🌟 👤 [CR3Swapper](https://github.com/CR3Swapper) Starred [CyberTacobell/faceit-physmem](https://github.com/CyberTacobell/faceit-physmem)
+  > Read arbitrary physical memory using FACEIT_AC.sys
+
 ### [Cr4sh](https://github.com/Cr4sh)
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [Starry2233/cve-2026-25262-poc](https://github.com/Starry2233/cve-2026-25262-poc)
   > CVE-2026-25262 (Qualcomm BootROM) deep-dive on the Black Hat Asia 2026 'A journey through Sahara' ta...
+
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [anshpay/simbox](https://github.com/anshpay/simbox) to [CrackerCat/simbox](https://github.com/CrackerCat/simbox)
+  > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) to [CrackerCat/SkillSpector](https://github.com/CrackerCat/SkillSpector)
+  > Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, pr...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-105519](https://github.com/dinosn/CVE-2026-105519) to [CrackerCat/CVE-2026-105519](https://github.com/CrackerCat/CVE-2026-105519)
+  > CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Au...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Feiman55/CVE-2026-98260-GhostKey](https://github.com/Feiman55/CVE-2026-98260-GhostKey) to [CrackerCat/Feiman55-CVE-2026-98260-GhostKey](https://github.com/CrackerCat/Feiman55-CVE-2026-98260-GhostKey)
+  > GhostKey - CVE-2026-98260 一键提权工具（Shizuku + NDK Native）
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [7ShIkI3/smbios-spoofer-rs](https://github.com/7ShIkI3/smbios-spoofer-rs) to [CrackerCat/smbios-spoofer-rs](https://github.com/CrackerCat/smbios-spoofer-rs)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Km851/amd-svm-hv](https://github.com/Km851/amd-svm-hv) to [CrackerCat/amd-svm-hv](https://github.com/CrackerCat/amd-svm-hv)
+  > Bare-metal AMD SVM hypervisor with stealth loader, EFI bootkit, and trace cleanup for Windows 11
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [0x90sh/hidden-in-plain-code](https://github.com/0x90sh/hidden-in-plain-code) to [CrackerCat/hidden-in-plain-code](https://github.com/CrackerCat/hidden-in-plain-code)
+  > Hidden in Plain Code (HIPC) defeats frontier AI (GPT-6.x Sol, Opus 5.5) by planting backdoors in cod...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [YOLOP0wn/iis2bleed-exploit](https://github.com/YOLOP0wn/iis2bleed-exploit) to [CrackerCat/iis2bleed-exploit](https://github.com/CrackerCat/iis2bleed-exploit)
+  > Exploit for CVE-2026-145705 aka iis2bleed
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
@@ -24,5 +45,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-12 08:16:22 UTC*
+*Last updated at 2026-12-12 09:13:30 UTC*
 *Historical records are stored in the `archive` directory.*
