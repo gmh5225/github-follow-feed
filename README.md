@@ -66,13 +66,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
   > A post exploitation framework / C2 for advanced Red Team operations
-
-### [pcaversaccio](https://github.com/pcaversaccio)
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)
-  > Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / ...
-
-### [simonw](https://github.com/simonw)
-- 🚀 👤 [simonw](https://github.com/simonw) Made [simonw/zero-likes](https://github.com/simonw/zero-likes) public
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ntdlll/ScyllaKilla](https://github.com/ntdlll/ScyllaKilla)
+  > windows x64 userland library that kills scyllahide. it uses direct syscalls, raw vs hooked api check...
 
 ### [tklengyel](https://github.com/tklengyel)
 - 🌟 👤 [tklengyel](https://github.com/tklengyel) Starred [trailofbits/skills](https://github.com/trailofbits/skills)
@@ -80,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-12 20:11:51 UTC*
+*Last updated at 2026-12-12 21:11:05 UTC*
 *Historical records are stored in the `archive` directory.*
