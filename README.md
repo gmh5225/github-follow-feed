@@ -36,6 +36,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
   > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [moreSwift/swift-cross-ui](https://github.com/moreSwift/swift-cross-ui)
+  > A cross-platform declarative UI framework, inspired by SwiftUI.
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [tinybrowser-dev/tinybrowser](https://github.com/tinybrowser-dev/tinybrowser)
+  > A pretty tiny browser you can embed anywhere.
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)
+  > 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to We...
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
@@ -67,5 +73,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-12 15:11:13 UTC*
+*Last updated at 2026-12-12 16:12:57 UTC*
 *Historical records are stored in the `archive` directory.*
