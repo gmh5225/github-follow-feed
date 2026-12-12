@@ -34,6 +34,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > reims-vgpu is an experimental virtual GPU for macOS guests
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
   > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
@@ -65,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-12 14:11:55 UTC*
+*Last updated at 2026-12-12 15:11:13 UTC*
 *Historical records are stored in the `archive` directory.*
