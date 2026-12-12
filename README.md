@@ -40,6 +40,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [benpturner/IISniperBOF](https://github.com/benpturner/IISniperBOF)
   > BOF (Beacon Object File) implementation of [IISniper](https://github.com/ynsmroztas/IISniper)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [R3DRUN3/loop](https://github.com/R3DRUN3/loop)
+  > Autonomous, Kubernetes-native offensive security framework
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
@@ -53,7 +55,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
   > A post exploitation framework / C2 for advanced Red Team operations
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)
+  > Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / ...
+
+### [tklengyel](https://github.com/tklengyel)
+- 🌟 👤 [tklengyel](https://github.com/tklengyel) Starred [trailofbits/skills](https://github.com/trailofbits/skills)
+  > Trail of Bits skills for security research, vulnerability detection, and audit workflows
+
 
 ---
-*Last updated at 2026-12-12 13:11:47 UTC*
+*Last updated at 2026-12-12 14:11:55 UTC*
 *Historical records are stored in the `archive` directory.*
