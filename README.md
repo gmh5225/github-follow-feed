@@ -35,11 +35,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [benpturner/IISniperBOF](https://github.com/benpturner/IISniperBOF)
   > BOF (Beacon Object File) implementation of [IISniper](https://github.com/ynsmroztas/IISniper)
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
+  > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
   > A post exploitation framework / C2 for advanced Red Team operations
 
 
 ---
-*Last updated at 2026-12-12 11:11:05 UTC*
+*Last updated at 2026-12-12 12:17:27 UTC*
 *Historical records are stored in the `archive` directory.*
