@@ -58,6 +58,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge)
   > Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [koute/ghidra-decompiler](https://github.com/koute/ghidra-decompiler)
+  > Pure Rust port of the Ghidra decompiler
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ivancabrera02/AdminToSystem-HTTP.sys](https://github.com/ivancabrera02/AdminToSystem-HTTP.sys)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ivancabrera02/tprtdll-Injection](https://github.com/ivancabrera02/tprtdll-Injection)
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat)
@@ -73,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-12 16:12:57 UTC*
+*Last updated at 2026-12-12 17:10:15 UTC*
 *Historical records are stored in the `archive` directory.*
