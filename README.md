@@ -25,6 +25,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
   > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [iamnbutler/world-kit](https://github.com/iamnbutler/world-kit) to [classic130/world-kit](https://github.com/classic130/world-kit)
+  > A modular 3D pixel-art building kit: Blender build scripts, GLB models with metadata, a preview rend...
+
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
   > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
@@ -44,6 +48,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [defuse/fourfold](https://github.com/defuse/fourfold)
+  > Property-driven security audits with Claude Code
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
@@ -51,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-13 15:11:31 UTC*
+*Last updated at 2026-12-13 16:13:07 UTC*
 *Historical records are stored in the `archive` directory.*
