@@ -13,6 +13,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > sloppy Windows implant.
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
   > 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [thesecretclub/SandboxBootkit](https://github.com/thesecretclub/SandboxBootkit)
+  > Bootkit for Windows Sandbox to disable DSE/PatchGuard.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [CrackerCat/hotd0g](https://github.com/CrackerCat/hotd0g)
@@ -48,6 +50,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > C and C++ with compile-time memory safety guarantees as strong as Rust
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
+
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [google-deepmind/mujoco_warp](https://github.com/google-deepmind/mujoco_warp)
   > GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.
@@ -72,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-13 17:10:53 UTC*
+*Last updated at 2026-12-13 18:14:57 UTC*
 *Historical records are stored in the `archive` directory.*
