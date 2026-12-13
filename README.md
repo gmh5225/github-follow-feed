@@ -8,6 +8,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
   > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [impost0r/prism](https://github.com/impost0r/prism)
+  > sloppy Windows implant.
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
+  > 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [CrackerCat/hotd0g](https://github.com/CrackerCat/hotd0g)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86sim/x86sim](https://github.com/x86sim/x86sim) to [CrackerCat/x86sim](https://github.com/CrackerCat/x86sim)
@@ -32,6 +38,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
   > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md)
+  > Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + ...
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [Auto-Explore/GitComet](https://github.com/Auto-Explore/GitComet)
+  > GitComet is fastest open source user interface for GIT workflows
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve)
+  > Fast and lightweight DB Client made in Rust and GPUI.
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
+  > C and C++ with compile-time memory safety guarantees as strong as Rust
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [google-deepmind/mujoco_warp](https://github.com/google-deepmind/mujoco_warp)
@@ -57,5 +72,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-13 16:13:07 UTC*
+*Last updated at 2026-12-13 17:10:53 UTC*
 *Historical records are stored in the `archive` directory.*
