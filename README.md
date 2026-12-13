@@ -4,11 +4,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🚀 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Made [lambdaclass/ethrex-node](https://github.com/lambdaclass/ethrex-node) public
-  > A complete Ethereum node in one program: ethrex execution, ethlambda consensus and validator, with o...
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
+  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
 
 
 ---
-*Last updated at 2026-12-13 01:17:35 UTC*
+*Last updated at 2026-12-13 02:19:31 UTC*
 *Historical records are stored in the `archive` directory.*
