@@ -21,6 +21,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
   > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
 
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
+  > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
+
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [google-deepmind/mujoco_warp](https://github.com/google-deepmind/mujoco_warp)
   > GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.
@@ -34,7 +38,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
   > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
+
 
 ---
-*Last updated at 2026-12-13 09:13:38 UTC*
+*Last updated at 2026-12-13 10:11:56 UTC*
 *Historical records are stored in the `archive` directory.*
