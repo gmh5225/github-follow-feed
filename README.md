@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
+  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [CrackerCat/hotd0g](https://github.com/CrackerCat/hotd0g)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86sim/x86sim](https://github.com/x86sim/x86sim) to [CrackerCat/x86sim](https://github.com/CrackerCat/x86sim)
@@ -37,7 +41,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
 
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
+  > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
+
 
 ---
-*Last updated at 2026-12-13 11:11:16 UTC*
+*Last updated at 2026-12-13 12:18:09 UTC*
 *Historical records are stored in the `archive` directory.*
