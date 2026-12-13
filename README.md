@@ -38,6 +38,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Code for the paper Clarke, Barker & Nicholls et al., 2026 (Can Res)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [pysb/pysb](https://github.com/pysb/pysb)
   > Python framework for Systems Biology modeling
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
+  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [iamnbutler/world-kit](https://github.com/iamnbutler/world-kit) to [classic130/world-kit](https://github.com/classic130/world-kit)
@@ -61,6 +63,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
 
+### [holly-hacker](https://github.com/holly-hacker)
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [mitsuhiko/deser](https://github.com/mitsuhiko/deser)
+  > Experimental rust serialization library
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [zwenergy/gbaHD](https://github.com/zwenergy/gbaHD)
+  > An open-source GBA consolizer.
+
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [google-deepmind/mujoco_warp](https://github.com/google-deepmind/mujoco_warp)
   > GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware.
@@ -78,6 +86,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > An optimized quantization and inference library for running LLMs locally on modern consumer-class GP...
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [theroyallab/tabbyAPI](https://github.com/theroyallab/tabbyAPI) to [hademarus/tabbyAPI](https://github.com/hademarus/tabbyAPI)
   > The official API server for Exllama. OAI compatible, lightweight, and fast.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [chrismarentette/UnbiasedHalo](https://github.com/chrismarentette/UnbiasedHalo)
+  > Unbiased Halo — AMD Strix Halo (gfx1151) & ROCm/HIP fork of UnbiasedStrata Inference Engine
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
@@ -87,17 +97,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [phra](https://github.com/phra)
 - 🌟 👤 [phra](https://github.com/phra) Starred [google-research/harness2](https://github.com/google-research/harness2)
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) to [unbalancedparentheses/mathlib4](https://github.com/unbalancedparentheses/mathlib4)
-  > The math library of Lean 4
-- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [leanprover/lean4](https://github.com/leanprover/lean4) to [unbalancedparentheses/lean4](https://github.com/unbalancedparentheses/lean4)
-  > Lean 4 programming language and theorem prover
-
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
   > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
 
 
 ---
-*Last updated at 2026-12-13 20:12:56 UTC*
+*Last updated at 2026-12-13 21:11:11 UTC*
 *Historical records are stored in the `archive` directory.*
