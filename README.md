@@ -33,6 +33,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
   > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
 
+### [XaFF-XaFF](https://github.com/XaFF-XaFF)
+- 🌟 👤 [XaFF-XaFF](https://github.com/XaFF-XaFF) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [jfisher-lab/NSCLC](https://github.com/jfisher-lab/NSCLC)
   > Code for the paper Clarke, Barker & Nicholls et al., 2026 (Can Res)
@@ -88,6 +92,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > The official API server for Exllama. OAI compatible, lightweight, and fast.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [chrismarentette/UnbiasedHalo](https://github.com/chrismarentette/UnbiasedHalo)
   > Unbiased Halo — AMD Strix Halo (gfx1151) & ROCm/HIP fork of UnbiasedStrata Inference Engine
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Betelgeuse-AI/Betelgeuse](https://github.com/Betelgeuse-AI/Betelgeuse)
+  > A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB ...
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
@@ -103,5 +112,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-13 22:11:42 UTC*
+*Last updated at 2026-12-13 23:11:23 UTC*
 *Historical records are stored in the `archive` directory.*
