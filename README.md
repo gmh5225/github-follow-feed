@@ -49,6 +49,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
   > C and C++ with compile-time memory safety guarantees as strong as Rust
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [google/j2cl](https://github.com/google/j2cl)
+  > Java to Closure JavaScript transpiler
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -71,11 +73,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [defuse/fourfold](https://github.com/defuse/fourfold)
   > Property-driven security audits with Claude Code
 
+### [phra](https://github.com/phra)
+- 🌟 👤 [phra](https://github.com/phra) Starred [google-research/harness2](https://github.com/google-research/harness2)
+
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) to [unbalancedparentheses/mathlib4](https://github.com/unbalancedparentheses/mathlib4)
+  > The math library of Lean 4
+- 🍴 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Forked [leanprover/lean4](https://github.com/leanprover/lean4) to [unbalancedparentheses/lean4](https://github.com/unbalancedparentheses/lean4)
+  > Lean 4 programming language and theorem prover
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
   > Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators...
 
 
 ---
-*Last updated at 2026-12-13 18:14:57 UTC*
+*Last updated at 2026-12-13 19:10:09 UTC*
 *Historical records are stored in the `archive` directory.*
