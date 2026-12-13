@@ -33,6 +33,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [tc4dy/CVE-2026-105519-PoC-Exploit](https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit) to [CrackerCat/CVE-2026-105519-PoC-Exploit](https://github.com/CrackerCat/CVE-2026-105519-PoC-Exploit)
   > CVE-2026-105519 | IIS / ASP.NET Path Equivalence Access Control Bypass. Conditional ViewState RCE vi...
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [jfisher-lab/NSCLC](https://github.com/jfisher-lab/NSCLC)
+  > Code for the paper Clarke, Barker & Nicholls et al., 2026 (Can Res)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [pysb/pysb](https://github.com/pysb/pysb)
+  > Python framework for Systems Biology modeling
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [iamnbutler/world-kit](https://github.com/iamnbutler/world-kit) to [classic130/world-kit](https://github.com/classic130/world-kit)
   > A modular 3D pixel-art building kit: Blender build scripts, GLB models with metadata, a preview rend...
@@ -67,6 +73,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [robertkarl/UnbiasedStrata](https://github.com/robertkarl/UnbiasedStrata) to [hademarus/UnbiasedStrata](https://github.com/hademarus/UnbiasedStrata)
   > Strata minus the bullshit. clone, rsync to prod, compile and go
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [turboderp-org/exllamav3](https://github.com/turboderp-org/exllamav3) to [hademarus/exllamav3](https://github.com/hademarus/exllamav3)
+  > An optimized quantization and inference library for running LLMs locally on modern consumer-class GP...
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [theroyallab/tabbyAPI](https://github.com/theroyallab/tabbyAPI) to [hademarus/tabbyAPI](https://github.com/hademarus/tabbyAPI)
+  > The official API server for Exllama. OAI compatible, lightweight, and fast.
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
@@ -88,5 +99,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-13 19:10:09 UTC*
+*Last updated at 2026-12-13 20:12:56 UTC*
 *Historical records are stored in the `archive` directory.*
