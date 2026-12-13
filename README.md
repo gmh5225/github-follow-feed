@@ -34,14 +34,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
   > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
-  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
-
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/anon-rpc](https://github.com/ethereum/anon-rpc)
 
 
 ---
-*Last updated at 2026-12-13 10:11:56 UTC*
+*Last updated at 2026-12-13 11:11:16 UTC*
 *Historical records are stored in the `archive` directory.*
