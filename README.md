@@ -26,8 +26,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
 
 ### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
-  > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
+  > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
@@ -35,5 +35,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 08:20:24 UTC*
+*Last updated at 2026-12-14 09:19:17 UTC*
 *Historical records are stored in the `archive` directory.*
