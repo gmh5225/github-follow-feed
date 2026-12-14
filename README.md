@@ -4,6 +4,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) to [CrackerCat/Plumb](https://github.com/CrackerCat/Plumb)
+  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-141110](https://github.com/dinosn/CVE-2026-141110) to [CrackerCat/CVE-2026-141110](https://github.com/CrackerCat/CVE-2026-141110)
+  > PoC for unauthenticated command execution on the NetScaler SDX Management Service 14.1-72.57 (CVE-20...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x-spy/mtk-rpmb-extractor](https://github.com/x-spy/mtk-rpmb-extractor) to [CrackerCat/mtk-rpmb-extractor](https://github.com/CrackerCat/mtk-rpmb-extractor)
+  > A MediaTek UFS RPMB Key Extractor from NS-EL1 kernel module.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dahetaoa/xiaomi-usb-10gbps](https://github.com/dahetaoa/xiaomi-usb-10gbps) to [CrackerCat/xiaomi-usb-10gbps](https://github.com/CrackerCat/xiaomi-usb-10gbps)
+  > USB 3.2 Gen 2 (10Gbps) unlocker module for Qualcomm Xiaomi & Redmi devices (KernelSU / APatch / Magi...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [satellitedown/qwengine](https://github.com/satellitedown/qwengine) to [CrackerCat/qwengine](https://github.com/CrackerCat/qwengine)
+  > Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on RTX 3090, 4090 & 5090 — auto DFlash2 (50...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [goccy/go-linux](https://github.com/goccy/go-linux) to [CrackerCat/go-linux](https://github.com/CrackerCat/go-linux)
+  > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [enticingns/fujiang-armor](https://github.com/enticingns/fujiang-armor) to [CrackerCat/fujiang-armor](https://github.com/CrackerCat/fujiang-armor)
+  > 富江破甲：DeepSeek Harness 提示词内核注入插件（适配 DSH 0.2.1 / 0.2.2-rc.1，含隔离实例与注入自检）
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ndwzy/TouchSensorLab](https://github.com/ndwzy/TouchSensorLab) to [CrackerCat/TouchSensorLab](https://github.com/CrackerCat/TouchSensorLab)
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
@@ -14,5 +31,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 05:15:56 UTC*
+*Last updated at 2026-12-14 06:32:47 UTC*
 *Historical records are stored in the `archive` directory.*
