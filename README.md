@@ -4,6 +4,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [schollz/croc](https://github.com/schollz/croc)
+  > Easily and securely send things from one computer to another :crocodile: :package:
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [ElectronicCats/faultycat](https://github.com/ElectronicCats/faultycat)
+  > Faulty Cat is a low-cost Electromagnetic Fault Injection (EMFI) tool, designed specifically for self...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) to [CrackerCat/Plumb](https://github.com/CrackerCat/Plumb)
   > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
@@ -46,5 +52,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 13:14:55 UTC*
+*Last updated at 2026-12-14 14:15:34 UTC*
 *Historical records are stored in the `archive` directory.*
