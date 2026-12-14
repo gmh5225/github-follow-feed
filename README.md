@@ -28,8 +28,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ndwzy/TouchSensorLab](https://github.com/ndwzy/TouchSensorLab) to [CrackerCat/TouchSensorLab](https://github.com/CrackerCat/TouchSensorLab)
 
 ### [Mr-xn](https://github.com/Mr-xn)
-- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
-  > autonomous vmp unpacker
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [vmcantexit/VMPunpacker](https://github.com/vmcantexit/VMPunpacker)
+  > VMP unpacker
+
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU) to [classic130/CVE-2026-43499-root-KernelSU](https://github.com/classic130/CVE-2026-43499-root-KernelSU)
+  > 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499+KernelSU越狱模式 
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
@@ -37,6 +41,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [kmx360/Xbox360FullChain](https://github.com/kmx360/Xbox360FullChain)
+  > (Proof of concept) Full chain Xbox 360 exploit from a USB drive to hypervisor compromise
 
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [kuraneko1/Haru-Strata](https://github.com/kuraneko1/Haru-Strata)
@@ -51,10 +57,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Linux base system and SD card images for Gizlet devices
 
 ### [wonderzdh](https://github.com/wonderzdh)
-- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
-  > autonomous vmp unpacker
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [vmcantexit/VMPunpacker](https://github.com/vmcantexit/VMPunpacker)
+  > VMP unpacker
 
 
 ---
-*Last updated at 2026-12-14 16:15:12 UTC*
+*Last updated at 2026-12-14 17:12:06 UTC*
 *Historical records are stored in the `archive` directory.*
