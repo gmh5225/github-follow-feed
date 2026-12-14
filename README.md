@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [eteran](https://github.com/eteran)
+- 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
+  > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [QingGo/EngramDB](https://github.com/QingGo/EngramDB)
   > 让"确定性哈希的 n-gram 记忆表"（Qwen PLE、DeepSeek Engram 等）像数据库一样落盘、建索引、预取、服务化——单机 CPU+NVMe 低延迟推理 / 高吞吐训练预处理
@@ -20,5 +24,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 01:20:35 UTC*
+*Last updated at 2026-12-14 02:20:38 UTC*
 *Historical records are stored in the `archive` directory.*
