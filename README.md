@@ -52,6 +52,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [kuraneko1/Haru-Strata](https://github.com/kuraneko1/Haru-Strata)
   > Zero-PyTorch C++/CUDA full-duplex speech engine for Haru-122B-A10B-Preview (NVFP4)
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [RikiyaT/lm_understand-logs](https://github.com/RikiyaT/lm_understand-logs)
+  > Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weig...
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [pq-code-package/mlkem-native](https://github.com/pq-code-package/mlkem-native)
   > Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203
@@ -60,11 +64,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [raysan5](https://github.com/raysan5) Starred [gizlet/os](https://github.com/gizlet/os)
   > Linux base system and SD card images for Gizlet devices
 
+### [retep998](https://github.com/retep998)
+- 🌟 👤 [retep998](https://github.com/retep998) Starred [feedmeweed/EDBF](https://github.com/feedmeweed/EDBF)
+  > Elite Dangerous Black hole Fix
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [vmcantexit/VMPunpacker](https://github.com/vmcantexit/VMPunpacker)
   > VMP unpacker
 
 
 ---
-*Last updated at 2026-12-14 19:11:15 UTC*
+*Last updated at 2026-12-14 20:13:05 UTC*
 *Historical records are stored in the `archive` directory.*
