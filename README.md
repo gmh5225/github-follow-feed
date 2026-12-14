@@ -25,11 +25,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+  > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
   > autonomous vmp unpacker
 
 
 ---
-*Last updated at 2026-12-14 06:32:47 UTC*
+*Last updated at 2026-12-14 07:24:28 UTC*
 *Historical records are stored in the `archive` directory.*
