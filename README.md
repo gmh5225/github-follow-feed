@@ -25,15 +25,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
-  > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
-
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
   > autonomous vmp unpacker
 
 
 ---
-*Last updated at 2026-12-14 09:19:17 UTC*
+*Last updated at 2026-12-14 10:14:18 UTC*
 *Historical records are stored in the `archive` directory.*
