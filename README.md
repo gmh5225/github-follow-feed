@@ -44,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [kmx360/Xbox360FullChain](https://github.com/kmx360/Xbox360FullChain)
   > (Proof of concept) Full chain Xbox 360 exploit from a USB drive to hypervisor compromise
 
+### [jtriley2p](https://github.com/jtriley2p)
+- 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [RhizoNymph/vllm](https://github.com/RhizoNymph/vllm)
+  > A vLLM fork that adds support for steering, an activation capture consumer plugin system, dynamic ac...
+
 ### [minaminao](https://github.com/minaminao)
 - 🌟 👤 [minaminao](https://github.com/minaminao) Starred [kuraneko1/Haru-Strata](https://github.com/kuraneko1/Haru-Strata)
   > Zero-PyTorch C++/CUDA full-duplex speech engine for Haru-122B-A10B-Preview (NVFP4)
@@ -62,5 +66,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 18:14:57 UTC*
+*Last updated at 2026-12-14 19:11:15 UTC*
 *Historical records are stored in the `archive` directory.*
