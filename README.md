@@ -38,6 +38,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
 
+### [minaminao](https://github.com/minaminao)
+- 🌟 👤 [minaminao](https://github.com/minaminao) Starred [kuraneko1/Haru-Strata](https://github.com/kuraneko1/Haru-Strata)
+  > Zero-PyTorch C++/CUDA full-duplex speech engine for Haru-122B-A10B-Preview (NVFP4)
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [pq-code-package/mlkem-native](https://github.com/pq-code-package/mlkem-native)
   > Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203
@@ -52,5 +56,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 15:13:55 UTC*
+*Last updated at 2026-12-14 16:15:12 UTC*
 *Historical records are stored in the `archive` directory.*
