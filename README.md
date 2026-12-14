@@ -21,6 +21,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 富江破甲：DeepSeek Harness 提示词内核注入插件（适配 DSH 0.2.1 / 0.2.2-rc.1，含隔离实例与注入自检）
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ndwzy/TouchSensorLab](https://github.com/ndwzy/TouchSensorLab) to [CrackerCat/TouchSensorLab](https://github.com/CrackerCat/TouchSensorLab)
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
+  > autonomous vmp unpacker
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
@@ -42,5 +46,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-14 11:13:55 UTC*
+*Last updated at 2026-12-14 12:20:51 UTC*
 *Historical records are stored in the `archive` directory.*
