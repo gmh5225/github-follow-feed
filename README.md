@@ -25,11 +25,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [ytan88/pmscan](https://github.com/ytan88/pmscan)
   > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [pq-code-package/mlkem-native](https://github.com/pq-code-package/mlkem-native)
+  > Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203
+
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [gizlet/os](https://github.com/gizlet/os)
+  > Linux base system and SD card images for Gizlet devices
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [est1mate/VMPeel](https://github.com/est1mate/VMPeel)
   > autonomous vmp unpacker
 
 
 ---
-*Last updated at 2026-12-14 10:14:18 UTC*
+*Last updated at 2026-12-14 11:13:55 UTC*
 *Historical records are stored in the `archive` directory.*
