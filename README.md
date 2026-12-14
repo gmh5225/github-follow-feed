@@ -44,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [kmx360/Xbox360FullChain](https://github.com/kmx360/Xbox360FullChain)
   > (Proof of concept) Full chain Xbox 360 exploit from a USB drive to hypervisor compromise
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
+  > Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer...
+
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [RhizoNymph/vllm](https://github.com/RhizoNymph/vllm)
   > A vLLM fork that adds support for steering, an activation capture consumer plugin system, dynamic ac...
@@ -72,15 +76,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [feedmeweed/EDBF](https://github.com/feedmeweed/EDBF)
   > Elite Dangerous Black hole Fix
 
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [kepano/40-questions](https://github.com/kepano/40-questions)
-  > Questions that I ask myself at the end of each year and each decade.
-
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [vmcantexit/VMPunpacker](https://github.com/vmcantexit/VMPunpacker)
   > VMP unpacker
 
 
 ---
-*Last updated at 2026-12-14 22:12:12 UTC*
+*Last updated at 2026-12-14 23:11:50 UTC*
 *Historical records are stored in the `archive` directory.*
