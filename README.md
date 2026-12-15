@@ -41,6 +41,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [lifeiteng/FTQ](https://github.com/lifeiteng/FTQ)
   > Flexible Trellis Quantization
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [lifeiteng/FTQ](https://github.com/lifeiteng/FTQ) to [killvxk/FTQ](https://github.com/killvxk/FTQ)
+  > Flexible Trellis Quantization
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Joe-B-Security/awesome-prompt-injection](https://github.com/Joe-B-Security/awesome-prompt-injection)
@@ -66,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 14:14:27 UTC*
+*Last updated at 2026-12-15 15:13:40 UTC*
 *Historical records are stored in the `archive` directory.*
