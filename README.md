@@ -8,17 +8,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
   > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
 
-### [keiichiw](https://github.com/keiichiw)
-- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [facebookresearch/proofcert](https://github.com/facebookresearch/proofcert)
-  > ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional spec...
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [nostrface/nostrface](https://github.com/nostrface/nostrface)
-  > Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
-  > An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [chenwainuo/truetok](https://github.com/chenwainuo/truetok)
-  > Honest, zero-dependency, verifiable benchmark & leaderboard for all local LLM inference engines and ...
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [lambdaclass/ethrex-stack](https://github.com/lambdaclass/ethrex-stack)
+  > A complete Ethereum node in one program: ethrex, ethlambda, ethrexdb and ethrex-scan, with one comma...
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+  > Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on ...
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [rhett-lee/nim_duilib](https://github.com/rhett-lee/nim_duilib)
@@ -26,5 +20,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 04:16:08 UTC*
+*Last updated at 2026-12-15 05:15:31 UTC*
 *Historical records are stored in the `archive` directory.*
