@@ -37,6 +37,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [yuju520/YujuToolBox](https://github.com/yuju520/YujuToolBox)
   > 好看、安全、顺手的 Linux 服务器终端工具箱
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos)
+  > 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [lifeiteng/FTQ](https://github.com/lifeiteng/FTQ)
+  > Flexible Trellis Quantization
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
@@ -56,5 +60,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 12:19:42 UTC*
+*Last updated at 2026-12-15 13:14:02 UTC*
 *Historical records are stored in the `archive` directory.*
