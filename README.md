@@ -34,6 +34,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [enovella](https://github.com/enovella) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
   > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [plumotter/KittyLoader](https://github.com/plumotter/KittyLoader)
   > KittyLoader is a highly evasive loader written in C / Assembly
@@ -48,5 +52,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 10:13:57 UTC*
+*Last updated at 2026-12-15 11:12:29 UTC*
 *Historical records are stored in the `archive` directory.*
