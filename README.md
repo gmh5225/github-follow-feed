@@ -4,6 +4,28 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [vmcantexit/VMPunpacker](https://github.com/vmcantexit/VMPunpacker) to [CrackerCat/vmcantexit-VMPunpacker](https://github.com/CrackerCat/vmcantexit-VMPunpacker)
+  > VMP unpacker
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pouyadarabi/CVE-2026-142383](https://github.com/pouyadarabi/CVE-2026-142383) to [CrackerCat/CVE-2026-142383](https://github.com/CrackerCat/CVE-2026-142383)
+  > PoC for CVE-2026-142383 (FG-IR-26-280): unauthenticated authentication bypass in the FortiWeb manage...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Sec-CH-Lemon/google-search-guard-vm-reversing](https://github.com/Sec-CH-Lemon/google-search-guard-vm-reversing) to [CrackerCat/google-search-guard-vm-reversing](https://github.com/CrackerCat/google-search-guard-vm-reversing)
+  > Teardown of Google's SearchGuard anti-bot challenge: what it reads from your browser, how its VM is ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [N0b1e6/Ncode](https://github.com/N0b1e6/Ncode) to [CrackerCat/Ncode](https://github.com/CrackerCat/Ncode)
+  > 授权渗透测试 agent：人机协同、强门禁、证据闭环。
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [InfiniteLin/dsh-vulfinder](https://github.com/InfiniteLin/dsh-vulfinder) to [CrackerCat/dsh-vulfinder](https://github.com/CrackerCat/dsh-vulfinder)
+  > DeepSeek Harness 原生多智能体自主漏洞挖掘插件，支持 Planner/Builder/Worker/Verifier 协作、Docker 隔离靶场、独立复核、CVSS 3.1 报告与可...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [reyyanbereka2010-dotcom/evenworse_query](https://github.com/reyyanbereka2010-dotcom/evenworse_query) to [CrackerCat/evenworse_query](https://github.com/CrackerCat/evenworse_query)
+  > PoC: ContainerManager (MCM) class-7 part-path sandbox escape on iOS — symlink in your own app group ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ytan88/pmscan](https://github.com/ytan88/pmscan) to [CrackerCat/pmscan](https://github.com/CrackerCat/pmscan)
+  > A pe-sieve-like scanner for Linux: rebuild the code a process really runs from memory as a clean, ru...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [one-eyed-queen/Hyper-Animus](https://github.com/one-eyed-queen/Hyper-Animus) to [CrackerCat/Hyper-Animus](https://github.com/CrackerCat/Hyper-Animus)
+  > Next Generation, Cutting Edge Hypervisor Based Debugging Framework.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [PMoha1/GhostRoot](https://github.com/PMoha1/GhostRoot) to [CrackerCat/GhostRoot](https://github.com/CrackerCat/GhostRoot)
+  > 🛡️ Autonomous Android Zero-Trust Root Stealth, Hardware Keystore Attestation & Selective Superuser I...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) to [CrackerCat/tailremote](https://github.com/CrackerCat/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butte...
+
 ### [Iamgublin](https://github.com/Iamgublin)
 - 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
   > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
@@ -18,5 +40,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 06:23:37 UTC*
+*Last updated at 2026-12-15 07:15:57 UTC*
 *Historical records are stored in the `archive` directory.*
