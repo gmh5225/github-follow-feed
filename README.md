@@ -30,6 +30,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
   > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
 
+### [enovella](https://github.com/enovella)
+- 🌟 👤 [enovella](https://github.com/enovella) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
+  > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [plumotter/KittyLoader](https://github.com/plumotter/KittyLoader)
   > KittyLoader is a highly evasive loader written in C / Assembly
@@ -40,5 +44,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 08:18:21 UTC*
+*Last updated at 2026-12-15 09:16:08 UTC*
 *Historical records are stored in the `archive` directory.*
