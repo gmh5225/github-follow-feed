@@ -35,6 +35,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [getdictus/dictus-ios](https://github.com/getdictus/dictus-ios) to [funkemunky/dictus-ios](https://github.com/funkemunky/dictus-ios)
   > Open-source iOS voice dictation keyboard — fully offline, private, no subscription required for core...
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [NVlabs/motionbricks](https://github.com/NVlabs/motionbricks)
+  > Official implementation of MotionBricks: Scalable Real-Time Motions with Modular Latent Generative M...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [yuju520/YujuToolBox](https://github.com/yuju520/YujuToolBox)
   > 好看、安全、顺手的 Linux 服务器终端工具箱
@@ -75,5 +79,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 21:12:11 UTC*
+*Last updated at 2026-12-15 22:12:20 UTC*
 *Historical records are stored in the `archive` directory.*
