@@ -4,9 +4,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [JoasASantos](https://github.com/JoasASantos)
-- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [ggerganov/kbd-audio](https://github.com/ggerganov/kbd-audio)
-  > 🎤⌨️ Acoustic keyboard eavesdropping
+### [Iamgublin](https://github.com/Iamgublin)
+- 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
+  > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
 
 ### [keiichiw](https://github.com/keiichiw)
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [facebookresearch/proofcert](https://github.com/facebookresearch/proofcert)
@@ -26,5 +26,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 03:16:53 UTC*
+*Last updated at 2026-12-15 04:16:08 UTC*
 *Historical records are stored in the `archive` directory.*
