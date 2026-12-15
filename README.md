@@ -8,6 +8,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
   > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
 
+### [cursey](https://github.com/cursey)
+- 🌟 👤 [cursey](https://github.com/cursey) Starred [ahatem/IoskeleyMono](https://github.com/ahatem/IoskeleyMono)
+  > An open programming typeface built on Iosevka. Compact, geometric, and tuned for editors and termina...
+- 🌟 👤 [cursey](https://github.com/cursey) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
 ### [enovella](https://github.com/enovella)
 - 🌟 👤 [enovella](https://github.com/enovella) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
   > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
@@ -58,5 +64,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 17:11:01 UTC*
+*Last updated at 2026-12-15 18:16:40 UTC*
 *Historical records are stored in the `archive` directory.*
