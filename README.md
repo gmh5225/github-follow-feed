@@ -38,11 +38,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [plumotter/KittyLoader](https://github.com/plumotter/KittyLoader)
   > KittyLoader is a highly evasive loader written in C / Assembly
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [rokartur/rscode](https://github.com/rokartur/rscode)
+  > Visual Studio Code, rebuilt in Rust
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [rhett-lee/nim_duilib](https://github.com/rhett-lee/nim_duilib)
   > duilib界面库的改进版，支持Windows/Linux/MacOS平台（基于SDL3），支持Skia渲染引擎（支持CPU/GPU），支持DPI感知，多语言动态切换，支持SVG, PNG, GIF,...
 
 
 ---
-*Last updated at 2026-12-15 09:16:08 UTC*
+*Last updated at 2026-12-15 10:13:57 UTC*
 *Historical records are stored in the `archive` directory.*
