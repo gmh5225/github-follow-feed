@@ -34,6 +34,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [enovella](https://github.com/enovella) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
   > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [yuju520/YujuToolBox](https://github.com/yuju520/YujuToolBox)
+  > 好看、安全、顺手的 Linux 服务器终端工具箱
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
@@ -52,5 +56,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 11:12:29 UTC*
+*Last updated at 2026-12-15 12:19:42 UTC*
 *Historical records are stored in the `archive` directory.*
