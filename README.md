@@ -31,10 +31,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
   > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
 
-### [funkemunky](https://github.com/funkemunky)
-- 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [getdictus/dictus-ios](https://github.com/getdictus/dictus-ios) to [funkemunky/dictus-ios](https://github.com/funkemunky/dictus-ios)
-  > Open-source iOS voice dictation keyboard — fully offline, private, no subscription required for core...
-
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [NVlabs/motionbricks](https://github.com/NVlabs/motionbricks)
   > Official implementation of MotionBricks: Scalable Real-Time Motions with Modular Latent Generative M...
@@ -68,6 +64,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NV...
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [msuiche/weightless](https://github.com/msuiche/weightless) to [mrexodia/weightless](https://github.com/mrexodia/weightless)
   > Abliteration without the weights — projective refusal steering as a GLP vector + fail-closed boot ho...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [NVlabs/SoloSpec](https://github.com/NVlabs/SoloSpec)
+  > SoloSpec turns a language model into its own diffusion drafter. 
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [plumotter/KittyLoader](https://github.com/plumotter/KittyLoader)
@@ -79,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 22:12:20 UTC*
+*Last updated at 2026-12-15 23:12:02 UTC*
 *Historical records are stored in the `archive` directory.*
