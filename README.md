@@ -4,6 +4,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)
+
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [xoreaxeaxeax/brainfuck-inside](https://github.com/xoreaxeaxeax/brainfuck-inside)
+  > ** hardware-accelerated brainfuck **
+
 ### [Iamgublin](https://github.com/Iamgublin)
 - 🌟 👤 [Iamgublin](https://github.com/Iamgublin) Starred [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector)
   > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
@@ -53,6 +60,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [0xSero/obliterate-model](https://github.com/0xSero/obliterate-model)
+  > Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NV...
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [msuiche/weightless](https://github.com/msuiche/weightless) to [mrexodia/weightless](https://github.com/mrexodia/weightless)
+  > Abliteration without the weights — projective refusal steering as a GLP vector + fail-closed boot ho...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [plumotter/KittyLoader](https://github.com/plumotter/KittyLoader)
@@ -64,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 20:12:59 UTC*
+*Last updated at 2026-12-15 21:12:11 UTC*
 *Historical records are stored in the `archive` directory.*
