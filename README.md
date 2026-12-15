@@ -42,6 +42,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [lifeiteng/FTQ](https://github.com/lifeiteng/FTQ)
   > Flexible Trellis Quantization
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Joe-B-Security/awesome-prompt-injection](https://github.com/Joe-B-Security/awesome-prompt-injection)
+  > Learn about a type of vulnerability that specifically targets machine learning models
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [sheeki03/tirith](https://github.com/sheeki03/tirith)
+  > Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injec...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
@@ -60,5 +66,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-15 13:14:02 UTC*
+*Last updated at 2026-12-15 14:14:27 UTC*
 *Historical records are stored in the `archive` directory.*
