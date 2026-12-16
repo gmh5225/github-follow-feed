@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [gsmk/hexagon](https://github.com/gsmk/hexagon)
+  > IDA processor module for the hexagon (QDSP6) processor
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra) to [CrackerCat/ARTEX-Ultra](https://github.com/CrackerCat/ARTEX-Ultra)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-141123](https://github.com/dinosn/CVE-2026-141123) to [CrackerCat/CVE-2026-141123](https://github.com/CrackerCat/CVE-2026-141123)
@@ -22,6 +26,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [JoasASantos](https://github.com/JoasASantos)
 - 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+
+### [Rat431](https://github.com/Rat431)
+- 🌟 👤 [Rat431](https://github.com/Rat431) Starred [cursey/safetyhook](https://github.com/cursey/safetyhook)
+  > C++23 procedure hooking library.
+
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [XMihura/Kanvas](https://github.com/XMihura/Kanvas)
+  > Manage projects visually with humans and AI agents
 
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
@@ -49,15 +61,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [banteg/vyper-storage-layout](https://github.com/banteg/vyper-storage-layout)
   > Recover storage layouts of historical Vyper Standard JSON inputs with the exact compiler release
 
-### [peperunas](https://github.com/peperunas)
-- 🌟 👤 [peperunas](https://github.com/peperunas) Starred [Gradiated/grad](https://github.com/Gradiated/grad)
-  > Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
-
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
   > A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi...
 
 
 ---
-*Last updated at 2026-12-16 12:14:06 UTC*
+*Last updated at 2026-12-16 13:10:20 UTC*
 *Historical records are stored in the `archive` directory.*
