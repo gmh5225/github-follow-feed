@@ -8,21 +8,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [gsmk/hexagon](https://github.com/gsmk/hexagon)
   > IDA processor module for the hexagon (QDSP6) processor
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra) to [CrackerCat/ARTEX-Ultra](https://github.com/CrackerCat/ARTEX-Ultra)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-141123](https://github.com/dinosn/CVE-2026-141123) to [CrackerCat/CVE-2026-141123](https://github.com/CrackerCat/CVE-2026-141123)
-  > PoC for CVE-2026-141123: NetScaler Console/Agent event-command injection
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [openai/codex-security](https://github.com/openai/codex-security) to [CrackerCat/codex-security](https://github.com/CrackerCat/codex-security)
-  > OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerab...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) to [CrackerCat/Decepticon](https://github.com/CrackerCat/Decepticon)
-  > Autonomous Hacking Agent for Red Team
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI) to [CrackerCat/NemesIIS-CVE-2026-142748-exploit-GUI](https://github.com/CrackerCat/NemesIIS-CVE-2026-142748-exploit-GUI)
-  > CVE-2026-142748 图形化利用工具 · Windows IIS + ASP.NET Framework 编译期注入 / GUI exploitation tool for CVE-2026...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [S12cybersecurity/FakeWindowsUpdateInjector](https://github.com/S12cybersecurity/FakeWindowsUpdateInjector) to [CrackerCat/FakeWindowsUpdateInjector](https://github.com/CrackerCat/FakeWindowsUpdateInjector)
-  > DLL to inject an attacker controlled Windows Update, requires System32 proxy DLL targeting MusUpdate...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [teabound/rophi](https://github.com/teabound/rophi) to [CrackerCat/rophi](https://github.com/CrackerCat/rophi)
-  > Injecting code by recompiling shellcode into a ROP chain.
-
 ### [JoasASantos](https://github.com/JoasASantos)
 - 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
@@ -34,6 +19,24 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [XMihura/Kanvas](https://github.com/XMihura/Kanvas)
   > Manage projects visually with humans and AI agents
+
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [harpelabs/triage-skill](https://github.com/harpelabs/triage-skill)
+  > Proof-first red team / pentest / bug bounty triage skill: every claim PROVEN, DISPROVEN or explicitl...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Primordial-Order/Tianshu-harness](https://github.com/Primordial-Order/Tianshu-harness)
+  > 天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说"应该修好了"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [MisaZhu/ewokos.hardwares](https://github.com/MisaZhu/ewokos.hardwares)
+  > 3rd machines porting for ewokos
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [intel/tsnc](https://github.com/intel/tsnc)
+  > Intel(R) Texture Set Neural Compression SDK
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [intel/tsnc](https://github.com/intel/tsnc) to [killvxk/tsnc](https://github.com/killvxk/tsnc)
+  > Intel(R) Texture Set Neural Compression SDK
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [d953i/aosp-zynqmp-devices](https://github.com/d953i/aosp-zynqmp-devices)
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [d953i/aosp-zynqmp-devices](https://github.com/d953i/aosp-zynqmp-devices) to [killvxk/aosp-zynqmp-devices](https://github.com/killvxk/aosp-zynqmp-devices)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [aels/redcat](https://github.com/aels/redcat)
+  > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507) to [killvxk/CVE-2026-127507](https://github.com/killvxk/CVE-2026-127507)
+  > oracle24shell - Oracle XML DB (XDB) 预认证远程代码执行（RCE）漏洞的 PoC 与本地复现环境。
 
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
@@ -55,11 +58,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shinh/elvm](https://github.com/shinh/elvm)
   > EsoLangVM Compiler Infrastructure
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [ethereum/lean-sphincs](https://github.com/ethereum/lean-sphincs)
+
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
   > A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi...
 
 
 ---
-*Last updated at 2026-12-16 17:08:23 UTC*
+*Last updated at 2026-12-16 18:11:51 UTC*
 *Historical records are stored in the `archive` directory.*
