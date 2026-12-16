@@ -19,6 +19,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [XMihura/Kanvas](https://github.com/XMihura/Kanvas)
   > Manage projects visually with humans and AI agents
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
+  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [harpelabs/triage-skill](https://github.com/harpelabs/triage-skill)
@@ -71,5 +73,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-16 21:10:23 UTC*
+*Last updated at 2026-12-16 22:09:08 UTC*
 *Historical records are stored in the `archive` directory.*
