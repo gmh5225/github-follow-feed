@@ -27,6 +27,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
   > 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [OffsecPierogi/HelloThief](https://github.com/OffsecPierogi/HelloThief)
+  > Extract WHfB authentication keys remotely via SMB, decrypt PINs, acquire PRTs, and exchange for acce...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [ashhart/TensorFold](https://github.com/ashhart/TensorFold) to [hademarus/TensorFold](https://github.com/hademarus/TensorFold)
   > LLM Inference Engine for Metal, CUDA and Vulkan.
@@ -43,5 +47,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-16 07:11:54 UTC*
+*Last updated at 2026-12-16 08:16:19 UTC*
 *Historical records are stored in the `archive` directory.*
