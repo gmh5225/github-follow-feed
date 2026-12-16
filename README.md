@@ -26,11 +26,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
   > A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi...
 
-### [tklengyel](https://github.com/tklengyel)
-- 🌟 👤 [tklengyel](https://github.com/tklengyel) Starred [tweedge/emerging-threats-pihole](https://github.com/tweedge/emerging-threats-pihole)
-  > Block malware on your network using your PiHole, using threat intelligence extracted from Emerging T...
-
 
 ---
-*Last updated at 2026-12-16 03:11:40 UTC*
+*Last updated at 2026-12-16 04:12:02 UTC*
 *Historical records are stored in the `archive` directory.*
