@@ -55,17 +55,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shinh/elvm](https://github.com/shinh/elvm)
   > EsoLangVM Compiler Infrastructure
 
-### [pcaversaccio](https://github.com/pcaversaccio)
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [kzoacn/math](https://github.com/kzoacn/math)
-  > Mathematical preprints, Lean formalizations, and reproducible experiments.
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [banteg/vyper-storage-layout](https://github.com/banteg/vyper-storage-layout)
-  > Recover storage layouts of historical Vyper Standard JSON inputs with the exact compiler release
-
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
   > A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi...
 
 
 ---
-*Last updated at 2026-12-16 13:10:20 UTC*
+*Last updated at 2026-12-16 14:10:54 UTC*
 *Historical records are stored in the `archive` directory.*
