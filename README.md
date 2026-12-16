@@ -44,6 +44,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [kzoacn/math](https://github.com/kzoacn/math)
   > Mathematical preprints, Lean formalizations, and reproducible experiments.
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [banteg/vyper-storage-layout](https://github.com/banteg/vyper-storage-layout)
+  > Recover storage layouts of historical Vyper Standard JSON inputs with the exact compiler release
+
+### [peperunas](https://github.com/peperunas)
+- 🌟 👤 [peperunas](https://github.com/peperunas) Starred [Gradiated/grad](https://github.com/Gradiated/grad)
+  > Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
@@ -51,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-16 09:11:27 UTC*
+*Last updated at 2026-12-16 10:10:47 UTC*
 *Historical records are stored in the `archive` directory.*
