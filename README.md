@@ -28,10 +28,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [thinkst/artex-killa](https://github.com/thinkst/artex-killa) to [CrackerCat/artex-killa](https://github.com/CrackerCat/artex-killa)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [SoyBeanMilkx/memcrc](https://github.com/SoyBeanMilkx/memcrc) to [CrackerCat/memcrc](https://github.com/CrackerCat/memcrc)
   > A apatch kernel module that helps you hide device environment :)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [nomukii/Mitmora](https://github.com/nomukii/Mitmora) to [CrackerCat/Mitmora](https://github.com/CrackerCat/Mitmora)
+  > Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [xinvexo/telrio](https://github.com/xinvexo/telrio) to [CrackerCat/telrio](https://github.com/CrackerCat/telrio)
+  > Self-hosted VoWiFi/VoLTE voice, SMS & GSMA SGP.22 eSIM platform in Rust, with native iOS, Android, a...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ziuLhenrique/cybercity-ot-lab](https://github.com/ziuLhenrique/cybercity-ot-lab) to [CrackerCat/cybercity-ot-lab](https://github.com/CrackerCat/cybercity-ot-lab)
+  > Estudos praticos de automacao e seguranca OT/ICS em ambiente simulado (CyberCity Lab)
 
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/veil](https://github.com/verse-lab/veil)
   > A verifier for automated and interactive proofs about transition systems.
+- 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/velvet](https://github.com/verse-lab/velvet)
+  > An auto-active program verifier in Lean
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
@@ -58,5 +66,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 07:11:04 UTC*
+*Last updated at 2026-12-17 08:14:07 UTC*
 *Historical records are stored in the `archive` directory.*
