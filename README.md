@@ -16,6 +16,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
+  > Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [redrouter/tenet](https://github.com/redrouter/tenet)
@@ -25,5 +27,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 03:12:09 UTC*
+*Last updated at 2026-12-17 04:12:17 UTC*
 *Historical records are stored in the `archive` directory.*
