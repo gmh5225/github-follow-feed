@@ -10,6 +10,25 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mapbox/protozero](https://github.com/mapbox/protozero)
   > Minimalist protocol buffer decoder and encoder in C++
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace) to [CrackerCat/KernelTrace](https://github.com/CrackerCat/KernelTrace)
+  > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [OffsecPierogi/HelloThief](https://github.com/OffsecPierogi/HelloThief) to [CrackerCat/HelloThief](https://github.com/CrackerCat/HelloThief)
+  > Extract WHfB authentication keys remotely via SMB, decrypt PINs, acquire PRTs, and exchange for acce...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/ghostscript-rce-poc](https://github.com/acheong08/ghostscript-rce-poc) to [CrackerCat/ghostscript-rce-poc](https://github.com/CrackerCat/ghostscript-rce-poc)
+  > have fun :) - zero day as of publish
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227) to [CrackerCat/CVE-2026-127227](https://github.com/CrackerCat/CVE-2026-127227)
+  > PoC for CVE-2026-127227: Keycloak identity-brokering account takeover via reusable post-broker login...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) to [CrackerCat/freefall](https://github.com/CrackerCat/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [answarck/akamai-v3-deobfuscator](https://github.com/answarck/akamai-v3-deobfuscator) to [CrackerCat/akamai-v3-deobfuscator](https://github.com/CrackerCat/akamai-v3-deobfuscator)
+  > Akamai v3 script deobfuscator
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lg071550/tiktok-reverse](https://github.com/lg071550/tiktok-reverse) to [CrackerCat/tiktok-reverse](https://github.com/CrackerCat/tiktok-reverse)
+  > TikTok Android 48.1.3+ mobile API client and native Rust MetaSec signer (X-Argus, X-Gorgon, X-Ladon,...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [thinkst/artex-killa](https://github.com/thinkst/artex-killa) to [CrackerCat/artex-killa](https://github.com/CrackerCat/artex-killa)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [SoyBeanMilkx/memcrc](https://github.com/SoyBeanMilkx/memcrc) to [CrackerCat/memcrc](https://github.com/CrackerCat/memcrc)
+  > A apatch kernel module that helps you hide device environment :)
+
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/veil](https://github.com/verse-lab/veil)
   > A verifier for automated and interactive proofs about transition systems.
@@ -19,13 +38,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
   > Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [redrouter/tenet](https://github.com/redrouter/tenet)
-  > Abliteration tooling built on steering files instead of edited weights: extract, inspect, compare, d...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [AgusNicco/DirtyWrap](https://github.com/AgusNicco/DirtyWrap)
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/DurangoNuclearReactor](https://github.com/TitleOS/DurangoNuclearReactor)
+  > Static PowerPC-to-x64 translator & x86-to-x64 translator, tools and research notes for running Xbox ...
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
+  > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
+  > A bare minimum hypervisor on AMD and Intel processors for learners.
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
+  > Windowless Random-Access LZSS for Constrained Microcontrollers
 
 
 ---
-*Last updated at 2026-12-17 05:10:34 UTC*
+*Last updated at 2026-12-17 06:17:46 UTC*
 *Historical records are stored in the `archive` directory.*
