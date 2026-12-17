@@ -64,6 +64,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
 
+### [horsicq](https://github.com/horsicq)
+- 🌟 👤 [horsicq](https://github.com/horsicq) Starred [DevX-Cipher/7zip-plugin-manager](https://github.com/DevX-Cipher/7zip-plugin-manager)
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [rasta-mouse/atomic-bofs](https://github.com/rasta-mouse/atomic-bofs)
   > Atomic test units for BOF execution
@@ -80,7 +83,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
   > Windowless Random-Access LZSS for Constrained Microcontrollers
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)
+  > Voice-driven agent that operates an iPhone in real time, running on the phone.
+
 
 ---
-*Last updated at 2026-12-17 11:09:50 UTC*
+*Last updated at 2026-12-17 12:13:12 UTC*
 *Historical records are stored in the `archive` directory.*
