@@ -115,7 +115,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [patois](https://github.com/patois) Starred [photogeen/creativecave-plugins](https://github.com/photogeen/creativecave-plugins)
   > CreativeCave ports of sd88me’s MPC instruments for standalone Maschine+. Browse the Linux VST3s, see...
 
+### [reveny](https://github.com/reveny)
+- 🚀 👤 [reveny](https://github.com/reveny) Made [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator) public
+  > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+
 
 ---
-*Last updated at 2026-12-17 22:08:44 UTC*
+*Last updated at 2026-12-17 23:08:41 UTC*
 *Historical records are stored in the `archive` directory.*
