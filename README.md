@@ -38,6 +38,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
   > Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
+### [P4nda0s](https://github.com/P4nda0s)
+- 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
+  > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/DurangoNuclearReactor](https://github.com/TitleOS/DurangoNuclearReactor)
   > Static PowerPC-to-x64 translator & x86-to-x64 translator, tools and research notes for running Xbox ...
@@ -54,5 +58,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 06:17:46 UTC*
+*Last updated at 2026-12-17 07:11:04 UTC*
 *Historical records are stored in the `archive` directory.*
