@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Coldzer0](https://github.com/Coldzer0)
+- 🌟 👤 [Coldzer0](https://github.com/Coldzer0) Starred [ahm3dgg/HyperG](https://github.com/ahm3dgg/HyperG)
+  > HyperG is a Simple x64 Intel-VTX Hypervisor with a Goal to assist with Reverse Engineering and Syste...
+
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [woven-by-toyota/wolaz-protobuf](https://github.com/woven-by-toyota/wolaz-protobuf)
   > Google Protobuf protoc plugin for zero-copy lazy view C++ codecs
@@ -40,12 +44,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Nenkai/RPFPackLib](https://github.com/Nenkai/RPFPackLib)
   > Slopless RPF Library for RPF9 files.
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [stokaro/hiewbie](https://github.com/stokaro/hiewbie)
+  > A free, MIT-licensed HIEW-compatible terminal hex editor, disassembler and binary patcher in Rust. B...
 
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/veil](https://github.com/verse-lab/veil)
   > A verifier for automated and interactive proofs about transition systems.
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/velvet](https://github.com/verse-lab/velvet)
   > An auto-active program verifier in Lean
+- 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [specular-org/Specular](https://github.com/specular-org/Specular)
+  > Specular: An agentic tool for finding deep bugs in system code using TLA+
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [momika233/RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent)
@@ -58,9 +66,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [P4nda0s](https://github.com/P4nda0s)
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
   > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
-
-### [chfast](https://github.com/chfast)
-- 🌟 👤 [chfast](https://github.com/chfast) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
 
 ### [dcbuild3r](https://github.com/dcbuild3r)
 - 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [m1guelpf/Mosaic](https://github.com/m1guelpf/Mosaic)
@@ -97,8 +102,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
   > Windowless Random-Access LZSS for Constrained Microcontrollers
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [jedisct1/js-uov](https://github.com/jedisct1/js-uov)
+  > UOV (Unbalanced Oil and Vinegar) post-quantum signatures in pure TypeScript
+
+### [patois](https://github.com/patois)
+- 🌟 👤 [patois](https://github.com/patois) Starred [photogeen/creativecave-plugins](https://github.com/photogeen/creativecave-plugins)
+  > CreativeCave ports of sd88me’s MPC instruments for standalone Maschine+. Browse the Linux VST3s, see...
 
 
 ---
-*Last updated at 2026-12-17 19:09:05 UTC*
+*Last updated at 2026-12-17 20:10:18 UTC*
 *Historical records are stored in the `archive` directory.*
