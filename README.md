@@ -85,6 +85,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [specular-org/Specular](https://github.com/specular-org/Specular)
   > Specular: An agentic tool for finding deep bugs in system code using TLA+
 
+### [lightclient](https://github.com/lightclient)
+- 🌟 👤 [lightclient](https://github.com/lightclient) Starred [followcat/hc-tui](https://github.com/followcat/hc-tui)
+  > A terminal UI for herdr-core (hc): sidebar with live agent status, tabs, splits, herdr-style keys, l...
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [rasta-mouse/atomic-bofs](https://github.com/rasta-mouse/atomic-bofs)
   > Atomic test units for BOF execution
@@ -98,6 +102,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zaehuncho/Lethe](https://github.com/zaehuncho/Lethe)
   > Build-time protection for x64 Windows PE files: a packer with a native no-CRT stub, a custom VM with...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [NotSoSeriouss/BetterCompaction](https://github.com/NotSoSeriouss/BetterCompaction)
+  > Better and faster compaction for PI Agent.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
@@ -111,5 +117,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 21:08:47 UTC*
+*Last updated at 2026-12-17 22:08:44 UTC*
 *Historical records are stored in the `archive` directory.*
