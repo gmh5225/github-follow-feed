@@ -45,6 +45,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/velvet](https://github.com/verse-lab/velvet)
   > An auto-active program verifier in Lean
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [momika233/RSI-Intelligent-Security-Research-Agent](https://github.com/momika233/RSI-Intelligent-Security-Research-Agent)
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
@@ -63,9 +66,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Static PowerPC-to-x64 translator & x86-to-x64 translator, tools and research notes for running Xbox ...
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
-
-### [horsicq](https://github.com/horsicq)
-- 🌟 👤 [horsicq](https://github.com/horsicq) Starred [DevX-Cipher/7zip-plugin-manager](https://github.com/DevX-Cipher/7zip-plugin-manager)
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [rasta-mouse/atomic-bofs](https://github.com/rasta-mouse/atomic-bofs)
@@ -89,5 +89,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 12:13:12 UTC*
+*Last updated at 2026-12-17 13:12:20 UTC*
 *Historical records are stored in the `archive` directory.*
