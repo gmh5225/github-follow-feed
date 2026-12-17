@@ -9,6 +9,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Google Protobuf protoc plugin for zero-copy lazy view C++ codecs
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [mapbox/protozero](https://github.com/mapbox/protozero)
   > Minimalist protocol buffer decoder and encoder in C++
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [jxy-s/hyprv](https://github.com/jxy-s/hyprv)
+  > A modern Hyper-V Manager & Remote Desktop client for Windows.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace) to [CrackerCat/KernelTrace](https://github.com/CrackerCat/KernelTrace)
@@ -96,11 +98,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
   > Windowless Random-Access LZSS for Constrained Microcontrollers
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)
-  > Voice-driven agent that operates an iPhone in real time, running on the phone.
-
 
 ---
-*Last updated at 2026-12-17 18:10:38 UTC*
+*Last updated at 2026-12-17 19:09:05 UTC*
 *Historical records are stored in the `archive` directory.*
