@@ -35,6 +35,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ziuLhenrique/cybercity-ot-lab](https://github.com/ziuLhenrique/cybercity-ot-lab) to [CrackerCat/cybercity-ot-lab](https://github.com/CrackerCat/cybercity-ot-lab)
   > Estudos praticos de automacao e seguranca OT/ICS em ambiente simulado (CyberCity Lab)
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Nenkai/RPFPackLib](https://github.com/Nenkai/RPFPackLib)
+  > Slopless RPF Library for RPF9 files.
+
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [verse-lab/veil](https://github.com/verse-lab/veil)
   > A verifier for automated and interactive proofs about transition systems.
@@ -50,6 +54,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
   > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
 
+### [dcbuild3r](https://github.com/dcbuild3r)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [m1guelpf/Mosaic](https://github.com/m1guelpf/Mosaic)
+  > a browser
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/DurangoNuclearReactor](https://github.com/TitleOS/DurangoNuclearReactor)
   > Static PowerPC-to-x64 translator & x86-to-x64 translator, tools and research notes for running Xbox ...
@@ -60,11 +68,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
   > A bare minimum hypervisor on AMD and Intel processors for learners.
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zaehuncho/Lethe](https://github.com/zaehuncho/Lethe)
+  > Build-time protection for x64 Windows PE files: a packer with a native no-CRT stub, a custom VM with...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lis05/blaris](https://github.com/lis05/blaris)
   > Windowless Random-Access LZSS for Constrained Microcontrollers
 
 
 ---
-*Last updated at 2026-12-17 09:11:06 UTC*
+*Last updated at 2026-12-17 10:09:47 UTC*
 *Historical records are stored in the `archive` directory.*
