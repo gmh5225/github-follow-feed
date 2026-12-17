@@ -57,9 +57,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
   > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
 
+### [chfast](https://github.com/chfast)
+- 🌟 👤 [chfast](https://github.com/chfast) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
+
 ### [dcbuild3r](https://github.com/dcbuild3r)
 - 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [m1guelpf/Mosaic](https://github.com/m1guelpf/Mosaic)
   > a browser
+
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [Zaneris/passenger](https://github.com/Zaneris/passenger)
+  > A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload...
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/DurangoNuclearReactor](https://github.com/TitleOS/DurangoNuclearReactor)
@@ -70,6 +77,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [rasta-mouse/atomic-bofs](https://github.com/rasta-mouse/atomic-bofs)
   > Atomic test units for BOF execution
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [atuinsh/atuin](https://github.com/atuinsh/atuin)
+  > ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
@@ -89,5 +98,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-17 15:09:52 UTC*
+*Last updated at 2026-12-17 16:10:49 UTC*
 *Historical records are stored in the `archive` directory.*
