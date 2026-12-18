@@ -14,6 +14,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > BootROM dumps from misc SoCs
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs)
   > BootROM dumps from misc SoCs
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [CrackerCat/pushan](https://github.com/CrackerCat/pushan)
@@ -61,16 +63,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
   > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
+  > Recover function names, prototypes, and library origins in binaries across IDA, Ghidra, and Binary N...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
   > Compression for Unicode short strings (works on arduino)
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [lambdaclass/ethrexdb](https://github.com/lambdaclass/ethrexdb)
-  > Ethereum-native 4 KiB CoW + io_uring state database (Accounts + Storage + Trie) for Ethrex
-
 
 ---
-*Last updated at 2026-12-18 13:09:43 UTC*
+*Last updated at 2026-12-18 14:09:55 UTC*
 *Historical records are stored in the `archive` directory.*
