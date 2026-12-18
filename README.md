@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+
 ### [Bratah123](https://github.com/Bratah123)
 - 🌟 👤 [Bratah123](https://github.com/Bratah123) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 
@@ -48,12 +52,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
   > A emulator that runs the samsung stock firmware of a phone without rom modifications.
 
-### [aeyakovenko](https://github.com/aeyakovenko)
-- 🌟 👤 [aeyakovenko](https://github.com/aeyakovenko) Starred [aeyakovenko/svm-antt](https://github.com/aeyakovenko/svm-antt)
-  > Solana VM / runtime model and certificate checker in AnTT (port of lean-svm)
-- 🌟 👤 [aeyakovenko](https://github.com/aeyakovenko) Starred [aeyakovenko/percolator-rattle](https://github.com/aeyakovenko/percolator-rattle)
-  > Percolator perps protocol specs and user-promise proofs in AnTT/Rattle (port of percolator-lean), AB...
-
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [p-org/P](https://github.com/p-org/P)
   > The P programming language.
@@ -96,6 +94,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [nsEytgXm/subagents_configs](https://github.com/nsEytgXm/subagents_configs)
 
+### [mlabonne](https://github.com/mlabonne)
+- 🌟 👤 [mlabonne](https://github.com/mlabonne) Starred [ntumm120/paraTTT](https://github.com/ntumm120/paraTTT)
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
   > MCP Server for Computer Use in Windows
@@ -115,5 +116,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 19:09:22 UTC*
+*Last updated at 2026-12-18 20:10:23 UTC*
 *Historical records are stored in the `archive` directory.*
