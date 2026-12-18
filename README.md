@@ -20,6 +20,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > BootROM dumps from misc SoCs
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [x86byte/HostFall](https://github.com/x86byte/HostFall)
+  > QEMU VM Escape chain on stock QEMU 10.2.1 via USBDevice.port forgery.
 
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Vsimpro/tonkija](https://github.com/Vsimpro/tonkija)
@@ -114,7 +116,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [patois](https://github.com/patois) Starred [michaelwillis/dragonfly-reverb](https://github.com/michaelwillis/dragonfly-reverb)
   > A set of free reverb effects
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 
 ---
-*Last updated at 2026-12-18 20:10:23 UTC*
+*Last updated at 2026-12-18 21:08:47 UTC*
 *Historical records are stored in the `archive` directory.*
