@@ -10,6 +10,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cr4sh](https://github.com/Cr4sh)
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [n-o-o-n/idp_hexagon](https://github.com/n-o-o-n/idp_hexagon)
   > Hexagon processor module for IDA Pro disassembler
+- 🍴 👤 [Cr4sh](https://github.com/Cr4sh) Forked [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) to [Cr4sh/SoC-BootROMs](https://github.com/Cr4sh/SoC-BootROMs)
+  > BootROM dumps from misc SoCs
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [CrackerCat/pushan](https://github.com/CrackerCat/pushan)
@@ -30,6 +32,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native ...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) to [CrackerCat/HMA-OSS](https://github.com/CrackerCat/HMA-OSS)
   > A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of H...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) to [CrackerCat/DirtyWrap-Android](https://github.com/CrackerCat/DirtyWrap-Android)
+  > DirtyWrap (CVE-2026-145930) on Android, support android 12-5.10 to 17-6.18
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
@@ -58,5 +62,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 10:10:05 UTC*
+*Last updated at 2026-12-18 11:09:31 UTC*
 *Historical records are stored in the `archive` directory.*
