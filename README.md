@@ -54,6 +54,37 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+  > Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [killvxk/pushan](https://github.com/killvxk/pushan)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [bg7nzl/ferrite](https://github.com/bg7nzl/ferrite)
+  > Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [bg7nzl/ferrite](https://github.com/bg7nzl/ferrite) to [killvxk/ferrite](https://github.com/killvxk/ferrite)
+  > Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN)
+  > iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butte...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
+  > Design physical products with AI
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [CelestialSayuki/refract](https://github.com/CelestialSayuki/refract)
+  > Bringing newer iOS and macOS to legacy Apple hardware through kernel, boot-chain and hardware adapta...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ZhuFenY/refract-j71](https://github.com/ZhuFenY/refract-j71)
+  > iPad 6 Wi-Fi (J71/T8010) macOS 12.6 port, based on CelestialSayuki/refract (GPL-3.0). WIP, boot_read...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [liliMozi/pathfinder](https://github.com/liliMozi/pathfinder)
+  > Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, ...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jonrazta89/OneSU](https://github.com/jonrazta89/OneSU)
+  > A Kernel based root solution for Android
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
+  > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [LSPosed/LSPromise](https://github.com/LSPosed/LSPromise)
+  > Android complete exploit chain that enables privilege escalation from a local untrusted app to root/...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)
+  > DirtyWrap (CVE-2026-145930) on Android
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [nsEytgXm/subagents_configs](https://github.com/nsEytgXm/subagents_configs)
@@ -65,6 +96,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
   > The #1 Open Source Pentest Harness
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Summer110622/Engramer](https://github.com/Summer110622/Engramer)
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
@@ -76,5 +108,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 16:11:14 UTC*
+*Last updated at 2026-12-18 17:08:56 UTC*
 *Historical records are stored in the `archive` directory.*
