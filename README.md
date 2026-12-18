@@ -36,7 +36,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [p-org/P](https://github.com/p-org/P)
   > The P programming language.
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
+  > MCP Server for Computer Use in Windows
+
 
 ---
-*Last updated at 2026-12-18 05:10:04 UTC*
+*Last updated at 2026-12-18 06:17:14 UTC*
 *Historical records are stored in the `archive` directory.*
