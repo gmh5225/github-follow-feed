@@ -58,19 +58,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
   > MCP Server for Computer Use in Windows
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/freeweights](https://github.com/JakeATX/freeweights)
-  > Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
-  > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
-  > Recover function names, prototypes, and library origins in binaries across IDA, Ghidra, and Binary N...
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
   > Compression for Unicode short strings (works on arduino)
 
+### [patois](https://github.com/patois)
+- 🌟 👤 [patois](https://github.com/patois) Starred [michaelwillis/dragonfly-reverb](https://github.com/michaelwillis/dragonfly-reverb)
+  > A set of free reverb effects
+
 
 ---
-*Last updated at 2026-12-18 14:09:55 UTC*
+*Last updated at 2026-12-18 15:09:37 UTC*
 *Historical records are stored in the `archive` directory.*
