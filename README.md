@@ -43,15 +43,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
-  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
-
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
   > MCP Server for Computer Use in Windows
 
 
 ---
-*Last updated at 2026-12-18 08:13:24 UTC*
+*Last updated at 2026-12-18 09:11:18 UTC*
 *Historical records are stored in the `archive` directory.*
