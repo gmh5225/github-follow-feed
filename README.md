@@ -20,6 +20,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Vsimpro/tonkija](https://github.com/Vsimpro/tonkija)
   > "Tonkija", (noun), is a Finnish word for someone who searches through trash, clutter, or unwanted ma...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [connormcgarr/DriverHotSwap_Example](https://github.com/connormcgarr/DriverHotSwap_Example)
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [CrackerCat/pushan](https://github.com/CrackerCat/pushan)
@@ -55,6 +56,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
@@ -108,5 +112,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 17:08:56 UTC*
+*Last updated at 2026-12-18 18:12:51 UTC*
 *Historical records are stored in the `archive` directory.*
