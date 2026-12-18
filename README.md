@@ -43,11 +43,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [nsEytgXm/subagents_configs](https://github.com/nsEytgXm/subagents_configs)
+
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
   > MCP Server for Computer Use in Windows
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/freeweights](https://github.com/JakeATX/freeweights)
+  > Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
+  > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
+
 
 ---
-*Last updated at 2026-12-18 09:11:18 UTC*
+*Last updated at 2026-12-18 10:10:05 UTC*
 *Historical records are stored in the `archive` directory.*
