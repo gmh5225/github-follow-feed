@@ -12,6 +12,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Hexagon processor module for IDA Pro disassembler
 - 🍴 👤 [Cr4sh](https://github.com/Cr4sh) Forked [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) to [Cr4sh/SoC-BootROMs](https://github.com/Cr4sh/SoC-BootROMs)
   > BootROM dumps from misc SoCs
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs)
+  > BootROM dumps from misc SoCs
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [CrackerCat/pushan](https://github.com/CrackerCat/pushan)
@@ -33,7 +35,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [frknkrc44/HMA-OSS](https://github.com/frknkrc44/HMA-OSS) to [CrackerCat/HMA-OSS](https://github.com/CrackerCat/HMA-OSS)
   > A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of H...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) to [CrackerCat/DirtyWrap-Android](https://github.com/CrackerCat/DirtyWrap-Android)
-  > DirtyWrap (CVE-2026-145930) on Android, support android 12-5.10 to 17-6.18
+  > DirtyWrap (CVE-2026-145930) on Android
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
@@ -60,7 +62,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
   > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
 
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
+  > Compression for Unicode short strings (works on arduino)
+
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [WindySha/iOSStore](https://github.com/WindySha/iOSStore)
+  > Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a Fair...
+
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [DeepCybo-PhysAI/360-JEPA](https://github.com/DeepCybo-PhysAI/360-JEPA)
+  > 360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench
+
 
 ---
-*Last updated at 2026-12-18 11:09:31 UTC*
+*Last updated at 2026-12-18 12:14:54 UTC*
 *Historical records are stored in the `archive` directory.*
