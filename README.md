@@ -63,6 +63,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
+### [hypervisor](https://github.com/hypervisor)
+- 🌟 👤 [hypervisor](https://github.com/hypervisor) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [keiichiw](https://github.com/keiichiw)
+- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
@@ -121,5 +127,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 21:08:47 UTC*
+*Last updated at 2026-12-18 22:08:20 UTC*
 *Historical records are stored in the `archive` directory.*
