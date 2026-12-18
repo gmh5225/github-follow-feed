@@ -48,6 +48,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
   > A emulator that runs the samsung stock firmware of a phone without rom modifications.
 
+### [aeyakovenko](https://github.com/aeyakovenko)
+- 🌟 👤 [aeyakovenko](https://github.com/aeyakovenko) Starred [aeyakovenko/svm-antt](https://github.com/aeyakovenko/svm-antt)
+  > Solana VM / runtime model and certificate checker in AnTT (port of lean-svm)
+- 🌟 👤 [aeyakovenko](https://github.com/aeyakovenko) Starred [aeyakovenko/percolator-rattle](https://github.com/aeyakovenko/percolator-rattle)
+  > Percolator perps protocol specs and user-promise proofs in AnTT/Rattle (port of percolator-lean), AB...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [p-org/P](https://github.com/p-org/P)
   > The P programming language.
@@ -56,9 +62,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
-
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
@@ -112,5 +115,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 18:12:51 UTC*
+*Last updated at 2026-12-18 19:09:22 UTC*
 *Historical records are stored in the `archive` directory.*
