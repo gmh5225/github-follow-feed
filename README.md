@@ -17,6 +17,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Vsimpro/tonkija](https://github.com/Vsimpro/tonkija)
+  > "Tonkija", (noun), is a Finnish word for someone who searches through trash, clutter, or unwanted ma...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [CrackerCat/pushan](https://github.com/CrackerCat/pushan)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AwesomeHyper/CVE-2026-145930](https://github.com/AwesomeHyper/CVE-2026-145930) to [CrackerCat/CVE-2026-145930](https://github.com/CrackerCat/CVE-2026-145930)
@@ -58,6 +62,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
   > MCP Server for Computer Use in Windows
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
   > Compression for Unicode short strings (works on arduino)
@@ -68,5 +76,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-18 15:09:37 UTC*
+*Last updated at 2026-12-18 16:11:14 UTC*
 *Historical records are stored in the `archive` directory.*
