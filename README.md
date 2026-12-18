@@ -66,15 +66,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
   > Compression for Unicode short strings (works on arduino)
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [WindySha/iOSStore](https://github.com/WindySha/iOSStore)
-  > Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a Fair...
-
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [DeepCybo-PhysAI/360-JEPA](https://github.com/DeepCybo-PhysAI/360-JEPA)
-  > 360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [lambdaclass/ethrexdb](https://github.com/lambdaclass/ethrexdb)
+  > Ethereum-native 4 KiB CoW + io_uring state database (Accounts + Storage + Trie) for Ethrex
 
 
 ---
-*Last updated at 2026-12-18 12:14:54 UTC*
+*Last updated at 2026-12-18 13:09:43 UTC*
 *Historical records are stored in the `archive` directory.*
