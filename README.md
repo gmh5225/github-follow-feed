@@ -42,11 +42,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [holly-hacker](https://github.com/holly-hacker) Forked [dnSpyEx/dnSpy](https://github.com/dnSpyEx/dnSpy) to [Variant9-Slop/dnSpy-Avalonia](https://github.com/Variant9-Slop/dnSpy-Avalonia)
   > Unofficial revival of the well known .NET debugger and assembly editor, dnSpy
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CERT-Polska/karton](https://github.com/CERT-Polska/karton)
-  > Distributed malware processing framework based on Python, Redis and S3.
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CERT-Polska/malduck](https://github.com/CERT-Polska/malduck)
-  > :duck: Malduck is your ducky companion in malware analysis journeys
+### [keiichiw](https://github.com/keiichiw)
+- 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [nwtgck/kakuji](https://github.com/nwtgck/kakuji)
+  > Linux in an unprivileged process. Full root privileges inside, ordinary user privileges outside. Boo...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
@@ -69,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 12:13:16 UTC*
+*Last updated at 2026-12-19 13:08:51 UTC*
 *Historical records are stored in the `archive` directory.*
