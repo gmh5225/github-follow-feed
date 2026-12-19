@@ -34,6 +34,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [SamuelTulach](https://github.com/SamuelTulach) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
   > fortnite + eMudhra => root
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
+  > Spanner Code Graph empowers coding agents with enterprise codebase context.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [scip-code/scip](https://github.com/scip-code/scip)
+  > SCIP Code Intelligence Protocol
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [manifold-security/chicane](https://github.com/manifold-security/chicane)
+  > Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy ...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [jlcjak/sonic_camera](https://github.com/jlcjak/sonic_camera)
+  > Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, C...
+
 ### [char](https://github.com/char)
 - 🌟 👤 [char](https://github.com/char) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
   > fortnite + eMudhra => root
@@ -73,11 +83,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [etherspot/skandha](https://github.com/etherspot/skandha)
   > A modular typescript implementation of ERC4337 (Account Abstraction) bundler client.
 
+### [secrary](https://github.com/secrary)
+- 🌟 👤 [secrary](https://github.com/secrary) Starred [folke/zaly](https://github.com/folke/zaly)
+  > Code your coding agent
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [stablyai/orca](https://github.com/stablyai/orca)
   > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
 
 ---
-*Last updated at 2026-12-19 18:10:55 UTC*
+*Last updated at 2026-12-19 19:09:31 UTC*
 *Historical records are stored in the `archive` directory.*
