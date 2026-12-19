@@ -43,8 +43,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Unofficial revival of the well known .NET debugger and assembly editor, dnSpy
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [joyzhang14-14/STBLarge](https://github.com/joyzhang14-14/STBLarge)
-  > Advanced SSD-streaming inference engine tuned for running high-precision models on small RAM
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CERT-Polska/karton](https://github.com/CERT-Polska/karton)
+  > Distributed malware processing framework based on Python, Redis and S3.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [CERT-Polska/malduck](https://github.com/CERT-Polska/malduck)
+  > :duck: Malduck is your ducky companion in malware analysis journeys
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
@@ -53,9 +55,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Fast compression library
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
-  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [meta-models/muse-inference](https://github.com/meta-models/muse-inference)
+  > muse-inference is a standalone inference engine for running Meta's Muse models locally, starting wit...
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [rbitcoin-org/rbitcoin](https://github.com/rbitcoin-org/rbitcoin)
+  > Bitcoin full node in Rust: map-free relational archive, pure-Rust consensus, multi-peer IBD, Electru...
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [etherspot/skandha](https://github.com/etherspot/skandha)
+  > A modular typescript implementation of ERC4337 (Account Abstraction) bundler client.
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [stablyai/orca](https://github.com/stablyai/orca)
@@ -63,5 +69,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 11:08:00 UTC*
+*Last updated at 2026-12-19 12:13:16 UTC*
 *Historical records are stored in the `archive` directory.*
