@@ -42,17 +42,26 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [holly-hacker](https://github.com/holly-hacker) Forked [dnSpyEx/dnSpy](https://github.com/dnSpyEx/dnSpy) to [Variant9-Slop/dnSpy-Avalonia](https://github.com/Variant9-Slop/dnSpy-Avalonia)
   > Unofficial revival of the well known .NET debugger and assembly editor, dnSpy
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [joyzhang14-14/STBLarge](https://github.com/joyzhang14-14/STBLarge)
+  > Advanced SSD-streaming inference engine tuned for running high-precision models on small RAM
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ShaneYCG/wflz](https://github.com/ShaneYCG/wflz)
   > Fast compression library
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [Ikaleio/dubias](https://github.com/Ikaleio/dubias)
-  > Model fingerprint detection with a shared Web and Bun CLI reference bank
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
+  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
 
 ---
-*Last updated at 2026-12-19 10:09:11 UTC*
+*Last updated at 2026-12-19 11:08:00 UTC*
 *Historical records are stored in the `archive` directory.*
