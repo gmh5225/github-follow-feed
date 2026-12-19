@@ -50,6 +50,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
   > Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, st...
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
@@ -75,5 +79,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 16:10:00 UTC*
+*Last updated at 2026-12-19 17:07:53 UTC*
 *Historical records are stored in the `archive` directory.*
