@@ -52,6 +52,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ShaneYCG/wflz](https://github.com/ShaneYCG/wflz)
   > Fast compression library
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [exoticorn/upkr](https://github.com/exoticorn/upkr)
+  > Simple lz + arithmetic coding packer for MicroW8 platform
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [exoticorn/microw8](https://github.com/exoticorn/microw8)
+  > MicroW8: A WebAssembly based  size-coding platform
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [meta-models/muse-inference](https://github.com/meta-models/muse-inference)
@@ -67,5 +71,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 13:08:51 UTC*
+*Last updated at 2026-12-19 14:08:48 UTC*
 *Historical records are stored in the `archive` directory.*
