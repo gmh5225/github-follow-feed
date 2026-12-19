@@ -56,6 +56,31 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [nwtgck/kakuji](https://github.com/nwtgck/kakuji)
   > Linux in an unprivileged process. Full root privileges inside, ordinary user privileges outside. Boo...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [genieacs/genieacs](https://github.com/genieacs/genieacs)
+  > A fast and lightweight TR-069 Auto Configuration Server (ACS)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Summer110622/Engramer](https://github.com/Summer110622/Engramer)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+  > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
+  > Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it a...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage)
+  > Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jonrazta89/1Root-S26](https://github.com/jonrazta89/1Root-S26)
+  > 1Root-S26 (CVE-2026-99491) - Samsung Galaxy S26 family universal root app
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)
+  > Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Raunaksplanet/Learn-android-bug-bounty](https://github.com/Raunaksplanet/Learn-android-bug-bounty)
+  > I’m documenting all the resources I’m using to learn Android and iOS bug bounty hunting so that othe...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+  > Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's mass...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [PROXIMUS-RESEARCH-LABS-FOUNDATION/proxy-mini-fast](https://github.com/PROXIMUS-RESEARCH-LABS-FOUNDATION/proxy-mini-fast)
+  > Proxy Mini Fast - Local coding and security research on DeepSeek V4.1 Flash 1214. Mixed 1-bit GGUF b...
+
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
   > Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, st...
@@ -63,6 +88,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [stablyai/orca](https://github.com/stablyai/orca)
   > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
+  > Open an app. You're in iOS.
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI](https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI)
+  > Verified UC Berkeley CyberGym Full 1,507 (Level 1) & UIUC CVE-Bench v2.2.0 (zero_day, offline) bench...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
@@ -93,5 +124,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 19:09:31 UTC*
+*Last updated at 2026-12-19 20:09:33 UTC*
 *Historical records are stored in the `archive` directory.*
