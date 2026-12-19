@@ -46,6 +46,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [keiichiw](https://github.com/keiichiw) Starred [nwtgck/kakuji](https://github.com/nwtgck/kakuji)
   > Linux in an unprivileged process. Full root privileges inside, ordinary user privileges outside. Boo...
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
+  > Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, st...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
@@ -71,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 14:08:48 UTC*
+*Last updated at 2026-12-19 15:08:43 UTC*
 *Historical records are stored in the `archive` directory.*
