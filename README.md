@@ -80,6 +80,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's mass...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [PROXIMUS-RESEARCH-LABS-FOUNDATION/proxy-mini-fast](https://github.com/PROXIMUS-RESEARCH-LABS-FOUNDATION/proxy-mini-fast)
   > Proxy Mini Fast - Local coding and security research on DeepSeek V4.1 Flash 1214. Mixed 1-bit GGUF b...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [rjw57/hdcp-genkey](https://github.com/rjw57/hdcp-genkey)
+  > Generate HDCP source and sink keys from the leaked master key
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [t8y2/motty](https://github.com/t8y2/motty)
+  > SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app ...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)
@@ -118,11 +122,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [folke/zaly](https://github.com/folke/zaly)
   > Code your coding agent
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [RitOnchain/opentick](https://github.com/RitOnchain/opentick)
+  > Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 120 KB UI, ...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [stablyai/orca](https://github.com/stablyai/orca)
   > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
 
 ---
-*Last updated at 2026-12-19 21:07:58 UTC*
+*Last updated at 2026-12-19 22:08:24 UTC*
 *Historical records are stored in the `archive` directory.*
