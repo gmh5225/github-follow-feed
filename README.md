@@ -27,6 +27,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
+### [P4nda0s](https://github.com/P4nda0s)
+- 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [SamuelTulach](https://github.com/SamuelTulach)
 - 🌟 👤 [SamuelTulach](https://github.com/SamuelTulach) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
   > fortnite + eMudhra => root
@@ -45,7 +48,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ShaneYCG/wflz](https://github.com/ShaneYCG/wflz)
   > Fast compression library
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [Ikaleio/dubias](https://github.com/Ikaleio/dubias)
+  > Model fingerprint detection with a shared Web and Bun CLI reference bank
+
 
 ---
-*Last updated at 2026-12-19 09:09:49 UTC*
+*Last updated at 2026-12-19 10:09:11 UTC*
 *Historical records are stored in the `archive` directory.*
