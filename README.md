@@ -4,6 +4,26 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [anthropics/rattle](https://github.com/anthropics/rattle) to [CrackerCat/rattle](https://github.com/CrackerCat/rattle)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) to [CrackerCat/NoModem](https://github.com/CrackerCat/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator) to [CrackerCat/Samsung-Phone-Emulator](https://github.com/CrackerCat/Samsung-Phone-Emulator)
+  > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell) to [CrackerCat/fortnite2shell](https://github.com/CrackerCat/fortnite2shell)
+  > fortnite + eMudhra => root
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86byte/HostFall](https://github.com/x86byte/HostFall) to [CrackerCat/HostFall](https://github.com/CrackerCat/HostFall)
+  > QEMU VM Escape chain on stock QEMU 10.2.1 via USBDevice.port forgery.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [openhackai/OpenHack](https://github.com/openhackai/OpenHack) to [CrackerCat/OpenHack](https://github.com/CrackerCat/OpenHack)
+  > The #1 Open Source Pentest Harness
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [DreamsTimes6/xxvm](https://github.com/DreamsTimes6/xxvm) to [CrackerCat/xxvm](https://github.com/CrackerCat/xxvm)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [BenjiTrapp/RaccoonsDen](https://github.com/BenjiTrapp/RaccoonsDen) to [CrackerCat/RaccoonsDen](https://github.com/CrackerCat/RaccoonsDen)
+  > 🦝Decentralised Peer-to-peer command and control (C2) framework for Adversarial Simulation 
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204) to [CrackerCat/XRING-CVE-2026-143204](https://github.com/CrackerCat/XRING-CVE-2026-143204)
+  > CVE-2026-143204 一键 root | 玄戒 O1 家族：Xiaomi Pad 7S Pro 12.5 (violin) / Pad 7 Ultra (jinghu) / 15S Pro ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929) to [CrackerCat/CVE-2026-113929](https://github.com/CrackerCat/CVE-2026-113929)
+  > CVE-2026-113929: macOS syslogd root LPE via UID spoofing — analysis, PoC & first-hand reproduction o...
+
 ### [GJDuck](https://github.com/GJDuck)
 - 🌟 👤 [GJDuck](https://github.com/GJDuck) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
@@ -11,9 +31,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [SamuelTulach](https://github.com/SamuelTulach) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
   > fortnite + eMudhra => root
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [paradigmxyz/nanoclimb](https://github.com/paradigmxyz/nanoclimb)
-  > Automated clean-reset, qualitative plateau-referee, and parallel swarm optimization runner for nanoc...
+### [char](https://github.com/char)
+- 🌟 👤 [char](https://github.com/char) Starred [DavidBuchanan314/fortnite2shell](https://github.com/DavidBuchanan314/fortnite2shell)
+  > fortnite + eMudhra => root
 
 ### [holly-hacker](https://github.com/holly-hacker)
 - 🍴 👤 [holly-hacker](https://github.com/holly-hacker) Forked [dnSpyEx/dnSpy](https://github.com/dnSpyEx/dnSpy) to [Variant9-Slop/dnSpy-Avalonia](https://github.com/Variant9-Slop/dnSpy-Avalonia)
@@ -27,5 +47,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 08:11:47 UTC*
+*Last updated at 2026-12-19 09:09:49 UTC*
 *Historical records are stored in the `archive` directory.*
