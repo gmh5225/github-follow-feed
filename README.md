@@ -95,10 +95,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
   > Open an app. You're in iOS.
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI](https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI)
-  > Verified UC Berkeley CyberGym Full 1,507 (Level 1) & UIUC CVE-Bench v2.2.0 (zero_day, offline) bench...
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [skuza-oss/vodka](https://github.com/skuza-oss/vodka)
   > VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza...
@@ -132,5 +128,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-19 22:08:24 UTC*
+*Last updated at 2026-12-19 23:08:01 UTC*
 *Historical records are stored in the `archive` directory.*
