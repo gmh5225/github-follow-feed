@@ -4,8 +4,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [funkemunky](https://github.com/funkemunky)
+- 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [juanfont/headscale](https://github.com/juanfont/headscale) to [funkemunky/headscale](https://github.com/funkemunky/headscale)
+  > An open source, self-hosted implementation of the Tailscale control server
+
+### [wh1te4ever](https://github.com/wh1te4ever)
+- 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
+
 
 ---
-*Last updated at 2026-12-20 00:27:31 UTC*
+*Last updated at 2026-12-20 01:11:36 UTC*
 *Historical records are stored in the `archive` directory.*
