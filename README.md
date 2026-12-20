@@ -50,7 +50,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
   > Decrypt IPA's on MacOS
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
-  > Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. mac...
+  > Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable wi...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
   > 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.
 
@@ -132,5 +132,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 16:15:46 UTC*
+*Last updated at 2026-12-20 17:14:39 UTC*
 *Historical records are stored in the `archive` directory.*
