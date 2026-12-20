@@ -43,6 +43,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
   > Decrypt IPA's on MacOS
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+  > Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. mac...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
+  > 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
+  > A high speed LZ style lossless compression tool
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
@@ -50,5 +58,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 04:11:50 UTC*
+*Last updated at 2026-12-20 05:09:47 UTC*
 *Historical records are stored in the `archive` directory.*
