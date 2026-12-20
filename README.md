@@ -30,6 +30,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [manifold-security/chicane](https://github.com/manifold-security/chicane) to [CrackerCat/chicane](https://github.com/CrackerCat/chicane)
   > Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy ...
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [hg552/magpie-armor](https://github.com/hg552/magpie-armor)
+  > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
+
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
@@ -62,6 +66,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
   > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
+### [nlohmann](https://github.com/nlohmann)
+- 🍴 👤 [nlohmann](https://github.com/nlohmann) Forked [beached/daw_json_link](https://github.com/beached/daw_json_link) to [nlohmann/daw_json_link](https://github.com/nlohmann/daw_json_link)
+  > Fast, convenient JSON serialization and parsing in C++
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
   > A high speed LZ style lossless compression tool
@@ -70,11 +82,33 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ri-char](https://github.com/ri-char) Starred [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)
   > LSPosed (API 102) Device Region & Environment Guard Module for Android
 
+### [tiagosiebler](https://github.com/tiagosiebler)
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/crypto-candles-cli](https://github.com/harbourlark/crypto-candles-cli)
+  > Zero-config TypeScript CLI and library to fetch historical OHLCV candlesticks across Hyperliquid and...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/crypto-candles-cli](https://github.com/harbourlark/crypto-candles-cli) to [tiagosiebler/crypto-candles-cli](https://github.com/tiagosiebler/crypto-candles-cli)
+  > Zero-config TypeScript CLI and library to fetch historical OHLCV candlesticks across Hyperliquid and...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-ws-stream](https://github.com/harbourlark/hyperliquid-ws-stream)
+  > Zero-config TypeScript CLI and library for streaming live Hyperliquid WebSocket order books, BBO spr...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-ws-stream](https://github.com/harbourlark/hyperliquid-ws-stream) to [tiagosiebler/hyperliquid-ws-stream](https://github.com/tiagosiebler/hyperliquid-ws-stream)
+  > Zero-config TypeScript CLI and library for streaming live Hyperliquid WebSocket order books, BBO spr...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/crypto-orderbook-depth](https://github.com/harbourlark/crypto-orderbook-depth)
+  > Zero-config TypeScript CLI & library measuring live L2 order book depth, spread, and USD notional ex...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/crypto-orderbook-depth](https://github.com/harbourlark/crypto-orderbook-depth) to [tiagosiebler/crypto-orderbook-depth](https://github.com/tiagosiebler/crypto-orderbook-depth)
+  > Zero-config TypeScript CLI & library measuring live L2 order book depth, spread, and USD notional ex...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/tradingview-hyperliquid-webhook](https://github.com/harbourlark/tradingview-hyperliquid-webhook)
+  > Self-hosted TypeScript webhook server routing TradingView alerts to Hyperliquid perpetual orders via...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/tradingview-hyperliquid-webhook](https://github.com/harbourlark/tradingview-hyperliquid-webhook) to [tiagosiebler/tradingview-hyperliquid-webhook](https://github.com/tiagosiebler/tradingview-hyperliquid-webhook)
+  > Self-hosted TypeScript webhook server routing TradingView alerts to Hyperliquid perpetual orders via...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-copy-trading-bot](https://github.com/harbourlark/hyperliquid-copy-trading-bot)
+  > TypeScript copy trading bot for Hyperliquid perpetuals: inspect leader wallets, mirror leader fills ...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-copy-trading-bot](https://github.com/harbourlark/hyperliquid-copy-trading-bot) to [tiagosiebler/hyperliquid-copy-trading-bot](https://github.com/tiagosiebler/hyperliquid-copy-trading-bot)
+  > TypeScript copy trading bot for Hyperliquid perpetuals: inspect leader wallets, mirror leader fills ...
+
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
   > xnu.h4ck.kr
 
 
 ---
-*Last updated at 2026-12-20 08:12:28 UTC*
+*Last updated at 2026-12-20 09:09:51 UTC*
 *Historical records are stored in the `archive` directory.*
