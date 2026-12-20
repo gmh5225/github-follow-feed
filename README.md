@@ -37,6 +37,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [phith0n/FerryBeam](https://github.com/phith0n/FerryBeam)
   > Send text, photos and files between your own devices — on the same Wi-Fi, across the internet, or ov...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
+  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) to [Mr-xn/3uFPSync](https://github.com/Mr-xn/3uFPSync)
+  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [appergb/Qwen4-8G-Turbo](https://github.com/appergb/Qwen4-8G-Turbo)
+  > ⚡ 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context · 99.80% Agen...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
+  > Decrypt IPA's on MacOS
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [pugyy/dxkjailbreak](https://github.com/pugyy/dxkjailbreak)
+  > DSH 破甲 for DeepSeek Harness — armor prompt override, request boundary layer, host adapter layer, 24-...
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -142,5 +152,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 12:13:15 UTC*
+*Last updated at 2026-12-20 13:08:59 UTC*
 *Historical records are stored in the `archive` directory.*
