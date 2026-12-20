@@ -62,10 +62,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
   > 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
-  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
-
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
@@ -130,5 +126,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 10:08:49 UTC*
+*Last updated at 2026-12-20 11:08:10 UTC*
 *Historical records are stored in the `archive` directory.*
