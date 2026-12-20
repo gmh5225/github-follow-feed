@@ -9,6 +9,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Native macOS resource monitor for local apps and remote devices over SSH. Built with Rust and GPUI, ...
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
+  > Open an app. You're in iOS.
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [hg552/magpie-armor](https://github.com/hg552/magpie-armor)
@@ -57,18 +59,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open an app. You're in iOS.
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/FuelRod-Compatibility](https://github.com/TitleOS/FuelRod-Compatibility)
   > A list of Xbox 360 and original Xbox games translated by DurangoNuclearReactor that have been tried ...
-
-### [hzqst](https://github.com/hzqst)
-- 🍴 👤 [hzqst](https://github.com/hzqst) Forked [craftablescience/sourcepp](https://github.com/craftablescience/sourcepp) to [HLND2T/sourcepp](https://github.com/HLND2T/sourcepp)
-  > Several modern C++20 libraries for sanely parsing Valve formats.
-
-### [killvxk](https://github.com/killvxk)
-- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
-  > Decrypt IPA's on MacOS
-- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
-  > Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable wi...
-- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
-  > 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
@@ -148,5 +138,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 19:08:41 UTC*
+*Last updated at 2026-12-20 20:13:25 UTC*
 *Historical records are stored in the `archive` directory.*
