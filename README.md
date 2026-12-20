@@ -47,6 +47,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [apalache-mc/apalache](https://github.com/apalache-mc/apalache)
   > APALACHE: symbolic model checker for TLA+ and Quint
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit)
+  > PDD Kit makes formal verification practical for software engineers by giving coding agents the skill...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Toolbloxindex/ROUTEKEY](https://github.com/Toolbloxindex/ROUTEKEY)
+  > Global GPS-free driving video geolocation from OpenStreetMap road geometry.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [cifertech/ESP32-DIV](https://github.com/cifertech/ESP32-DIV)
+  > ESP32DIV is a multi-purpose wireless offensive and defensive toolkit powered by an ESP32
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
+  > Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor...
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -81,6 +89,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [krexito/weight-space-index](https://github.com/krexito/weight-space-index)
   > Semantic weight-space index and MCP server for LLMs: navigate, trace circuits, diff checkpoints, and...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [techlinn/MemPE](https://github.com/techlinn/MemPE)
+  > Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mateuszkardas/lexscope](https://github.com/mateuszkardas/lexscope)
+  > Lokalna wyszukiwarka polskiego prawa i znalezisk AI. SQLite, CLI i MCP.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
@@ -160,5 +172,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 22:11:23 UTC*
+*Last updated at 2026-12-20 23:10:47 UTC*
 *Historical records are stored in the `archive` directory.*
