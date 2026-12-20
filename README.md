@@ -39,6 +39,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A model checker for implementing distributed systems.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [manifold-systems/manifold](https://github.com/manifold-systems/manifold)
   > Manifold is a Java compiler plugin, its features include Metaprogramming, Properties, Extension Meth...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [lambdaclass/spawned](https://github.com/lambdaclass/spawned)
+  > Erlang/OTP-style actors for Rust. Guarantees verified once, with TLA+, Loom, deterministic simulatio...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [commonwarexyz/monorepo](https://github.com/commonwarexyz/monorepo)
+  > Commonware Library Primitives and Examples
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -131,6 +137,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Zero-API-key TypeScript CLI market screener, stats dashboard, anomaly scanner, and WebSocket watcher...
 - 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-market-screener](https://github.com/harbourlark/hyperliquid-market-screener) to [tiagosiebler/hyperliquid-market-screener](https://github.com/tiagosiebler/hyperliquid-market-screener)
   > Zero-API-key TypeScript CLI market screener, stats dashboard, anomaly scanner, and WebSocket watcher...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [rleeon/hoard](https://github.com/rleeon/hoard)
+  > Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.......
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
@@ -138,5 +146,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 20:13:25 UTC*
+*Last updated at 2026-12-20 21:10:15 UTC*
 *Historical records are stored in the `archive` directory.*
