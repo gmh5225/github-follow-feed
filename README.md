@@ -45,6 +45,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Commonware Library Primitives and Examples
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [apalache-mc/apalache](https://github.com/apalache-mc/apalache)
+  > APALACHE: symbolic model checker for TLA+ and Quint
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -66,15 +68,27 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/FuelRod-Compatibility](https://github.com/TitleOS/FuelRod-Compatibility)
   > A list of Xbox 360 and original Xbox games translated by DurangoNuclearReactor that have been tried ...
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [Draftmode25/FeedForward-for-LichtFeld-Studio](https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio)
+  > FeedForward for LichtFeld Studio turns video and photos into COLMAP datasets for Gaussian splatting ...
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Armancollab/gpt-6-3-astra-routing-evidence](https://github.com/Armancollab/gpt-6-3-astra-routing-evidence)
   > Sanitized HTTP capability and Dubias fingerprint evidence of silent gpt-6.3-astra to gpt-5.6-luna ro...
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [krexito/weight-space-index](https://github.com/krexito/weight-space-index)
+  > Semantic weight-space index and MCP server for LLMs: navigate, trace circuits, diff checkpoints, and...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
   > A high speed LZ style lossless compression tool
+
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [llamatik/Llamatik](https://github.com/llamatik/Llamatik)
+  > True on-device AI SDK for Kotlin Multiplatform (Android, iOS, Desktop, JVM, WASM). LLM inference, Sp...
 
 ### [ri-char](https://github.com/ri-char)
 - 🌟 👤 [ri-char](https://github.com/ri-char) Starred [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)
@@ -146,5 +160,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 21:10:15 UTC*
+*Last updated at 2026-12-20 22:11:23 UTC*
 *Historical records are stored in the `archive` directory.*
