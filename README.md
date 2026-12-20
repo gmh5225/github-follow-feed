@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [izadoesdev/raster](https://github.com/izadoesdev/raster)
   > Native macOS resource monitor for local apps and remote devices over SSH. Built with Rust and GPUI, ...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [swapgs64/swapgs64.github.io](https://github.com/swapgs64/swapgs64.github.io) to [CrackerCat/swapgs64.github.io](https://github.com/CrackerCat/swapgs64.github.io)
@@ -33,6 +35,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [hg552/magpie-armor](https://github.com/hg552/magpie-armor)
   > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [phith0n/FerryBeam](https://github.com/phith0n/FerryBeam)
+  > Send text, photos and files between your own devices — on the same Wi-Fi, across the internet, or ov...
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -119,6 +123,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > TypeScript CLI for Hyperliquid perpetuals: live WebSocket L2 order book, scaled limit ladders, TWAP ...
 - 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-twap-cli](https://github.com/harbourlark/hyperliquid-twap-cli) to [tiagosiebler/hyperliquid-twap-cli](https://github.com/tiagosiebler/hyperliquid-twap-cli)
   > TypeScript CLI for Hyperliquid perpetuals: live WebSocket L2 order book, scaled limit ladders, TWAP ...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-portfolio-tracker](https://github.com/harbourlark/hyperliquid-portfolio-tracker)
+  > Zero-API-key TypeScript CLI for Hyperliquid portfolio valuation, realised and unrealised PnL analyti...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-historical-data](https://github.com/harbourlark/hyperliquid-historical-data)
+  > TypeScript CLI and library for downloading Hyperliquid historical OHLCV candles, funding rate histor...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-historical-data](https://github.com/harbourlark/hyperliquid-historical-data) to [tiagosiebler/hyperliquid-historical-data](https://github.com/tiagosiebler/hyperliquid-historical-data)
+  > TypeScript CLI and library for downloading Hyperliquid historical OHLCV candles, funding rate histor...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-portfolio-tracker](https://github.com/harbourlark/hyperliquid-portfolio-tracker) to [tiagosiebler/hyperliquid-portfolio-tracker](https://github.com/tiagosiebler/hyperliquid-portfolio-tracker)
+  > Zero-API-key TypeScript CLI for Hyperliquid portfolio valuation, realised and unrealised PnL analyti...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-market-screener](https://github.com/harbourlark/hyperliquid-market-screener)
+  > Zero-API-key TypeScript CLI market screener, stats dashboard, anomaly scanner, and WebSocket watcher...
+- 🍴 👤 [tiagosiebler](https://github.com/tiagosiebler) Forked [harbourlark/hyperliquid-market-screener](https://github.com/harbourlark/hyperliquid-market-screener) to [tiagosiebler/hyperliquid-market-screener](https://github.com/tiagosiebler/hyperliquid-market-screener)
+  > Zero-API-key TypeScript CLI market screener, stats dashboard, anomaly scanner, and WebSocket watcher...
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
@@ -126,5 +142,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 11:08:10 UTC*
+*Last updated at 2026-12-20 12:13:15 UTC*
 *Historical records are stored in the `archive` directory.*
