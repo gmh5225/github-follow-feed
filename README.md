@@ -10,28 +10,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [swapgs64/swapgs64.github.io](https://github.com/swapgs64/swapgs64.github.io) to [CrackerCat/swapgs64.github.io](https://github.com/CrackerCat/swapgs64.github.io)
-  > blog
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [lodebar2026/dolce](https://github.com/lodebar2026/dolce) to [CrackerCat/dolce](https://github.com/CrackerCat/dolce)
-  > 简谱、五线谱、吉他谱（六线谱）编辑器：歌谱识别（图片/PDF 识谱）、歌谱排版、Guitar Pro 读写 Jianpu, staff notation & guitar tab editor: OM...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ionescu007/Simpleator](https://github.com/ionescu007/Simpleator) to [CrackerCat/Simpleator](https://github.com/CrackerCat/Simpleator)
-  > Simpleator ("Simple-ator") is an innovative Windows-centric x64 user-mode application emulator that ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204) to [CrackerCat/CVE-2026-143204](https://github.com/CrackerCat/CVE-2026-143204)
-  > CVE-2026-143204 (Use-After-Rebirth TCP OOO-queue UAF)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) to [CrackerCat/artex-arsenal-kit](https://github.com/CrackerCat/artex-arsenal-kit)
-  > Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [bl4ckr0ss3/emu-mcp](https://github.com/bl4ckr0ss3/emu-mcp) to [CrackerCat/emu-mcp](https://github.com/CrackerCat/emu-mcp)
-  > Dynamic CPU emulation & tracing MCP server (Unicorn + Capstone + LIEF + IDA Pro bridge) for malware ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [brain584/universal-debug-tool](https://github.com/brain584/universal-debug-tool) to [CrackerCat/universal-debug-tool](https://github.com/CrackerCat/universal-debug-tool)
-  > ARM64 Android dynamic debugging tool: ptrace injection, LuaJIT + Dobby hooking, ChaCha20-encrypted l...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [nodriver-project/Chromaphore-Browser](https://github.com/nodriver-project/Chromaphore-Browser) to [CrackerCat/Chromaphore-Browser](https://github.com/CrackerCat/Chromaphore-Browser)
-  > Chromium build for AI agents and scrapers: Agent-level CDP commands, stable fingerprint identities, ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kongbai141/RuriHV](https://github.com/kongbai141/RuriHV) to [CrackerCat/RuriHV](https://github.com/CrackerCat/RuriHV)
-  > Modular ARMv9-A Non-Secure EL2 (NS-EL2) Hypervisor Extension Framework for Android GKI 2.0 (pKVM)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [manifold-security/chicane](https://github.com/manifold-security/chicane) to [CrackerCat/chicane](https://github.com/CrackerCat/chicane)
-  > Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy ...
-
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [hg552/magpie-armor](https://github.com/hg552/magpie-armor)
   > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
@@ -74,11 +52,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
   > Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. mac...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
-  > 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
+  > 3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Armancollab/gpt-6-3-astra-routing-evidence](https://github.com/Armancollab/gpt-6-3-astra-routing-evidence)
+  > Sanitized HTTP capability and Dubias fingerprint evidence of silent gpt-6.3-astra to gpt-5.6-luna ro...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
@@ -152,5 +132,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 14:14:44 UTC*
+*Last updated at 2026-12-20 15:09:15 UTC*
 *Historical records are stored in the `archive` directory.*
