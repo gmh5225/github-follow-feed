@@ -30,6 +30,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Rat431](https://github.com/Rat431) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [stateright/stateright](https://github.com/stateright/stateright)
+  > A model checker for implementing distributed systems.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [manifold-systems/manifold](https://github.com/manifold-systems/manifold)
+  > Manifold is a Java compiler plugin, its features include Metaprogramming, Properties, Extension Meth...
+
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
@@ -49,6 +57,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open an app. You're in iOS.
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/FuelRod-Compatibility](https://github.com/TitleOS/FuelRod-Compatibility)
   > A list of Xbox 360 and original Xbox games translated by DurangoNuclearReactor that have been tried ...
+
+### [hzqst](https://github.com/hzqst)
+- 🍴 👤 [hzqst](https://github.com/hzqst) Forked [craftablescience/sourcepp](https://github.com/craftablescience/sourcepp) to [HLND2T/sourcepp](https://github.com/HLND2T/sourcepp)
+  > Several modern C++20 libraries for sanely parsing Valve formats.
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
@@ -136,5 +148,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 18:12:34 UTC*
+*Last updated at 2026-12-20 19:08:41 UTC*
 *Historical records are stored in the `archive` directory.*
