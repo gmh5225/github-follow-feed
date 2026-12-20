@@ -34,6 +34,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
+### [es3n1n](https://github.com/es3n1n)
+- 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
 ### [funkemunky](https://github.com/funkemunky)
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [juanfont/headscale](https://github.com/juanfont/headscale) to [funkemunky/headscale](https://github.com/funkemunky/headscale)
   > An open source, self-hosted implementation of the Tailscale control server
@@ -54,9 +58,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
-  > https://wh1te4ever.github.io/xnu_vergiliusproject
+  > xnu.h4ck.kr
 
 
 ---
-*Last updated at 2026-12-20 06:16:09 UTC*
+*Last updated at 2026-12-20 07:13:18 UTC*
 *Historical records are stored in the `archive` directory.*
