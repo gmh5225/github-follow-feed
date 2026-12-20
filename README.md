@@ -26,6 +26,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [pugyy/dxkjailbreak](https://github.com/pugyy/dxkjailbreak)
   > DSH 破甲 for DeepSeek Harness — armor prompt override, request boundary layer, host adapter layer, 24-...
 
+### [Rat431](https://github.com/Rat431)
+- 🌟 👤 [Rat431](https://github.com/Rat431) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
@@ -132,5 +136,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 17:14:39 UTC*
+*Last updated at 2026-12-20 18:12:34 UTC*
 *Historical records are stored in the `archive` directory.*
