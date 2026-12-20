@@ -44,6 +44,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [tale/headplane](https://github.com/tale/headplane) to [funkemunky/headplane](https://github.com/funkemunky/headplane)
   > A feature-complete Web UI for Headscale
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
+  > Open an app. You're in iOS.
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [TitleOS/FuelRod-Compatibility](https://github.com/TitleOS/FuelRod-Compatibility)
+  > A list of Xbox 360 and original Xbox games translated by DurangoNuclearReactor that have been tried ...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
   > Decrypt IPA's on MacOS
@@ -52,9 +58,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
   > 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
+  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [lmcilroy/lzm](https://github.com/lmcilroy/lzm)
   > A high speed LZ style lossless compression tool
+
+### [ri-char](https://github.com/ri-char)
+- 🌟 👤 [ri-char](https://github.com/ri-char) Starred [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta)
+  > LSPosed (API 102) Device Region & Environment Guard Module for Android
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🚀 👤 [wh1te4ever](https://github.com/wh1te4ever) Made [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) public
@@ -62,5 +76,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-20 07:13:18 UTC*
+*Last updated at 2026-12-20 08:12:28 UTC*
 *Historical records are stored in the `archive` directory.*
