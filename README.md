@@ -36,6 +36,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [classic130/PerPay](https://github.com/classic130/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)
+  > A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch ea...
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+  > A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is ...
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)
+  > 15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films,...
+
 ### [tiagosiebler](https://github.com/tiagosiebler)
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [aglose/apksim](https://github.com/aglose/apksim)
   > Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no...
@@ -46,5 +54,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 09:15:04 UTC*
+*Last updated at 2026-12-21 10:10:39 UTC*
 *Historical records are stored in the `archive` directory.*
