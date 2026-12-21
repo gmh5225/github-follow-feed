@@ -4,6 +4,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Bratah123](https://github.com/Bratah123)
+- 🌟 👤 [Bratah123](https://github.com/Bratah123) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [Calinou](https://github.com/Calinou)
 - 🌟 👤 [Calinou](https://github.com/Calinou) Starred [Slush97/grimoire](https://github.com/Slush97/grimoire)
   > Mod manager for Deadlock
@@ -90,6 +93,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)
   > 15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films,...
 
+### [ocornut](https://github.com/ocornut)
+- 🌟 👤 [ocornut](https://github.com/ocornut) Starred [OpenAPI-Lab/ImGui-Studio](https://github.com/OpenAPI-Lab/ImGui-Studio)
+  > A native visual editor and code generator for Dear ImGui. Design interfaces, preview them live, and ...
+
 ### [patois](https://github.com/patois)
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/rescue-gr2](https://github.com/patois/rescue-gr2) public
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/gr2-firmware-patcher](https://github.com/patois/gr2-firmware-patcher) public
@@ -98,6 +105,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
   > 0x settlement contracts using Permit2
+
+### [tiagosiebler](https://github.com/tiagosiebler)
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [harbourlark/hyperliquid-paper-trading](https://github.com/harbourlark/hyperliquid-paper-trading)
+  > Zero-API-key TypeScript paper trading engine and testnet execution CLI for Hyperliquid perpetuals wi...
 
 ### [void-stack](https://github.com/void-stack)
 - 🍴 👤 [void-stack](https://github.com/void-stack) Forked [anomalyco/opencode](https://github.com/anomalyco/opencode) to [void-stack/opencode-red](https://github.com/void-stack/opencode-red)
@@ -115,5 +126,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 20:10:21 UTC*
+*Last updated at 2026-12-21 21:09:35 UTC*
 *Historical records are stored in the `archive` directory.*
