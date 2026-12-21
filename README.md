@@ -53,6 +53,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [SaadAhla](https://github.com/SaadAhla) Forked [RalfHacker/Kerbeus-BOF](https://github.com/RalfHacker/Kerbeus-BOF) to [SaadAhla/Kerbeus-BOF](https://github.com/SaadAhla/Kerbeus-BOF)
   > BOF for Kerberos abuse (an implementation of some important features of the Rubeus).
 
+### [Wenzel](https://github.com/Wenzel)
+- 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [ruvnet/RuView](https://github.com/ruvnet/RuView)
+  > π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, an...
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) to [classic130/xiaodou-open-platform](https://github.com/classic130/xiaodou-open-platform)
   > 个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级...
@@ -68,6 +72,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports ver...
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kkk-bot/HowToGetAlong](https://github.com/kkk-bot/HowToGetAlong)
   > 面向大学生和初入职场者，讲清大学课堂里往往没有系统教过的人情世故、沟通技巧与社会规则。遇到合作、求助、拒绝、金钱、礼节和冲突时，帮助你理解事情怎么做、话怎么说，以及一个选择可能付出的代价，少走弯路，更...
+
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
+  > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
 ### [hugsy](https://github.com/hugsy)
 - 🌟 👤 [hugsy](https://github.com/hugsy) Starred [kimdre/doco-cd](https://github.com/kimdre/doco-cd)
@@ -109,6 +117,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/rescue-gr2](https://github.com/patois/rescue-gr2) public
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/gr2-firmware-patcher](https://github.com/patois/gr2-firmware-patcher) public
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/gr2-launcher](https://github.com/patois/gr2-launcher) public
+- 🚀 👤 [patois](https://github.com/patois) Made [patois/cutglass-gr2](https://github.com/patois/cutglass-gr2) public
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
@@ -134,5 +143,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 22:09:53 UTC*
+*Last updated at 2026-12-21 23:09:27 UTC*
 *Historical records are stored in the `archive` directory.*
