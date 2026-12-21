@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Calinou](https://github.com/Calinou)
+- 🌟 👤 [Calinou](https://github.com/Calinou) Starred [Slush97/grimoire](https://github.com/Slush97/grimoire)
+  > Mod manager for Deadlock
+
 ### [Cr4sh](https://github.com/Cr4sh)
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0)
   > A collection of macOS LPE exploits for vulnerabilities discovered and reported to Apple by Maher Azz...
@@ -56,6 +60,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [nullmoth/1401](https://github.com/nullmoth/1401)
   > Install macOS on your PC from Windows
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [openai/jillclimb](https://github.com/openai/jillclimb)
+  > Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports ver...
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)
   > A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch ea...
@@ -84,5 +92,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 17:09:09 UTC*
+*Last updated at 2026-12-21 18:12:31 UTC*
 *Historical records are stored in the `archive` directory.*
