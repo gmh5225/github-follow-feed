@@ -52,6 +52,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [classic130/PerPay](https://github.com/classic130/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
 
+### [dcbuild3r](https://github.com/dcbuild3r)
+- 🌟 👤 [dcbuild3r](https://github.com/dcbuild3r) Starred [nullmoth/1401](https://github.com/nullmoth/1401)
+  > Install macOS on your PC from Windows
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)
   > A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch ea...
@@ -84,5 +88,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 13:11:21 UTC*
+*Last updated at 2026-12-21 14:11:24 UTC*
 *Historical records are stored in the `archive` directory.*
