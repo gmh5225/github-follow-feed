@@ -42,15 +42,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [Alex-Yori/linux-uuremote](https://github.com/Alex-Yori/linux-uuremote) to [Mr-xn/linux-uuremote](https://github.com/Mr-xn/linux-uuremote)
   > 网易UU远程 Linux 版：自研被控端+查看端（Rust，协议逆向复刻）
 
+### [SaadAhla](https://github.com/SaadAhla)
+- 🍴 👤 [SaadAhla](https://github.com/SaadAhla) Forked [RalfHacker/Kerbeus-BOF](https://github.com/RalfHacker/Kerbeus-BOF) to [SaadAhla/Kerbeus-BOF](https://github.com/SaadAhla/Kerbeus-BOF)
+  > BOF for Kerberos abuse (an implementation of some important features of the Rubeus).
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) to [classic130/xiaodou-open-platform](https://github.com/classic130/xiaodou-open-platform)
   > 个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级...
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [classic130/PerPay](https://github.com/classic130/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [hubayirp/fast-decomp](https://github.com/hubayirp/fast-decomp)
-  > Ultrafast x86-64 decompiler
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)
@@ -64,6 +64,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
   > 0x settlement contracts using Permit2
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome)
+  > Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (3...
+
 ### [void-stack](https://github.com/void-stack)
 - 🍴 👤 [void-stack](https://github.com/void-stack) Forked [anomalyco/opencode](https://github.com/anomalyco/opencode) to [void-stack/opencode-red](https://github.com/void-stack/opencode-red)
   > The open source coding agent.
@@ -72,7 +76,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [xiaoweiChen](https://github.com/xiaoweiChen) Starred [xiaoweiChen/Wind-Fantasy-0-infinity](https://github.com/xiaoweiChen/Wind-Fantasy-0-infinity)
   > 基于《风色幻想》系列游戏创作的同人小说
 
+### [xuhancn](https://github.com/xuhancn)
+- 🌟 👤 [xuhancn](https://github.com/xuhancn) Starred [NeverSight/NeverD](https://github.com/NeverSight/NeverD)
+  > The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]
+- 🍴 👤 [xuhancn](https://github.com/xuhancn) Forked [NeverSight/NeverD](https://github.com/NeverSight/NeverD) to [xuhancn/NeverD](https://github.com/xuhancn/NeverD)
+  > The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]
+
 
 ---
-*Last updated at 2026-12-21 12:15:14 UTC*
+*Last updated at 2026-12-21 13:11:21 UTC*
 *Historical records are stored in the `archive` directory.*
