@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0)
+  > A collection of macOS LPE exploits for vulnerabilities discovered and reported to Apple by Maher Azz...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) to [CrackerCat/3uFPSync](https://github.com/CrackerCat/3uFPSync)
   > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
@@ -44,6 +48,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)
   > 15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films,...
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
+  > 0x settlement contracts using Permit2
+
 ### [tiagosiebler](https://github.com/tiagosiebler)
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [aglose/apksim](https://github.com/aglose/apksim)
   > Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no...
@@ -54,5 +62,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 10:10:39 UTC*
+*Last updated at 2026-12-21 11:09:48 UTC*
 *Historical records are stored in the `archive` directory.*
