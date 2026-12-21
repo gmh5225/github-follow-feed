@@ -81,6 +81,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills)
   > AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents
 
+### [memN0ps](https://github.com/memN0ps)
+- 🌟 👤 [memN0ps](https://github.com/memN0ps) Starred [techlinn/MemPE](https://github.com/techlinn/MemPE)
+  > Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs
+
 ### [mlabonne](https://github.com/mlabonne)
 - 🌟 👤 [mlabonne](https://github.com/mlabonne) Starred [Liquid4All/lfm3-metal](https://github.com/Liquid4All/lfm3-metal)
   > LFM3 inference for Apple silicon: a Metal engine with DFlash2 speculative decoding
@@ -96,6 +100,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [ocornut](https://github.com/ocornut)
 - 🌟 👤 [ocornut](https://github.com/ocornut) Starred [OpenAPI-Lab/ImGui-Studio](https://github.com/OpenAPI-Lab/ImGui-Studio)
   > A native visual editor and code generator for Dear ImGui. Design interfaces, preview them live, and ...
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mjosaarinen/tii254-artifact](https://github.com/mjosaarinen/tii254-artifact)
+  > data and source code related to tii254 key recovery
 
 ### [patois](https://github.com/patois)
 - 🚀 👤 [patois](https://github.com/patois) Made [patois/rescue-gr2](https://github.com/patois/rescue-gr2) public
@@ -126,5 +134,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 21:09:35 UTC*
+*Last updated at 2026-12-21 22:09:53 UTC*
 *Historical records are stored in the `archive` directory.*
