@@ -25,6 +25,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Checks LLM model files for hidden malware and poisoned chat templates without running them, and buil...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [wh1te4ever/xnu_vergiliusproject](https://github.com/wh1te4ever/xnu_vergiliusproject) to [CrackerCat/xnu_vergiliusproject](https://github.com/CrackerCat/xnu_vergiliusproject)
   > xnu.h4ck.kr
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Blue-ISE/Android-Ultimate-MultiBoot](https://github.com/Blue-ISE/Android-Ultimate-MultiBoot) to [CrackerCat/Android-Ultimate-MultiBoot](https://github.com/CrackerCat/Android-Ultimate-MultiBoot)
+  > Android multiboot framework with shared storage, per-device profiles and experimental capacity prote...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [aapplle/op13-battery-unlock](https://github.com/aapplle/op13-battery-unlock) to [CrackerCat/op13-battery-unlock](https://github.com/CrackerCat/op13-battery-unlock)
+  > 一加13(PJZ110)解容：关机电压 3250→2800mV，电量计原生重算 SOC。KernelSU 模块，跨 ColorOS 15/16/17，支持越狱模式。
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) to [classic130/xiaodou-open-platform](https://github.com/classic130/xiaodou-open-platform)
@@ -38,5 +42,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 05:12:22 UTC*
+*Last updated at 2026-12-21 06:24:59 UTC*
 *Historical records are stored in the `archive` directory.*
