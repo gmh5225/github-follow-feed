@@ -68,10 +68,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
   > 0x settlement contracts using Permit2
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome)
-  > Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure engine (3...
-
 ### [void-stack](https://github.com/void-stack)
 - 🍴 👤 [void-stack](https://github.com/void-stack) Forked [anomalyco/opencode](https://github.com/anomalyco/opencode) to [void-stack/opencode-red](https://github.com/void-stack/opencode-red)
   > The open source coding agent.
@@ -88,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 15:10:03 UTC*
+*Last updated at 2026-12-21 16:11:06 UTC*
 *Historical records are stored in the `archive` directory.*
