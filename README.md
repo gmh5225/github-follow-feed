@@ -63,6 +63,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [openai/jillclimb](https://github.com/openai/jillclimb)
   > Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports ver...
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kkk-bot/HowToGetAlong](https://github.com/kkk-bot/HowToGetAlong)
+  > 面向大学生和初入职场者，讲清大学课堂里往往没有系统教过的人情世故、沟通技巧与社会规则。遇到合作、求助、拒绝、金钱、礼节和冲突时，帮助你理解事情怎么做、话怎么说，以及一个选择可能付出的代价，少走弯路，更...
 
 ### [hugsy](https://github.com/hugsy)
 - 🌟 👤 [hugsy](https://github.com/hugsy) Starred [kimdre/doco-cd](https://github.com/kimdre/doco-cd)
@@ -88,6 +90,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)
   > 15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films,...
 
+### [patois](https://github.com/patois)
+- 🚀 👤 [patois](https://github.com/patois) Made [patois/rescue-gr2](https://github.com/patois/rescue-gr2) public
+- 🚀 👤 [patois](https://github.com/patois) Made [patois/gr2-firmware-patcher](https://github.com/patois/gr2-firmware-patcher) public
+- 🚀 👤 [patois](https://github.com/patois) Made [patois/gr2-launcher](https://github.com/patois/gr2-launcher) public
+
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
   > 0x settlement contracts using Permit2
@@ -108,5 +115,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 19:08:20 UTC*
+*Last updated at 2026-12-21 20:10:21 UTC*
 *Historical records are stored in the `archive` directory.*
