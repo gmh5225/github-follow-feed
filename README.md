@@ -4,8 +4,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [mrexodia](https://github.com/mrexodia)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) to [hademarus/llama.cpp](https://github.com/hademarus/llama.cpp)
+  > LLM inference in C/C++
+
 
 ---
-*Last updated at 2026-12-21 01:15:49 UTC*
+*Last updated at 2026-12-21 02:15:07 UTC*
 *Historical records are stored in the `archive` directory.*
