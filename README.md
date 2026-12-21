@@ -34,11 +34,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [aapplle/op13-battery-unlock](https://github.com/aapplle/op13-battery-unlock) to [CrackerCat/op13-battery-unlock](https://github.com/CrackerCat/op13-battery-unlock)
   > 一加13(PJZ110)解容：关机电压 3250→2800mV，电量计原生重算 SOC。KernelSU 模块，跨 ColorOS 15/16/17，支持越狱模式。
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [VallierDev/uu-remote-linux](https://github.com/VallierDev/uu-remote-linux)
+  > 非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [GaryOAO/UUWay](https://github.com/GaryOAO/UUWay)
+  > UU 远程 Linux 客户端
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [Alex-Yori/linux-uuremote](https://github.com/Alex-Yori/linux-uuremote) to [Mr-xn/linux-uuremote](https://github.com/Mr-xn/linux-uuremote)
+  > 网易UU远程 Linux 版：自研被控端+查看端（Rust，协议逆向复刻）
+
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) to [classic130/xiaodou-open-platform](https://github.com/classic130/xiaodou-open-platform)
   > 个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级...
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [classic130/PerPay](https://github.com/classic130/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [hubayirp/fast-decomp](https://github.com/hubayirp/fast-decomp)
+  > Ultrafast x86-64 decompiler
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)
@@ -52,9 +64,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [0xProject/0x-settler](https://github.com/0xProject/0x-settler)
   > 0x settlement contracts using Permit2
 
-### [tiagosiebler](https://github.com/tiagosiebler)
-- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [aglose/apksim](https://github.com/aglose/apksim)
-  > Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no...
+### [void-stack](https://github.com/void-stack)
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [anomalyco/opencode](https://github.com/anomalyco/opencode) to [void-stack/opencode-red](https://github.com/void-stack/opencode-red)
+  > The open source coding agent.
 
 ### [xiaoweiChen](https://github.com/xiaoweiChen)
 - 🌟 👤 [xiaoweiChen](https://github.com/xiaoweiChen) Starred [xiaoweiChen/Wind-Fantasy-0-infinity](https://github.com/xiaoweiChen/Wind-Fantasy-0-infinity)
@@ -62,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-21 11:09:48 UTC*
+*Last updated at 2026-12-21 12:15:14 UTC*
 *Historical records are stored in the `archive` directory.*
