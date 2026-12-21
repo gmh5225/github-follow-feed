@@ -36,11 +36,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [Mashiro0619/PerPay](https://github.com/Mashiro0619/PerPay) to [classic130/PerPay](https://github.com/classic130/PerPay)
   > 免挂机监听、免商户签约，适合个人开发者的支付系统。仅支持支付宝；支持多个业务网站、使用多个支付宝账号。
 
+### [tiagosiebler](https://github.com/tiagosiebler)
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [aglose/apksim](https://github.com/aglose/apksim)
+  > Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no...
+
 ### [xiaoweiChen](https://github.com/xiaoweiChen)
 - 🌟 👤 [xiaoweiChen](https://github.com/xiaoweiChen) Starred [xiaoweiChen/Wind-Fantasy-0-infinity](https://github.com/xiaoweiChen/Wind-Fantasy-0-infinity)
   > 基于《风色幻想》系列游戏创作的同人小说
 
 
 ---
-*Last updated at 2026-12-21 07:12:55 UTC*
+*Last updated at 2026-12-21 08:16:18 UTC*
 *Historical records are stored in the `archive` directory.*
