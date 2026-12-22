@@ -31,6 +31,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Wenzel](https://github.com/Wenzel)
 - 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge)
   > A patched QEMU that exposes an interface for LibAFL-based fuzzers
+- 🍴 👤 [Wenzel](https://github.com/Wenzel) Forked [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge) to [Wenzel/qemu-libafl-bridge](https://github.com/Wenzel/qemu-libafl-bridge)
+  > A patched QEMU that exposes an interface for LibAFL-based fuzzers
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [decoder-it/NoModem](https://github.com/decoder-it/NoModem)
@@ -40,5 +42,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 11:09:39 UTC*
+*Last updated at 2026-12-22 12:14:53 UTC*
 *Historical records are stored in the `archive` directory.*
