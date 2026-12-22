@@ -4,10 +4,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [JoasASantos](https://github.com/JoasASantos)
-- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [rasta-mouse/CrystalC2](https://github.com/rasta-mouse/CrystalC2)
-  > Hobby C2 based on Crystal Palace
-
 ### [Wenzel](https://github.com/Wenzel)
 - 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge)
   > A patched QEMU that exposes an interface for LibAFL-based fuzzers
@@ -20,5 +16,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 03:12:19 UTC*
+*Last updated at 2026-12-22 04:12:17 UTC*
 *Historical records are stored in the `archive` directory.*
