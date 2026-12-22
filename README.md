@@ -12,6 +12,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem)
   > Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pumatrax/meshcore-sdr](https://github.com/pumatrax/meshcore-sdr)
+  > MeshCore on the LibreSDR (Zynq-7020 + AD9361), no LoRa chip: repeater, companion, room server and MQ...
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) to [CrackerCat/apple-altitude-0](https://github.com/CrackerCat/apple-altitude-0)
   > A collection of macOS LPE exploits for vulnerabilities discovered and reported to Apple by Maher Azz...
@@ -42,5 +46,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 12:14:53 UTC*
+*Last updated at 2026-12-22 13:10:55 UTC*
 *Historical records are stored in the `archive` directory.*
