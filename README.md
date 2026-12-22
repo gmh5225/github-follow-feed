@@ -44,11 +44,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [jxy-s](https://github.com/jxy-s) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [jxy-s/tern](https://github.com/jxy-s/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [yoavw/bunker_mode_account](https://github.com/yoavw/bunker_mode_account)
+  > Quantum-aware ERC-4337 smart account - experimental Bunker Mode reference implementation
+
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [thebabush/ida-magic](https://github.com/thebabush/ida-magic)
   > IDA Pro IPython magic across IDBs, using ida-nexus
 
 
 ---
-*Last updated at 2026-12-22 19:09:04 UTC*
+*Last updated at 2026-12-22 20:10:26 UTC*
 *Historical records are stored in the `archive` directory.*
