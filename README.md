@@ -15,6 +15,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [pumatrax/meshcore-sdr](https://github.com/pumatrax/meshcore-sdr)
   > MeshCore on the LibreSDR (Zynq-7020 + AD9361), no LoRa chip: repeater, companion, room server and MQ...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Aegrah/PANIX](https://github.com/Aegrah/PANIX)
+  > Customizable Linux Persistence Tool for Security Research and Detection Engineering.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) to [CrackerCat/apple-altitude-0](https://github.com/CrackerCat/apple-altitude-0)
@@ -42,11 +44,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
   > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
 
+### [eteran](https://github.com/eteran)
+- 🌟 👤 [eteran](https://github.com/eteran) Starred [Vector35/debugger](https://github.com/Vector35/debugger)
+  > Binary Ninja debugger
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)
   > LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MO...
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [ademeure/cudaexplorer](https://github.com/ademeure/cudaexplorer)
+  > Ninja CUDA IDE & Unofficial NVIDIA SASS Assembler.
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [hubayirp/fast-decomp](https://github.com/hubayirp/fast-decomp)
+  > Ultrafast x86-64 decompiler
 
 
 ---
-*Last updated at 2026-12-22 14:10:46 UTC*
+*Last updated at 2026-12-22 15:10:28 UTC*
 *Historical records are stored in the `archive` directory.*
