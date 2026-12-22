@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem)
+  > Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) to [CrackerCat/apple-altitude-0](https://github.com/CrackerCat/apple-altitude-0)
   > A collection of macOS LPE exploits for vulnerabilities discovered and reported to Apple by Maher Azz...
@@ -32,5 +36,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 09:12:14 UTC*
+*Last updated at 2026-12-22 10:10:28 UTC*
 *Historical records are stored in the `archive` directory.*
