@@ -4,6 +4,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [MaherAzzouzi/apple-altitude-0](https://github.com/MaherAzzouzi/apple-altitude-0) to [CrackerCat/apple-altitude-0](https://github.com/CrackerCat/apple-altitude-0)
+  > A collection of macOS LPE exploits for vulnerabilities discovered and reported to Apple by Maher Azz...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [meowdiocre/JohnSmith](https://github.com/meowdiocre/JohnSmith) to [CrackerCat/JohnSmith](https://github.com/CrackerCat/JohnSmith)
+  > Windows x64 research hypervisor with Intel VT-x/EPT and AMD SVM/NPT backends.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [NVIDIA/garak](https://github.com/NVIDIA/garak) to [CrackerCat/garak](https://github.com/CrackerCat/garak)
+  > the LLM vulnerability scanner
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [GitKittys/kpmtrace](https://github.com/GitKittys/kpmtrace) to [CrackerCat/kpmtrace](https://github.com/CrackerCat/kpmtrace)
+  > 内核黑盒探测工具，监视syscall，硬件rwx断点，binder监视。
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gee-fox/geefox](https://github.com/gee-fox/geefox) to [CrackerCat/geefox](https://github.com/CrackerCat/geefox)
+  > GeeFox — An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scrapin...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [0x6rss/ios-threats-in-the-wild](https://github.com/0x6rss/ios-threats-in-the-wild) to [CrackerCat/ios-threats-in-the-wild](https://github.com/CrackerCat/ios-threats-in-the-wild)
+  > A research archive of iOS exploit kit artifacts and field reports on Coruna, DarkSword, and GhostWav...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [jgajek/cff-deobfuscator](https://github.com/jgajek/cff-deobfuscator) to [CrackerCat/cff-deobfuscator](https://github.com/CrackerCat/cff-deobfuscator)
+  > An IDA Pro plugin for deobfuscating binaries protected by control-flow flattening (CFF)
+
 ### [Wenzel](https://github.com/Wenzel)
 - 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge)
   > A patched QEMU that exposes an interface for LibAFL-based fuzzers
@@ -16,5 +32,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 04:12:17 UTC*
+*Last updated at 2026-12-22 05:11:09 UTC*
 *Historical records are stored in the `archive` directory.*
