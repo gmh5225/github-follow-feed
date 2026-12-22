@@ -40,7 +40,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [hubayirp/fast-decomp](https://github.com/hubayirp/fast-decomp)
   > Ultrafast x86-64 decompiler
 
+### [jxy-s](https://github.com/jxy-s)
+- 🍴 👤 [jxy-s](https://github.com/jxy-s) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [jxy-s/tern](https://github.com/jxy-s/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [thebabush/ida-magic](https://github.com/thebabush/ida-magic)
+  > IDA Pro IPython magic across IDBs, using ida-nexus
+
 
 ---
-*Last updated at 2026-12-22 18:12:17 UTC*
+*Last updated at 2026-12-22 19:09:04 UTC*
 *Historical records are stored in the `archive` directory.*
