@@ -32,11 +32,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [jgajek/cff-deobfuscator](https://github.com/jgajek/cff-deobfuscator) to [CrackerCat/cff-deobfuscator](https://github.com/CrackerCat/cff-deobfuscator)
   > An IDA Pro plugin for deobfuscating binaries protected by control-flow flattening (CFF)
 
-### [Wenzel](https://github.com/Wenzel)
-- 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge)
-  > A patched QEMU that exposes an interface for LibAFL-based fuzzers
-- 🍴 👤 [Wenzel](https://github.com/Wenzel) Forked [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge) to [Wenzel/qemu-libafl-bridge](https://github.com/Wenzel/qemu-libafl-bridge)
-  > A patched QEMU that exposes an interface for LibAFL-based fuzzers
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [missdeer/ScreenShare](https://github.com/missdeer/ScreenShare)
+  > Windows native screen share to macOS
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [decoder-it/NoModem](https://github.com/decoder-it/NoModem)
@@ -44,7 +42,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
   > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)
+  > LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MO...
+
 
 ---
-*Last updated at 2026-12-22 13:10:55 UTC*
+*Last updated at 2026-12-22 14:10:46 UTC*
 *Historical records are stored in the `archive` directory.*
