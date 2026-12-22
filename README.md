@@ -40,9 +40,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [hubayirp/fast-decomp](https://github.com/hubayirp/fast-decomp)
   > Ultrafast x86-64 decompiler
 
+### [hugsy](https://github.com/hugsy)
+- 🌟 👤 [hugsy](https://github.com/hugsy) Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)
+  > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+
 ### [jxy-s](https://github.com/jxy-s)
 - 🍴 👤 [jxy-s](https://github.com/jxy-s) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [jxy-s/tern](https://github.com/jxy-s/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
+### [keiichiw](https://github.com/keiichiw)
+- 🍴 👤 [keiichiw](https://github.com/keiichiw) Forked [google/lean-virtio](https://github.com/google/lean-virtio) to [keiichiw/lean-virtio](https://github.com/keiichiw/lean-virtio)
+  > An Executable Formal Specification of VIRTIO 1.4 in Lean 4
 
 ### [pcaversaccio](https://github.com/pcaversaccio)
 - 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [yoavw/bunker_mode_account](https://github.com/yoavw/bunker_mode_account)
@@ -54,5 +62,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-22 21:08:35 UTC*
+*Last updated at 2026-12-22 22:09:41 UTC*
 *Historical records are stored in the `archive` directory.*
