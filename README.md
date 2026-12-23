@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xSero](https://github.com/0xSero)
+- 🍴 👤 [0xSero](https://github.com/0xSero) Forked [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) to [0xSero/tinygrad](https://github.com/0xSero/tinygrad)
+  > You like pytorch? You like micrograd? You love tinygrad! ❤️ 
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LSPosed/AltDusB](https://github.com/LSPosed/AltDusB) to [CrackerCat/AltDusB](https://github.com/CrackerCat/AltDusB)
   > A KernelSU module that provides alternative standalone adb server over local network/usb
@@ -15,6 +19,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 🤖a undetected firefox automation framework，基于bidi协议的最新火狐浏览器过检测自动化框架。
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [memN0ps/matrix-rs](https://github.com/memN0ps/matrix-rs) to [CrackerCat/matrix-rs](https://github.com/CrackerCat/matrix-rs)
   > Rusty Hypervisor - Windows Kernel Blue Pill Type-2 Hypervisor in Rust (Codename: Matrix)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914) to [CrackerCat/CVE-2026-157914](https://github.com/CrackerCat/CVE-2026-157914)
+  > Unauthenticated RCE PoC for CVE-2026-157914 (Lucee Admin.cfc invoke() missing authentication via cfa...
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [google/vrooom](https://github.com/google/vrooom)
@@ -25,6 +31,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)
+  > 无限N代 v3.1.2 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 ·...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/wanxiang-knowledge](https://github.com/Minglink/wanxiang-knowledge)
+  > 万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
+  > 无限N代反重力破甲 v3.5.4 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 零延迟流式 + 看门狗自愈。下载见 Rel...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
@@ -36,5 +48,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 10:10:17 UTC*
+*Last updated at 2026-12-23 11:10:00 UTC*
 *Historical records are stored in the `archive` directory.*
