@@ -4,6 +4,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LSPosed/AltDusB](https://github.com/LSPosed/AltDusB) to [CrackerCat/AltDusB](https://github.com/CrackerCat/AltDusB)
+  > A KernelSU module that provides alternative standalone adb server over local network/usb
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot) to [CrackerCat/RebirthRoot](https://github.com/CrackerCat/RebirthRoot)
+  > RebirthRoot — in-memory Android root via Shizuku with two exploit methods: CVE-2026-143466 (no boot ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) to [CrackerCat/CVE-2026-114015](https://github.com/CrackerCat/CVE-2026-114015)
+  > IOS MITM exploit. Bypass certificate verification
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [cutetailbud/ruyiPage](https://github.com/cutetailbud/ruyiPage) to [CrackerCat/ruyiPage](https://github.com/CrackerCat/ruyiPage)
+  > 🤖a undetected firefox automation framework，基于bidi协议的最新火狐浏览器过检测自动化框架。
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [memN0ps/matrix-rs](https://github.com/memN0ps/matrix-rs) to [CrackerCat/matrix-rs](https://github.com/CrackerCat/matrix-rs)
+  > Rusty Hypervisor - Windows Kernel Blue Pill Type-2 Hypervisor in Rust (Codename: Matrix)
+
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
 
@@ -13,5 +25,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 05:11:20 UTC*
+*Last updated at 2026-12-23 06:18:15 UTC*
 *Historical records are stored in the `archive` directory.*
