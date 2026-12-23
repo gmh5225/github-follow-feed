@@ -22,6 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914) to [CrackerCat/CVE-2026-157914](https://github.com/CrackerCat/CVE-2026-157914)
   > Unauthenticated RCE PoC for CVE-2026-157914 (Lucee Admin.cfc invoke() missing authentication via cfa...
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [abeldzan/harbor](https://github.com/abeldzan/harbor)
+  > Docker, Kubernetes, Linux and Windows 11 on your Mac, in one native app.
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [google/vrooom](https://github.com/google/vrooom)
 
@@ -48,5 +52,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 11:10:00 UTC*
+*Last updated at 2026-12-23 12:15:13 UTC*
 *Historical records are stored in the `archive` directory.*
