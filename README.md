@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [espressif/esp-drone](https://github.com/espressif/esp-drone)
+  > Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.
+
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Merecete/Violyx](https://github.com/Merecete/Violyx)
   > A keyboard-only 64-bit x86 operating system with a retro text desktop, its own kernel and a text web...
@@ -20,6 +24,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [google/vrooom](https://github.com/google/vrooom)
+
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [mmert11/vexa](https://github.com/mmert11/vexa)
+  > x86-64 Symbolic Execution & LLVM IR Lifting Framework for Deobfuscation
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [zhosix/ldprobe](https://github.com/zhosix/ldprobe)
@@ -58,6 +68,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg-arm64](https://github.com/mytechnotalent/fasmg-arm64)
   > flat assembler g - adaptable assembly engine
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [anthropics/crypto-notes](https://github.com/anthropics/crypto-notes)
+
 ### [raysan5](https://github.com/raysan5)
 - 🌟 👤 [raysan5](https://github.com/raysan5) Starred [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood)
 
@@ -67,5 +80,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 22:09:37 UTC*
+*Last updated at 2026-12-23 23:09:36 UTC*
 *Historical records are stored in the `archive` directory.*
