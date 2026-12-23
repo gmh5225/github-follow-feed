@@ -16,6 +16,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [memN0ps/matrix-rs](https://github.com/memN0ps/matrix-rs) to [CrackerCat/matrix-rs](https://github.com/CrackerCat/matrix-rs)
   > Rusty Hypervisor - Windows Kernel Blue Pill Type-2 Hypervisor in Rust (Codename: Matrix)
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [google/vrooom](https://github.com/google/vrooom)
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [zhosix/ldprobe](https://github.com/zhosix/ldprobe)
   > Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnos...
@@ -23,11 +26,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
 
+### [pcaversaccio](https://github.com/pcaversaccio)
+- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+  > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
   > A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations...
 
 
 ---
-*Last updated at 2026-12-23 08:14:22 UTC*
+*Last updated at 2026-12-23 09:11:27 UTC*
 *Historical records are stored in the `archive` directory.*
