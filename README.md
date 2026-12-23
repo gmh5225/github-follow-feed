@@ -38,6 +38,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
   > 无限N代反重力破甲 v3.5.4 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 零延迟流式 + 看门狗自愈。下载见 Rel...
 
+### [minaminao](https://github.com/minaminao)
+- 🌟 👤 [minaminao](https://github.com/minaminao) Starred [triody-ai/trio-engine](https://github.com/triody-ai/trio-engine)
+  > The first realtime-native inference engine for live models
+
+### [mkeeter](https://github.com/mkeeter)
+- 🌟 👤 [mkeeter](https://github.com/mkeeter) Starred [UverseLabs/crater](https://github.com/UverseLabs/crater)
+  > Fast mesh geometry engine in Rust: exact mesh Booleans, repair, simplification and queries on the CP...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
@@ -57,5 +65,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 16:12:00 UTC*
+*Last updated at 2026-12-23 17:09:56 UTC*
 *Historical records are stored in the `archive` directory.*
