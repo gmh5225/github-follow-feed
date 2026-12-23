@@ -7,6 +7,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Merecete/Violyx](https://github.com/Merecete/Violyx)
   > A keyboard-only 64-bit x86 operating system with a retro text desktop, its own kernel and a text web...
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [au-ts/lionsos](https://github.com/au-ts/lionsos)
+  > A secure, fast, and adaptable OS based on the seL4 microkernel
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [HelenOS/helenos](https://github.com/HelenOS/helenos)
+  > A portable microkernel-based multiserver operating system written from scratch.
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [seL4/seL4](https://github.com/seL4/seL4)
+  > The seL4 microkernel
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [abeldzan/harbor](https://github.com/abeldzan/harbor)
@@ -55,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 19:09:15 UTC*
+*Last updated at 2026-12-23 20:10:25 UTC*
 *Historical records are stored in the `archive` directory.*
