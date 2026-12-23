@@ -4,10 +4,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [0xSero](https://github.com/0xSero)
-- 🍴 👤 [0xSero](https://github.com/0xSero) Forked [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) to [0xSero/tinygrad](https://github.com/0xSero/tinygrad)
-  > You like pytorch? You like micrograd? You love tinygrad! ❤️ 
-
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LSPosed/AltDusB](https://github.com/LSPosed/AltDusB) to [CrackerCat/AltDusB](https://github.com/CrackerCat/AltDusB)
   > A KernelSU module that provides alternative standalone adb server over local network/usb
@@ -52,5 +48,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 12:15:13 UTC*
+*Last updated at 2026-12-23 13:10:20 UTC*
 *Historical records are stored in the `archive` directory.*
