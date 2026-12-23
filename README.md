@@ -16,6 +16,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [memN0ps/matrix-rs](https://github.com/memN0ps/matrix-rs) to [CrackerCat/matrix-rs](https://github.com/CrackerCat/matrix-rs)
   > Rusty Hypervisor - Windows Kernel Blue Pill Type-2 Hypervisor in Rust (Codename: Matrix)
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [zhosix/ldprobe](https://github.com/zhosix/ldprobe)
+  > Loopback-VPN-free, Wi-Fi-free on-device lockdownd access on iOS 26.4+/27 — research note and diagnos...
+
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
 
@@ -25,5 +29,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 07:11:22 UTC*
+*Last updated at 2026-12-23 08:14:22 UTC*
 *Historical records are stored in the `archive` directory.*
