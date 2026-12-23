@@ -4,19 +4,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [CrackerCat](https://github.com/CrackerCat)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LSPosed/AltDusB](https://github.com/LSPosed/AltDusB) to [CrackerCat/AltDusB](https://github.com/CrackerCat/AltDusB)
-  > A KernelSU module that provides alternative standalone adb server over local network/usb
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot) to [CrackerCat/RebirthRoot](https://github.com/CrackerCat/RebirthRoot)
-  > RebirthRoot — in-memory Android root via Shizuku with two exploit methods: CVE-2026-143466 (no boot ...
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015) to [CrackerCat/CVE-2026-114015](https://github.com/CrackerCat/CVE-2026-114015)
-  > IOS MITM exploit. Bypass certificate verification
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [cutetailbud/ruyiPage](https://github.com/cutetailbud/ruyiPage) to [CrackerCat/ruyiPage](https://github.com/CrackerCat/ruyiPage)
-  > 🤖a undetected firefox automation framework，基于bidi协议的最新火狐浏览器过检测自动化框架。
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [memN0ps/matrix-rs](https://github.com/memN0ps/matrix-rs) to [CrackerCat/matrix-rs](https://github.com/CrackerCat/matrix-rs)
-  > Rusty Hypervisor - Windows Kernel Blue Pill Type-2 Hypervisor in Rust (Codename: Matrix)
-- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dinosn/CVE-2026-157914](https://github.com/dinosn/CVE-2026-157914) to [CrackerCat/CVE-2026-157914](https://github.com/CrackerCat/CVE-2026-157914)
-  > Unauthenticated RCE PoC for CVE-2026-157914 (Lucee Admin.cfc invoke() missing authentication via cfa...
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Merecete/Violyx](https://github.com/Merecete/Violyx)
+  > A keyboard-only 64-bit x86 operating system with a retro text desktop, its own kernel and a text web...
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [abeldzan/harbor](https://github.com/abeldzan/harbor)
@@ -53,7 +43,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
 
 ### [mytechnotalent](https://github.com/mytechnotalent)
-- 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg](https://github.com/mytechnotalent/fasmg)
+- 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg-arm64](https://github.com/mytechnotalent/fasmg-arm64)
   > flat assembler g - adaptable assembly engine
 
 ### [raysan5](https://github.com/raysan5)
@@ -65,5 +55,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 17:09:56 UTC*
+*Last updated at 2026-12-23 18:12:44 UTC*
 *Historical records are stored in the `archive` directory.*
