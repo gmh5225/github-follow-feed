@@ -26,9 +26,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
 
-### [pcaversaccio](https://github.com/pcaversaccio)
-- 🌟 👤 [pcaversaccio](https://github.com/pcaversaccio) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-  > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
+  > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
@@ -36,5 +36,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 09:11:27 UTC*
+*Last updated at 2026-12-23 10:10:17 UTC*
 *Historical records are stored in the `archive` directory.*
