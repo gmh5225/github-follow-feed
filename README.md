@@ -47,6 +47,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy)
+  > Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built fo...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [context-dot-dev/slopsans](https://github.com/context-dot-dev/slopsans)
+  > An OpenType font that underlines AI clichés as you type. Try it locally in your browser.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Toolbloxindex/Chronos-OSINT](https://github.com/Toolbloxindex/Chronos-OSINT)
+  > Estimate when audio and video recordings began by matching electrical hum and light flicker to histo...
 
 ### [mytechnotalent](https://github.com/mytechnotalent)
 - 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg-arm64](https://github.com/mytechnotalent/fasmg-arm64)
@@ -61,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 20:10:25 UTC*
+*Last updated at 2026-12-23 21:09:31 UTC*
 *Historical records are stored in the `archive` directory.*
