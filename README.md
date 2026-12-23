@@ -41,6 +41,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
+
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood)
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
@@ -48,5 +53,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 14:10:32 UTC*
+*Last updated at 2026-12-23 15:10:00 UTC*
 *Historical records are stored in the `archive` directory.*
