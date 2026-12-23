@@ -32,7 +32,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🍴 👤 [killvxk](https://github.com/killvxk) Forked [nanocle/Charakuru](https://github.com/nanocle/Charakuru) to [killvxk/Charakuru](https://github.com/killvxk/Charakuru)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)
-  > 无限N代 v3.1.2 - DeepSeek Harness 破甲插件（N3.5破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.4 兼容 ·...
+  > 无限N代 v3.1.6 - DeepSeek Harness 破甲插件（N3.6破甲模式默认 · 默认仅无限N代 · 首轮Low且手选Max/High不回拉 · DSH 0.3.0-rc.5 兼容 ·...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/wanxiang-knowledge](https://github.com/Minglink/wanxiang-knowledge)
   > 万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
@@ -44,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
 
+### [mytechnotalent](https://github.com/mytechnotalent)
+- 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg](https://github.com/mytechnotalent/fasmg)
+  > flat assembler g - adaptable assembly engine
+
 ### [raysan5](https://github.com/raysan5)
 - 🌟 👤 [raysan5](https://github.com/raysan5) Starred [spinualexandru/raylib-blood](https://github.com/spinualexandru/raylib-blood)
 
@@ -53,5 +57,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-23 15:10:00 UTC*
+*Last updated at 2026-12-23 16:12:00 UTC*
 *Historical records are stored in the `archive` directory.*
