@@ -14,6 +14,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
+### [archercreat](https://github.com/archercreat)
+- 🍴 👤 [archercreat](https://github.com/archercreat) Forked [Security-Experts-Community/sandbox-cli](https://github.com/Security-Experts-Community/sandbox-cli) to [archercreat/sandbox-cli](https://github.com/archercreat/sandbox-cli)
+  > CLI instrument for easy working with PT Sandbox
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson)
   > Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent telemet...
@@ -24,6 +28,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
+
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [dima-xd/armbat](https://github.com/dima-xd/armbat)
+  > Run 32-bit ARM Android apps and games on a 64-bit-only device: no root, no 32-bit ABI. A32 to ARM64 ...
 
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [tamnd/math3](https://github.com/tamnd/math3)
@@ -39,11 +47,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
   > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
 
+### [praeclarum](https://github.com/praeclarum)
+- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/nebi-feedstock](https://github.com/conda-forge/nebi-feedstock) to [praeclarum/nebi-feedstock](https://github.com/praeclarum/nebi-feedstock)
+  > A conda-smithy repository for nebi.
+
 ### [praydog](https://github.com/praydog)
 - 🌟 👤 [praydog](https://github.com/praydog) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
 
 ---
-*Last updated at 2026-12-24 14:10:52 UTC*
+*Last updated at 2026-12-24 15:10:19 UTC*
 *Historical records are stored in the `archive` directory.*
