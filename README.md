@@ -23,6 +23,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
   > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
+  > Opens large x64 Windows programs in IDA without waiting for the initial analysis.
 
 ### [praydog](https://github.com/praydog)
 - 🌟 👤 [praydog](https://github.com/praydog) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -30,5 +32,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 11:09:33 UTC*
+*Last updated at 2026-12-24 12:15:05 UTC*
 *Historical records are stored in the `archive` directory.*
