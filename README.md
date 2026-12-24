@@ -62,6 +62,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > HairDeck: Animation-Ready Stylized Hair Cards from a Single Image
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [alienlang/alien](https://github.com/alienlang/alien)
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem)
+  > Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zidhuship/silvex](https://github.com/zidhuship/silvex)
+  > A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound
+
 ### [praeclarum](https://github.com/praeclarum)
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/nebi-feedstock](https://github.com/conda-forge/nebi-feedstock) to [praeclarum/nebi-feedstock](https://github.com/praeclarum/nebi-feedstock)
   > A conda-smithy repository for nebi.
@@ -72,5 +78,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 22:09:43 UTC*
+*Last updated at 2026-12-24 23:09:39 UTC*
 *Historical records are stored in the `archive` directory.*
