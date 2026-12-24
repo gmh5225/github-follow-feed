@@ -47,17 +47,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [tamnd/math3](https://github.com/tamnd/math3)
   > The web edition of Math 3.0 at math3.tamnd.com: read every volume in the browser, with MathML, figur...
 
+### [mattgodbolt](https://github.com/mattgodbolt)
+- 🍴 👤 [mattgodbolt](https://github.com/mattgodbolt) Forked [bitshifters/bitshifters.github.io](https://github.com/bitshifters/bitshifters.github.io) to [mattgodbolt/bitshifters.github.io](https://github.com/mattgodbolt/bitshifters.github.io)
+  > Home page
+
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler)
   > The fastest Rust Compiler on Earth
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [hyz317/HairDeck](https://github.com/hyz317/HairDeck)
   > HairDeck: Animation-Ready Stylized Hair Cards from a Single Image
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
-  > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
-  > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [alienlang/alien](https://github.com/alienlang/alien)
 
 ### [praeclarum](https://github.com/praeclarum)
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/nebi-feedstock](https://github.com/conda-forge/nebi-feedstock) to [praeclarum/nebi-feedstock](https://github.com/praeclarum/nebi-feedstock)
@@ -69,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 19:08:33 UTC*
+*Last updated at 2026-12-24 20:10:30 UTC*
 *Historical records are stored in the `archive` directory.*
