@@ -25,6 +25,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [tamnd/math3](https://github.com/tamnd/math3)
+  > The web edition of Math 3.0 at math3.tamnd.com: read every volume in the browser, with MathML, figur...
+
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler)
+  > The fastest Rust Compiler on Earth
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
   > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
@@ -37,5 +45,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 13:10:18 UTC*
+*Last updated at 2026-12-24 14:10:52 UTC*
 *Historical records are stored in the `archive` directory.*
