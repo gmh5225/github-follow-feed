@@ -10,6 +10,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [NaC-L/Mergen](https://github.com/NaC-L/Mergen)
   > Deobfuscation via optimization with usage of LLVM IR and parsing assembly.
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [vela-desktop/vela](https://github.com/vela-desktop/vela)
+  > A modern, fluid and sharp Linux desktop built for today's hardware.
+
+### [Mr-xn](https://github.com/Mr-xn)
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [FishCodeTech/muteki](https://github.com/FishCodeTech/muteki) to [Mr-xn/muteki](https://github.com/Mr-xn/muteki)
+  > Project Muteki (無敵): Open-source AI-powered offensive security harness for automated penetration tes...
+
 ### [NaC-L](https://github.com/NaC-L)
 - 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
@@ -40,6 +48,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler)
   > The fastest Rust Compiler on Earth
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [hyz317/HairDeck](https://github.com/hyz317/HairDeck)
+  > HairDeck: Animation-Ready Stylized Hair Cards from a Single Image
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
@@ -57,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 16:11:39 UTC*
+*Last updated at 2026-12-24 17:08:59 UTC*
 *Historical records are stored in the `archive` directory.*
