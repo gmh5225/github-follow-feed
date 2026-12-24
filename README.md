@@ -20,7 +20,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) to [classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot)
   > VivoRoot · CVE-2026-98260 / CVE-2026-99490 一键临时 Root：vivo X200 Ultra（17.2.11.5–17.2.14.3 已验证）/ iQOO ...
 
+### [praydog](https://github.com/praydog)
+- 🌟 👤 [praydog](https://github.com/praydog) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
+  > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
+
 
 ---
-*Last updated at 2026-12-24 08:13:57 UTC*
+*Last updated at 2026-12-24 09:11:59 UTC*
 *Historical records are stored in the `archive` directory.*
