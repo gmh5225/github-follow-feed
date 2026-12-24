@@ -4,11 +4,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [AlexLinov/RCG-Relay](https://github.com/AlexLinov/RCG-Relay)
+  >  A standalone BOF that relays NTLMv2 authentication from Remote Credential Guard sessions through TS...
+
 ### [NaC-L](https://github.com/NaC-L)
 - 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
   > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
 
+### [byt3bl33d3r](https://github.com/byt3bl33d3r)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson)
+  > Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent telemet...
+
 
 ---
-*Last updated at 2026-12-24 01:11:55 UTC*
+*Last updated at 2026-12-24 02:14:12 UTC*
 *Historical records are stored in the `archive` directory.*
