@@ -36,6 +36,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) to [classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot)
   > VivoRoot · CVE-2026-98260 / CVE-2026-99490 一键临时 Root：vivo X200 Ultra（17.2.11.5–17.2.14.3 已验证）/ iQOO ...
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Sunt-ing/InferGen](https://github.com/Sunt-ing/InferGen)
+  > InferGen: derive incremental decode state and execution plans from plain PyTorch forwards
+
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
 
@@ -47,9 +51,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [tamnd/math3](https://github.com/tamnd/math3)
   > The web edition of Math 3.0 at math3.tamnd.com: read every volume in the browser, with MathML, figur...
 
-### [mattgodbolt](https://github.com/mattgodbolt)
-- 🍴 👤 [mattgodbolt](https://github.com/mattgodbolt) Forked [bitshifters/bitshifters.github.io](https://github.com/bitshifters/bitshifters.github.io) to [mattgodbolt/bitshifters.github.io](https://github.com/mattgodbolt/bitshifters.github.io)
-  > Home page
+### [jxy-s](https://github.com/jxy-s)
+- 🍴 👤 [jxy-s](https://github.com/jxy-s) Forked [Devolutions/IronRDP](https://github.com/Devolutions/IronRDP) to [jxy-s/IronRDP](https://github.com/jxy-s/IronRDP)
+  > Rust implementation of the Microsoft Remote Desktop Protocol (RDP)
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler)
@@ -68,5 +72,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 20:10:30 UTC*
+*Last updated at 2026-12-24 21:09:10 UTC*
 *Historical records are stored in the `archive` directory.*
