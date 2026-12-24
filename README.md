@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [AlexLinov/RCG-Relay](https://github.com/AlexLinov/RCG-Relay)
   >  A standalone BOF that relays NTLMv2 authentication from Remote Credential Guard sessions through TS...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [NaC-L/Mergen](https://github.com/NaC-L/Mergen)
+  > Deobfuscation via optimization with usage of LLVM IR and parsing assembly.
 
 ### [NaC-L](https://github.com/NaC-L)
 - 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -20,11 +22,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot) to [classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot](https://github.com/classic130/cve-2026-98260-CVE-2026-99490-vivo-temproot)
   > VivoRoot · CVE-2026-98260 / CVE-2026-99490 一键临时 Root：vivo X200 Ultra（17.2.11.5–17.2.14.3 已验证）/ iQOO ...
 
+### [es3n1n](https://github.com/es3n1n)
+- 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
   > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
-  > Opens large x64 Windows programs in IDA without waiting for the initial analysis.
+  > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
 
 ### [praydog](https://github.com/praydog)
 - 🌟 👤 [praydog](https://github.com/praydog) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
@@ -32,5 +37,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 12:15:05 UTC*
+*Last updated at 2026-12-24 13:10:18 UTC*
 *Historical records are stored in the `archive` directory.*
