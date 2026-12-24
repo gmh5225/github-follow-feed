@@ -13,6 +13,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Dax89](https://github.com/Dax89)
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [vela-desktop/vela](https://github.com/vela-desktop/vela)
   > A modern, fluid and sharp Linux desktop built for today's hardware.
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [Pagghiu/SaneCppLibraries](https://github.com/Pagghiu/SaneCppLibraries)
+  > Platform Abstraction C++ Libraries
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [FishCodeTech/muteki](https://github.com/FishCodeTech/muteki) to [Mr-xn/muteki](https://github.com/Mr-xn/muteki)
@@ -67,5 +69,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-24 17:08:59 UTC*
+*Last updated at 2026-12-24 18:12:08 UTC*
 *Historical records are stored in the `archive` directory.*
