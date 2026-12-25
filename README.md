@@ -35,15 +35,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jaf51744/research-CVE](https://github.com/jaf51744/research-CVE)
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
-  > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
-
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
   > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
+- 🚀 👤 [mrexodia](https://github.com/mrexodia) Made [mrexodia/disposable-macos-runners](https://github.com/mrexodia/disposable-macos-runners) public
+  > [Slop] Disposable macOS VMs as GitHub Actions runners on a Mac, behind a SOCKS5 gateway
 
 
 ---
-*Last updated at 2026-12-25 10:10:18 UTC*
+*Last updated at 2026-12-25 11:09:23 UTC*
 *Historical records are stored in the `archive` directory.*
