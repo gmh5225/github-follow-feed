@@ -32,6 +32,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver)
+  > FrankenDriver. Frankenstein Driver. Drivers for video cards RTX 30XXm, RTX 40XXm from aliexpress. Dr...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jaf51744/research-CVE](https://github.com/jaf51744/research-CVE)
 
@@ -43,5 +47,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 11:09:23 UTC*
+*Last updated at 2026-12-25 12:14:55 UTC*
 *Historical records are stored in the `archive` directory.*
