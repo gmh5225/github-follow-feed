@@ -48,6 +48,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [leanprover/doppio](https://github.com/leanprover/doppio)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)
   > A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime f...
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [pocket-nexus/pocketjs](https://github.com/pocket-nexus/pocketjs)
+  > Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by ...
 
 ### [gakonst](https://github.com/gakonst)
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver)
@@ -71,8 +73,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [yandex-research/mmview](https://github.com/yandex-research/mmview)
   > Multiview ensemble for multimodal tabular data
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Supertech7/crucible](https://github.com/Supertech7/crucible)
+  > Crucible — a multi-architecture binary decompiler (RV32/RV64/x86-64/AArch64) that melts machine code...
 
 
 ---
-*Last updated at 2026-12-25 19:08:58 UTC*
+*Last updated at 2026-12-25 20:10:07 UTC*
 *Historical records are stored in the `archive` directory.*
