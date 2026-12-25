@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [msuiche/weightless](https://github.com/msuiche/weightless)
+  > Abliteration without the weights — projective refusal steering as a GLP vector + fail-closed boot ho...
+
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [0xfe-project/NJVM](https://github.com/0xfe-project/NJVM)
   > NANO JIT(and AOT) VM like LLVM but way more lighter
@@ -68,5 +72,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 17:08:58 UTC*
+*Last updated at 2026-12-25 18:12:32 UTC*
 *Historical records are stored in the `archive` directory.*
