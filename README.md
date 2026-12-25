@@ -17,6 +17,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [0xfe-project/NJVM](https://github.com/0xfe-project/NJVM)
   > NANO JIT(and AOT) VM like LLVM but way more lighter
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [x86sim/x86sim](https://github.com/x86sim/x86sim)
+  > Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by...
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ichioda/captain](https://github.com/ichioda/captain) to [CrackerCat/ichioda-captain](https://github.com/CrackerCat/ichioda-captain)
@@ -88,11 +90,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [vllm-project/vllm](https://github.com/vllm-project/vllm) to [hademarus/vllm](https://github.com/hademarus/vllm)
   > A high-throughput and memory-efficient inference and serving engine for LLMs
 
+### [mshumer](https://github.com/mshumer)
+- 🍴 👤 [mshumer](https://github.com/mshumer) Forked [earendil-works/pi](https://github.com/earendil-works/pi) to [mshumer/pi](https://github.com/mshumer/pi)
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mjosaarinen/mlkem-1k](https://github.com/mjosaarinen/mlkem-1k)
   > ML-KEM in less than 1000 (x86 assembler) bytes
 
 
 ---
-*Last updated at 2026-12-25 22:09:14 UTC*
+*Last updated at 2026-12-25 23:08:55 UTC*
 *Historical records are stored in the `archive` directory.*
