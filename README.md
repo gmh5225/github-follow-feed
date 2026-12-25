@@ -38,6 +38,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jaf51744/research-CVE](https://github.com/jaf51744/research-CVE)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [MotorolaMobilityLLC/kernel-msm](https://github.com/MotorolaMobilityLLC/kernel-msm)
+  > Linux Kernel for Motorola devices using MSM-based chipset
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [woshimaniubi8/CVE-2026-43499-root-KernelSU](https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU)
+  > 基于内核漏洞CVE-2026-43499的本地提权适配，集成嵌入式 KernelSU.CVE-2026-43499+KernelSU越狱模式 
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)
+  > GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf pr...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
@@ -47,5 +53,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 12:14:55 UTC*
+*Last updated at 2026-12-25 13:10:16 UTC*
 *Historical records are stored in the `archive` directory.*
