@@ -4,6 +4,26 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ichioda/captain](https://github.com/ichioda/captain) to [CrackerCat/ichioda-captain](https://github.com/CrackerCat/ichioda-captain)
+  > Full feature multi-service captcha solver
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [FishCodeTech/muteki](https://github.com/FishCodeTech/muteki) to [CrackerCat/muteki](https://github.com/CrackerCat/muteki)
+  > Project Muteki (無敵): Open-source AI-powered offensive security harness for automated penetration tes...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [QiantangCredit/heimdall-agent](https://github.com/QiantangCredit/heimdall-agent) to [CrackerCat/heimdall-agent](https://github.com/CrackerCat/heimdall-agent)
+  > An autonomous AI agent framework for authorized CTF and security labs
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [missuo/MitmCat](https://github.com/missuo/MitmCat) to [CrackerCat/MitmCat](https://github.com/CrackerCat/MitmCat)
+  > A minimal iOS Network Extension app with an embedded Go HTTP/HTTPS MITM proxy.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) to [CrackerCat/Antigravity-jailbreak](https://github.com/CrackerCat/Antigravity-jailbreak)
+  > 无限N代反重力破甲 v3.6.0 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久开源，非商业）：分域选帧 + 风控熔断 + 原生主 Agent + 汉化保...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AlexLinov/RCG-Relay](https://github.com/AlexLinov/RCG-Relay) to [CrackerCat/RCG-Relay](https://github.com/CrackerCat/RCG-Relay)
+  >  A standalone BOF that relays NTLMv2 authentication from Remote Credential Guard sessions through TS...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos) to [CrackerCat/onepluspad-2pro-macos](https://github.com/CrackerCat/onepluspad-2pro-macos)
+  > 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [taisuii/reverse-engineering-cases](https://github.com/taisuii/reverse-engineering-cases) to [CrackerCat/reverse-engineering-cases](https://github.com/CrackerCat/reverse-engineering-cases)
+  > 逆向分析案例合集：文章、可复现代码与测试产物
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Cosmo/pectin](https://github.com/Cosmo/pectin) to [CrackerCat/pectin](https://github.com/CrackerCat/pectin)
+  > Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerat...
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [ExpressLRS/ExpressLRS](https://github.com/ExpressLRS/ExpressLRS)
   > High Performance Open Source Radio Control Link
@@ -14,5 +34,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 04:12:41 UTC*
+*Last updated at 2026-12-25 05:11:15 UTC*
 *Historical records are stored in the `archive` directory.*
