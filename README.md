@@ -35,6 +35,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [ExpressLRS/ExpressLRS](https://github.com/ExpressLRS/ExpressLRS)
   > High Performance Open Source Radio Control Link
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+  > Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Open...
 
 ### [dmaivel](https://github.com/dmaivel)
 - 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
@@ -64,6 +66,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture)
   > GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf pr...
 
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
   > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
@@ -78,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 20:10:07 UTC*
+*Last updated at 2026-12-25 21:08:43 UTC*
 *Historical records are stored in the `archive` directory.*
