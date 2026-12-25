@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [0xfe-project/NJVM](https://github.com/0xfe-project/NJVM)
+  > NANO JIT(and AOT) VM like LLVM but way more lighter
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ichioda/captain](https://github.com/ichioda/captain) to [CrackerCat/ichioda-captain](https://github.com/CrackerCat/ichioda-captain)
   > Full feature multi-service captcha solver
@@ -64,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 16:11:16 UTC*
+*Last updated at 2026-12-25 17:08:58 UTC*
 *Historical records are stored in the `archive` directory.*
