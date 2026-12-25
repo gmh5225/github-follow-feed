@@ -46,6 +46,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [AeneasVerif/kraken](https://github.com/AeneasVerif/kraken)
   > assembly-level instruction-set semantics in Lean
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [leanprover/doppio](https://github.com/leanprover/doppio)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)
+  > A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime f...
 
 ### [gakonst](https://github.com/gakonst)
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver)
@@ -72,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-25 18:12:32 UTC*
+*Last updated at 2026-12-25 19:08:58 UTC*
 *Historical records are stored in the `archive` directory.*
