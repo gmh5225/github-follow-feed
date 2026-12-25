@@ -32,6 +32,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [yetone/alma](https://github.com/yetone/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [AeneasVerif/kraken](https://github.com/AeneasVerif/kraken)
+  > assembly-level instruction-set semantics in Lean
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [leanprover/doppio](https://github.com/leanprover/doppio)
+
 ### [gakonst](https://github.com/gakonst)
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver)
   > FrankenDriver. Frankenstein Driver. Drivers for video cards RTX 30XXm, RTX 40XXm from aliexpress. Dr...
@@ -50,8 +57,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
 - 🚀 👤 [mrexodia](https://github.com/mrexodia) Made [mrexodia/disposable-macos-runners](https://github.com/mrexodia/disposable-macos-runners) public
   > [Slop] Disposable macOS VMs as GitHub Actions runners on a Mac, behind a SOCKS5 gateway
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises)
+  > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [yandex-research/mmview](https://github.com/yandex-research/mmview)
+  > Multiview ensemble for multimodal tabular data
 
 
 ---
-*Last updated at 2026-12-25 15:09:27 UTC*
+*Last updated at 2026-12-25 16:11:16 UTC*
 *Historical records are stored in the `archive` directory.*
