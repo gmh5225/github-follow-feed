@@ -4,6 +4,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [0xcpu](https://github.com/0xcpu)
+- 🌟 👤 [0xcpu](https://github.com/0xcpu) Starred [Nebulock-Inc/agentic-detection-engineering-framework](https://github.com/Nebulock-Inc/agentic-detection-engineering-framework)
+  > Detection engineering with durable memory, a five-stage lifecycle, and an agentic surface — the sibl...
+- 🌟 👤 [0xcpu](https://github.com/0xcpu) Starred [Nebulock-Inc/agentic-threat-hunting-framework](https://github.com/Nebulock-Inc/agentic-threat-hunting-framework)
+  > ATHF is a framework for agentic threat hunting - building systems that can remember, learn, and act ...
+
 ### [Cr4sh](https://github.com/Cr4sh)
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [msuiche/weightless](https://github.com/msuiche/weightless)
   > Abliteration without the weights — projective refusal steering as a GLP vector + fail-closed boot ho...
@@ -53,10 +59,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [pocket-nexus/pocketjs](https://github.com/pocket-nexus/pocketjs)
   > Bringing modern JavaScript UI everywhere: an open-source native UI runtime with SolidJS built in by ...
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [arutar/FrankenDriver](https://github.com/arutar/FrankenDriver)
-  > FrankenDriver. Frankenstein Driver. Drivers for video cards RTX 30XXm, RTX 40XXm from aliexpress. Dr...
-
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jaf51744/research-CVE](https://github.com/jaf51744/research-CVE)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [MotorolaMobilityLLC/kernel-msm](https://github.com/MotorolaMobilityLLC/kernel-msm)
@@ -81,8 +83,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Multiview ensemble for multimodal tabular data
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Supertech7/crucible](https://github.com/Supertech7/crucible)
   > Crucible — a multi-architecture binary decompiler (RV32/RV64/x86-64/AArch64) that melts machine code...
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [sgl-project/sglang](https://github.com/sgl-project/sglang) to [hademarus/sglang](https://github.com/hademarus/sglang)
+  > SGLang is a high-performance serving framework for large language models and multimodal models.
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [vllm-project/vllm](https://github.com/vllm-project/vllm) to [hademarus/vllm](https://github.com/hademarus/vllm)
+  > A high-throughput and memory-efficient inference and serving engine for LLMs
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mjosaarinen/mlkem-1k](https://github.com/mjosaarinen/mlkem-1k)
+  > ML-KEM in less than 1000 (x86 assembler) bytes
 
 
 ---
-*Last updated at 2026-12-25 21:08:43 UTC*
+*Last updated at 2026-12-25 22:09:14 UTC*
 *Historical records are stored in the `archive` directory.*
