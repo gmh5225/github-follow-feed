@@ -35,7 +35,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jaf51744/research-CVE](https://github.com/jaf51744/research-CVE)
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
+  > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
+
 
 ---
-*Last updated at 2026-12-25 08:13:34 UTC*
+*Last updated at 2026-12-25 09:11:30 UTC*
 *Historical records are stored in the `archive` directory.*
