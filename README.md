@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [metalsharp/mast](https://github.com/metalsharp/mast)
+  > Windows Programs on Apple Silicon, Faster Than Wine. On MacOS 15+
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yetone/alma](https://github.com/yetone/alma) to [CrackerCat/alma](https://github.com/CrackerCat/alma)
   > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
@@ -23,6 +27,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [hippietrail/RetroGhidra](https://github.com/hippietrail/RetroGhidra)
   > Ghidra loaders & filesystems for retro platforms (ZX Spectrum, Apple II, TRS-80, etc.)
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [EynaExp/reva](https://github.com/EynaExp/reva)
+  > REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sa...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [coworkinc/spamml](https://github.com/coworkinc/spamml)
   > Small spam and phishing model for email that runs anywhere JavaScript runs
@@ -35,6 +43,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+
+### [ajkhoury](https://github.com/ajkhoury)
+- 🍴 👤 [ajkhoury](https://github.com/ajkhoury) Forked [BeamMP/BeamMP-Launcher](https://github.com/BeamMP/BeamMP-Launcher) to [ajkhoury/BeamMP-Launcher](https://github.com/ajkhoury/BeamMP-Launcher)
+  > Official BeamMP Launcher
 
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [tangency-labs/solidcore](https://github.com/tangency-labs/solidcore)
@@ -52,6 +64,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hitori-chan/rda](https://github.com/hitori-chan/rda)
   > IDA from the command line
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ashhart/HKV](https://github.com/ashhart/HKV)
+  > HorizonKV
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
@@ -61,11 +75,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
-  > A stupidly fast language for building anything.
+### [wh1te4ever](https://github.com/wh1te4ever)
+- 🌟 👤 [wh1te4ever](https://github.com/wh1te4ever) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 
 ---
-*Last updated at 2026-12-26 14:09:00 UTC*
+*Last updated at 2026-12-26 15:08:29 UTC*
 *Historical records are stored in the `archive` directory.*
