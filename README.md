@@ -4,9 +4,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n)
+  > iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (sty...
+
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [metalsharp/mast](https://github.com/metalsharp/mast)
   > Windows Programs on Apple Silicon, Faster Than Wine. On MacOS 15+
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yetone/alma](https://github.com/yetone/alma) to [CrackerCat/alma](https://github.com/CrackerCat/alma)
@@ -60,13 +66,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)
-  > A code-first film studio written in Blood
-
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
   > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [mnaberez/py65](https://github.com/mnaberez/py65)
+  > Emulate 6502-based microcomputer systems in Python
 
 ### [secrary](https://github.com/secrary)
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
@@ -81,5 +85,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-26 19:07:47 UTC*
+*Last updated at 2026-12-26 20:09:27 UTC*
 *Historical records are stored in the `archive` directory.*
