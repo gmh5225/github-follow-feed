@@ -60,6 +60,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [www222fff/changthang-drive](https://github.com/www222fff/changthang-drive) to [classic130/changthang-drive](https://github.com/classic130/changthang-drive)
   > 羌塘无人区 · A 3D off-road drive across the Tibetan Plateau, built with Three.js. Play in your browser or...
 
+### [cursey](https://github.com/cursey)
+- 🌟 👤 [cursey](https://github.com/cursey) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
+- 🌟 👤 [cursey](https://github.com/cursey) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 
@@ -85,5 +91,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-26 20:09:27 UTC*
+*Last updated at 2026-12-26 21:08:13 UTC*
 *Historical records are stored in the `archive` directory.*
