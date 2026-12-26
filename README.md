@@ -69,8 +69,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 
+### [ergrelet](https://github.com/ergrelet)
+- 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
@@ -91,5 +99,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-26 21:08:13 UTC*
+*Last updated at 2026-12-26 22:08:23 UTC*
 *Historical records are stored in the `archive` directory.*
