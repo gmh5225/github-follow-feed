@@ -28,6 +28,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Small spam and phishing model for email that runs anywhere JavaScript runs
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Water-Run/deepseek-harness-uncensored](https://github.com/Water-Run/deepseek-harness-uncensored)
   > 更自由的探索未至之境.
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [akazwz/hostc](https://github.com/akazwz/hostc)
+  > Localhost, anywhere. One command gives your dev server a public HTTPS URL, with WebSockets and hot r...
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
@@ -38,18 +40,22 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [the-dual-space/pymoo](https://github.com/the-dual-space/pymoo)
   > NSGA2, NSGA3, R-NSGA3, MOEAD, Genetic Algorithms (GA), Differential Evolution (DE), CMAES, PSO
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [www222fff/changthang-drive](https://github.com/www222fff/changthang-drive) to [classic130/changthang-drive](https://github.com/classic130/changthang-drive)
+  > 羌塘无人区 · A 3D off-road drive across the Tibetan Plateau, built with Three.js. Play in your browser or...
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [chriskearney/stage-live](https://github.com/chriskearney/stage-live)
-  > An offline 3D Guitar Pro player with animated hands, drums, synchronized tabs and a mixer. Includes ...
+### [hzqst](https://github.com/hzqst)
+- 🌟 👤 [hzqst](https://github.com/hzqst) Starred [iQuitt/Vortigaunt](https://github.com/iQuitt/Vortigaunt)
+  > A Porting Tool for Goldsource Engine
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [Lakr233/Irisin](https://github.com/Lakr233/Irisin)
-  > Modern. Fast. Beautiful.
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
+  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
 
 
 ---
-*Last updated at 2026-12-26 10:09:17 UTC*
+*Last updated at 2026-12-26 11:08:12 UTC*
 *Historical records are stored in the `archive` directory.*
