@@ -76,9 +76,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [Hacker-Valley-Media/Interceptor](https://github.com/Hacker-Valley-Media/Interceptor)
+  > Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
   > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [aftermathlabs/bintests](https://github.com/aftermathlabs/bintests)
+  > A large collection of 32bit and 64bit PE files useful for verifying the correctness of bin2bin trans...
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
@@ -99,5 +105,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-26 22:08:23 UTC*
+*Last updated at 2026-12-26 23:08:17 UTC*
 *Historical records are stored in the `archive` directory.*
