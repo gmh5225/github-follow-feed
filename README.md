@@ -60,9 +60,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TTD-Club/sogen](https://github.com/TTD-Club/sogen)
-  > 🪅 Windows & Linux userspace emulator 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)
+  > A code-first film studio written in Blood
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
@@ -72,14 +72,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
-  > FTLC is a C and C++ compiler
-
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🌟 👤 [wh1te4ever](https://github.com/wh1te4ever) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 
 ---
-*Last updated at 2026-12-26 17:08:17 UTC*
+*Last updated at 2026-12-26 18:11:22 UTC*
 *Historical records are stored in the `archive` directory.*
