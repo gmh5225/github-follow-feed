@@ -72,10 +72,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
 
+### [tiagosiebler](https://github.com/tiagosiebler)
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [alexrichi/screener-v2](https://github.com/alexrichi/screener-v2)
+  > Multi-venue crypto screener for Binance, OKX, Bybit, Bitget, Hyperliquid, and Coinbase: Vela charts,...
+
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🌟 👤 [wh1te4ever](https://github.com/wh1te4ever) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 
 ---
-*Last updated at 2026-12-26 18:11:22 UTC*
+*Last updated at 2026-12-26 19:07:47 UTC*
 *Historical records are stored in the `archive` directory.*
