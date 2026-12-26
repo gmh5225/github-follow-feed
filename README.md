@@ -4,15 +4,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [RicBent](https://github.com/RicBent)
+- 🌟 👤 [RicBent](https://github.com/RicBent) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [tangency-labs/solidcore](https://github.com/tangency-labs/solidcore)
   > A Rust port of NVIDIA's SMLib B-rep kernel (CAD subset): safe, deterministic, wasm-compatible
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [the-dual-space/pymoo](https://github.com/the-dual-space/pymoo)
+  > NSGA2, NSGA3, R-NSGA3, MOEAD, Genetic Algorithms (GA), Differential Evolution (DE), CMAES, PSO
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
-  > Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original C...
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 
 ---
-*Last updated at 2026-12-26 01:10:36 UTC*
+*Last updated at 2026-12-26 02:14:09 UTC*
 *Historical records are stored in the `archive` directory.*
