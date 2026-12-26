@@ -4,6 +4,21 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yetone/alma](https://github.com/yetone/alma) to [CrackerCat/alma](https://github.com/CrackerCat/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [zhaoboy9692/iosstore-cli-go](https://github.com/zhaoboy9692/iosstore-cli-go) to [CrackerCat/iosstore-cli-go](https://github.com/CrackerCat/iosstore-cli-go)
+  > Pure-Go, zero-CGO iOS App Store CLI and offline FairPlay IPA decryption toolkit
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [muyang520/MuProbe-Agent](https://github.com/muyang520/MuProbe-Agent) to [CrackerCat/MuProbe-Agent](https://github.com/CrackerCat/MuProbe-Agent)
+  > MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3j27/sl0pra1n](https://github.com/3j27/sl0pra1n) to [CrackerCat/sl0pra1n](https://github.com/CrackerCat/sl0pra1n)
+  > iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (sty...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [hang666/JustTrustMePro](https://github.com/hang666/JustTrustMePro) to [CrackerCat/JustTrustMePro](https://github.com/CrackerCat/JustTrustMePro)
+  > An xposed module that disables SSL certificate checking for the purposes of auditing an app with cer...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [sionnx/CVE-2026-114015-openwrt-mitmcap](https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap) to [CrackerCat/CVE-2026-114015-openwrt-mitmcap](https://github.com/CrackerCat/CVE-2026-114015-openwrt-mitmcap)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [r0ysue/r0browser](https://github.com/r0ysue/r0browser) to [CrackerCat/r0browser](https://github.com/CrackerCat/r0browser)
+  > Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [coworkinc/spamml](https://github.com/coworkinc/spamml)
   > Small spam and phishing model for email that runs anywhere JavaScript runs
@@ -20,7 +35,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
+  > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
+
 
 ---
-*Last updated at 2026-12-26 07:10:58 UTC*
+*Last updated at 2026-12-26 08:12:20 UTC*
 *Historical records are stored in the `archive` directory.*
