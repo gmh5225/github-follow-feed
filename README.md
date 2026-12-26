@@ -22,6 +22,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [coworkinc/spamml](https://github.com/coworkinc/spamml)
   > Small spam and phishing model for email that runs anywhere JavaScript runs
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Water-Run/deepseek-harness-uncensored](https://github.com/Water-Run/deepseek-harness-uncensored)
+  > 更自由的探索未至之境.
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
@@ -35,11 +37,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
-  > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [chriskearney/stage-live](https://github.com/chriskearney/stage-live)
+  > An offline 3D Guitar Pro player with animated hands, drums, synchronized tabs and a mixer. Includes ...
 
 
 ---
-*Last updated at 2026-12-26 08:12:20 UTC*
+*Last updated at 2026-12-26 09:09:55 UTC*
 *Historical records are stored in the `archive` directory.*
