@@ -30,6 +30,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 更自由的探索未至之境.
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [akazwz/hostc](https://github.com/akazwz/hostc)
   > Localhost, anywhere. One command gives your dev server a public HTTPS URL, with WebSockets and hot r...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [pydantic/monty](https://github.com/pydantic/monty)
+  > A secure Python sandbox, written in Rust, for code written by AI.
 
 ### [RicBent](https://github.com/RicBent)
 - 🌟 👤 [RicBent](https://github.com/RicBent) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
@@ -47,15 +49,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
-### [hzqst](https://github.com/hzqst)
-- 🌟 👤 [hzqst](https://github.com/hzqst) Starred [iQuitt/Vortigaunt](https://github.com/iQuitt/Vortigaunt)
-  > A Porting Tool for Goldsource Engine
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hitori-chan/rda](https://github.com/hitori-chan/rda)
+  > IDA from the command line
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
   > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
 
+### [secrary](https://github.com/secrary)
+- 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+
 
 ---
-*Last updated at 2026-12-26 11:08:12 UTC*
+*Last updated at 2026-12-26 12:13:54 UTC*
 *Historical records are stored in the `archive` directory.*
