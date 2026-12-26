@@ -58,14 +58,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [www222fff/changthang-drive](https://github.com/www222fff/changthang-drive) to [classic130/changthang-drive](https://github.com/classic130/changthang-drive)
   > 羌塘无人区 · A 3D off-road drive across the Tibetan Plateau, built with Three.js. Play in your browser or...
 
+### [dword64](https://github.com/dword64)
+- 🌟 👤 [dword64](https://github.com/dword64) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
+
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hitori-chan/rda](https://github.com/hitori-chan/rda)
-  > IDA from the command line
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ashhart/HKV](https://github.com/ashhart/HKV)
-  > HorizonKV
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
@@ -80,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-26 15:08:29 UTC*
+*Last updated at 2026-12-26 16:10:07 UTC*
 *Historical records are stored in the `archive` directory.*
