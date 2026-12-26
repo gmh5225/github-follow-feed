@@ -19,6 +19,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [r0ysue/r0browser](https://github.com/r0ysue/r0browser) to [CrackerCat/r0browser](https://github.com/CrackerCat/r0browser)
   > Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le...
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [hippietrail/RetroGhidra](https://github.com/hippietrail/RetroGhidra)
+  > Ghidra loaders & filesystems for retro platforms (ZX Spectrum, Apple II, TRS-80, etc.)
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [coworkinc/spamml](https://github.com/coworkinc/spamml)
   > Small spam and phishing model for email that runs anywhere JavaScript runs
@@ -41,7 +45,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [chriskearney/stage-live](https://github.com/chriskearney/stage-live)
   > An offline 3D Guitar Pro player with animated hands, drums, synchronized tabs and a mixer. Includes ...
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [Lakr233/Irisin](https://github.com/Lakr233/Irisin)
+  > Modern. Fast. Beautiful.
+
 
 ---
-*Last updated at 2026-12-26 09:09:55 UTC*
+*Last updated at 2026-12-26 10:09:17 UTC*
 *Historical records are stored in the `archive` directory.*
