@@ -27,10 +27,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Dax89](https://github.com/Dax89) Starred [hippietrail/RetroGhidra](https://github.com/hippietrail/RetroGhidra)
   > Ghidra loaders & filesystems for retro platforms (ZX Spectrum, Apple II, TRS-80, etc.)
 
-### [JoasASantos](https://github.com/JoasASantos)
-- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [EynaExp/reva](https://github.com/EynaExp/reva)
-  > REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sa...
-
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [coworkinc/spamml](https://github.com/coworkinc/spamml)
   > Small spam and phishing model for email that runs anywhere JavaScript runs
@@ -64,6 +60,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TTD-Club/sogen](https://github.com/TTD-Club/sogen)
+  > 🪅 Windows & Linux userspace emulator 
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
   > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
@@ -72,10 +72,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [secrary](https://github.com/secrary) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
   > A stupidly fast language for building anything.
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🌟 👤 [wh1te4ever](https://github.com/wh1te4ever) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 
 ---
-*Last updated at 2026-12-26 16:10:07 UTC*
+*Last updated at 2026-12-26 17:08:17 UTC*
 *Historical records are stored in the `archive` directory.*
