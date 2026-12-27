@@ -66,6 +66,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao)
   > 竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。
 
+### [enovella](https://github.com/enovella)
+- 🌟 👤 [enovella](https://github.com/enovella) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
@@ -101,10 +105,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
   > Arbitrary Code Execution in keras-team/keras
 
-### [unbalancedparentheses](https://github.com/unbalancedparentheses)
-- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [SchedMD/slurm](https://github.com/SchedMD/slurm)
-  > Slurm: A Highly Scalable Workload Manager
-
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🍴 👤 [wh1te4ever](https://github.com/wh1te4ever) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [wh1te4ever/Terminus](https://github.com/wh1te4ever/Terminus)
 
@@ -118,5 +118,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 15:11:19 UTC*
+*Last updated at 2026-12-27 16:10:12 UTC*
 *Historical records are stored in the `archive` directory.*
