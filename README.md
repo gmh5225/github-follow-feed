@@ -84,10 +84,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [wevm/zeptos](https://github.com/wevm/zeptos)
-  > A tiny & fast agent harness, in Zig.
-
 ### [ikrima](https://github.com/ikrima)
 - 🌟 👤 [ikrima](https://github.com/ikrima) Starred [cailinpitt/ClassicTraffic](https://github.com/cailinpitt/ClassicTraffic)
   > Posts videos of state traffic cameras 🚗
@@ -118,5 +114,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 17:08:41 UTC*
+*Last updated at 2026-12-27 18:11:21 UTC*
 *Historical records are stored in the `archive` directory.*
