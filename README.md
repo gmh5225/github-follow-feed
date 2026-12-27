@@ -60,11 +60,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [captaincole/OpenReturn](https://github.com/captaincole/OpenReturn)
+  > A Complete Tax Engine and AI CPA
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [19h/rax-devirt](https://github.com/19h/rax-devirt)
   > Implementation supplement to “Devirtualization: Start from the answer”
 
 
 ---
-*Last updated at 2026-12-27 08:13:15 UTC*
+*Last updated at 2026-12-27 09:10:09 UTC*
 *Historical records are stored in the `archive` directory.*
