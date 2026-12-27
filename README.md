@@ -51,10 +51,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > mathematically better textures
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Automattic/harper](https://github.com/Automattic/harper)
+  > Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
+
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
@@ -74,5 +80,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 10:09:17 UTC*
+*Last updated at 2026-12-27 11:09:49 UTC*
 *Historical records are stored in the `archive` directory.*
