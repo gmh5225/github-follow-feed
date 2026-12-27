@@ -98,6 +98,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
   > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
 
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [fursonek/smooth](https://github.com/fursonek/smooth)
@@ -116,5 +118,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 19:08:19 UTC*
+*Last updated at 2026-12-27 20:09:50 UTC*
 *Historical records are stored in the `archive` directory.*
