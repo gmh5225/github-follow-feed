@@ -13,6 +13,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [Mr-xn/Terminus](https://github.com/Mr-xn/Terminus)
 
+### [cursey](https://github.com/cursey)
+- 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
@@ -23,5 +27,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 04:12:03 UTC*
+*Last updated at 2026-12-27 05:10:13 UTC*
 *Historical records are stored in the `archive` directory.*
