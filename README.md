@@ -21,7 +21,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AZGDO/flex](https://github.com/AZGDO/flex) to [CrackerCat/AZGDO-flex](https://github.com/CrackerCat/AZGDO-flex)
   > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) to [CrackerCat/lara-f2](https://github.com/CrackerCat/lara-f2)
-  > lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 R...
+  > lara customization toolbox ported to the ANE kernel R/W exploit.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kyxiaxiang/360WFP_Exploit](https://github.com/kyxiaxiang/360WFP_Exploit) to [CrackerCat/360WFP_Exploit](https://github.com/CrackerCat/360WFP_Exploit)
   > BYOVD: Use 360 ​​WFP driver to block EDR/XDR network connection.
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pydantic/monty](https://github.com/pydantic/monty) to [CrackerCat/monty](https://github.com/CrackerCat/monty)
@@ -33,6 +33,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) to [Mr-xn/agent-wechat](https://github.com/Mr-xn/agent-wechat)
   > Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [Mr-xn/Terminus](https://github.com/Mr-xn/Terminus)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [AFK-in-RL/tsubasa](https://github.com/AFK-in-RL/tsubasa)
+  > A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, uses ...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [xjasonlyu/yunet](https://github.com/xjasonlyu/yunet)
+  > Fast, cgo-free face and landmark detection for Go based on YuNet
 
 ### [cursey](https://github.com/cursey)
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
@@ -52,11 +56,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [19h/rax-devirt](https://github.com/19h/rax-devirt)
   > Implementation supplement to “Devirtualization: Start from the answer”
 
 
 ---
-*Last updated at 2026-12-27 07:10:08 UTC*
+*Last updated at 2026-12-27 08:13:15 UTC*
 *Historical records are stored in the `archive` directory.*
