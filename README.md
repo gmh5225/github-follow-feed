@@ -99,6 +99,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [fursonek/smooth](https://github.com/fursonek/smooth)
   > A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
+### [rochus-keller](https://github.com/rochus-keller)
+- 🌟 👤 [rochus-keller](https://github.com/rochus-keller) Starred [gazecube/irix-work](https://github.com/gazecube/irix-work)
+  > IRIX Reverse-engineering repo, mainly targeted at getting the IRIX desktop stack running on x86_64 L...
+
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🍴 👤 [wh1te4ever](https://github.com/wh1te4ever) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [wh1te4ever/Terminus](https://github.com/wh1te4ever/Terminus)
 
@@ -112,5 +116,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 22:09:05 UTC*
+*Last updated at 2026-12-27 23:08:42 UTC*
 *Historical records are stored in the `archive` directory.*
