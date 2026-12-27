@@ -37,6 +37,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, uses ...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [xjasonlyu/yunet](https://github.com/xjasonlyu/yunet)
   > Fast, cgo-free face and landmark detection for Go based on YuNet
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [ShirabeNetwork/Kanade](https://github.com/ShirabeNetwork/Kanade)
+  > 風に逆らって…輝いた未来へ帰ろう — Kanade is a source available but not OSI compatible, censorship-resistant transpo...
+
+### [NaC-L](https://github.com/NaC-L)
+- 🍴 👤 [NaC-L](https://github.com/NaC-L) Forked [crmne/spotifast](https://github.com/crmne/spotifast) to [NaC-L/spotifast](https://github.com/NaC-L/spotifast)
+  > Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spoti...
+- 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [dxu/wobble-fx](https://github.com/dxu/wobble-fx) to [classic130/wobble-fx](https://github.com/classic130/wobble-fx)
@@ -47,18 +55,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [cursey](https://github.com/cursey)
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
-
-### [dtcxzyw](https://github.com/dtcxzyw)
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth)
-  > mathematically better textures
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
-  > FTLC is a C and C++ compiler
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Automattic/harper](https://github.com/Automattic/harper)
-  > Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [GhabiX/talkover](https://github.com/GhabiX/talkover)
-  > A full-duplex voice assistant you can talk over. One DeepSeek key runs it: thinks, hears, speaks, se...
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [earendil-works/pi](https://github.com/earendil-works/pi)
-  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
@@ -76,6 +72,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [wevm/zeptos](https://github.com/wevm/zeptos)
   > A tiny & fast agent harness, in Zig.
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ranxi2001/llm-watercheck](https://github.com/ranxi2001/llm-watercheck)
+  > Detect watered-down LLM API relays with reasoning-token density tests — catch effort downgrades that...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce)
+  > vLLM v0.35.0 RCE POC
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
+  > Arbitrary Code Execution in keras-team/keras
+
+### [wh1te4ever](https://github.com/wh1te4ever)
+- 🍴 👤 [wh1te4ever](https://github.com/wh1te4ever) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [wh1te4ever/Terminus](https://github.com/wh1te4ever/Terminus)
+
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [captaincole/OpenReturn](https://github.com/captaincole/OpenReturn)
   > A Complete Tax Engine and AI CPA
@@ -86,5 +94,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 13:08:31 UTC*
+*Last updated at 2026-12-27 14:09:03 UTC*
 *Historical records are stored in the `archive` directory.*
