@@ -41,6 +41,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [dxu/wobble-fx](https://github.com/dxu/wobble-fx) to [classic130/wobble-fx](https://github.com/classic130/wobble-fx)
   > Interactive breakdowns of game effects in Three.js. Take each one apart, layer by layer.
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [mingzi206-gh/AetherHub](https://github.com/mingzi206-gh/AetherHub) to [classic130/AetherHub](https://github.com/classic130/AetherHub)
+  > Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vL...
 
 ### [cursey](https://github.com/cursey)
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
@@ -53,6 +55,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > FTLC is a C and C++ compiler
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Automattic/harper](https://github.com/Automattic/harper)
   > Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [GhabiX/talkover](https://github.com/GhabiX/talkover)
+  > A full-duplex voice assistant you can talk over. One DeepSeek key runs it: thinks, hears, speaks, se...
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [earendil-works/pi](https://github.com/earendil-works/pi)
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
@@ -66,10 +72,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
-  > Agent-first binary lifter and deobfuscation/devirtualization framework.
-
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [captaincole/OpenReturn](https://github.com/captaincole/OpenReturn)
   > A Complete Tax Engine and AI CPA
@@ -80,5 +82,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 11:09:49 UTC*
+*Last updated at 2026-12-27 12:14:10 UTC*
 *Historical records are stored in the `archive` directory.*
