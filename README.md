@@ -38,6 +38,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [xjasonlyu/yunet](https://github.com/xjasonlyu/yunet)
   > Fast, cgo-free face and landmark detection for Go based on YuNet
 
+### [classic130](https://github.com/classic130)
+- 🍴 👤 [classic130](https://github.com/classic130) Forked [dxu/wobble-fx](https://github.com/dxu/wobble-fx) to [classic130/wobble-fx](https://github.com/classic130/wobble-fx)
+  > Interactive breakdowns of game effects in Three.js. Take each one apart, layer by layer.
+
 ### [cursey](https://github.com/cursey)
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
@@ -70,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 09:10:09 UTC*
+*Last updated at 2026-12-27 10:09:17 UTC*
 *Historical records are stored in the `archive` directory.*
