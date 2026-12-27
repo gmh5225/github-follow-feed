@@ -7,6 +7,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [aftermathlabs/bintests](https://github.com/aftermathlabs/bintests)
   > A large collection of 32bit and 64bit PE files useful for verifying the correctness of bin2bin trans...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker)
+  > Secure and fast microVMs for serverless computing.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [CrackerCat/Terminus](https://github.com/CrackerCat/Terminus)
@@ -45,6 +47,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spoti...
 - 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
+- 🌟 👤 [NaC-L](https://github.com/NaC-L) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
+  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
 
 ### [classic130](https://github.com/classic130)
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [dxu/wobble-fx](https://github.com/dxu/wobble-fx) to [classic130/wobble-fx](https://github.com/classic130/wobble-fx)
@@ -56,6 +60,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [imsai-sh/fish-pocket](https://github.com/imsai-sh/fish-pocket)
+  > DSH iOS 移动版：在 iPhone 和 iPad 上本机运行 DeepSeek Harness，界面完全原生，不连电脑和服务器。Run DSH (DeepSeek Harness) native...
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao)
+  > 竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。
+
 ### [eteran](https://github.com/eteran)
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
@@ -63,6 +73,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [oipoistar/tinta](https://github.com/oipoistar/tinta)
+  > Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100...
 
 ### [fvrmatteo](https://github.com/fvrmatteo)
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
@@ -72,6 +84,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [wevm/zeptos](https://github.com/wevm/zeptos)
   > A tiny & fast agent harness, in Zig.
 
+### [ikrima](https://github.com/ikrima)
+- 🌟 👤 [ikrima](https://github.com/ikrima) Starred [cailinpitt/ClassicTraffic](https://github.com/cailinpitt/ClassicTraffic)
+  > Posts videos of state traffic cameras 🚗
+
+### [jhscheer](https://github.com/jhscheer)
+- 🌟 👤 [jhscheer](https://github.com/jhscheer) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xiki45/airdrop-ios-cve-2026-114015](https://github.com/xiki45/airdrop-ios-cve-2026-114015)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ranxi2001/llm-watercheck](https://github.com/ranxi2001/llm-watercheck)
@@ -80,6 +100,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > vLLM v0.35.0 RCE POC
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
   > Arbitrary Code Execution in keras-team/keras
+
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [SchedMD/slurm](https://github.com/SchedMD/slurm)
+  > Slurm: A Highly Scalable Workload Manager
 
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🍴 👤 [wh1te4ever](https://github.com/wh1te4ever) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [wh1te4ever/Terminus](https://github.com/wh1te4ever/Terminus)
@@ -94,5 +118,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 14:09:03 UTC*
+*Last updated at 2026-12-27 15:11:19 UTC*
 *Historical records are stored in the `archive` directory.*
