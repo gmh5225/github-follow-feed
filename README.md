@@ -8,6 +8,27 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [aftermathlabs/bintests](https://github.com/aftermathlabs/bintests)
   > A large collection of 32bit and 64bit PE files useful for verifying the correctness of bin2bin trans...
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [CrackerCat/Terminus](https://github.com/CrackerCat/Terminus)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [eversinc33/Karyo](https://github.com/eversinc33/Karyo) to [CrackerCat/Karyo](https://github.com/CrackerCat/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [everettjf/PocketNT](https://github.com/everettjf/PocketNT) to [CrackerCat/PocketNT](https://github.com/CrackerCat/PocketNT)
+  > A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) to [CrackerCat/agent-wechat](https://github.com/CrackerCat/agent-wechat)
+  > Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) to [CrackerCat/Moltskin-Browser](https://github.com/CrackerCat/Moltskin-Browser)
+  > Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [AZGDO/flex](https://github.com/AZGDO/flex) to [CrackerCat/AZGDO-flex](https://github.com/CrackerCat/AZGDO-flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) to [CrackerCat/lara-f2](https://github.com/CrackerCat/lara-f2)
+  > lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPhone17,5 / iOS 27.0 R...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kyxiaxiang/360WFP_Exploit](https://github.com/kyxiaxiang/360WFP_Exploit) to [CrackerCat/360WFP_Exploit](https://github.com/CrackerCat/360WFP_Exploit)
+  > BYOVD: Use 360 ​​WFP driver to block EDR/XDR network connection.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [pydantic/monty](https://github.com/pydantic/monty) to [CrackerCat/monty](https://github.com/CrackerCat/monty)
+  > A secure Python sandbox, written in Rust, for code written by AI.
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [gahingwoo/wddm-mali](https://github.com/gahingwoo/wddm-mali) to [CrackerCat/wddm-mali](https://github.com/CrackerCat/wddm-mali)
+  > WDDM 2.0 display and render driver for Arm Mali GPUs in Rockchip SoCs (Mali-G610 in RK3588, Mali-G52...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) to [Mr-xn/agent-wechat](https://github.com/Mr-xn/agent-wechat)
   > Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
@@ -15,6 +36,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ### [cursey](https://github.com/cursey)
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [xirtus/Mapsynth](https://github.com/xirtus/Mapsynth)
+  > mathematically better textures
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
 
 ### [eteran](https://github.com/eteran)
@@ -25,7 +52,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [19h/rax-devirt](https://github.com/19h/rax-devirt)
+  > Implementation supplement to “Devirtualization: Start from the answer”
+
 
 ---
-*Last updated at 2026-12-27 05:10:13 UTC*
+*Last updated at 2026-12-27 06:16:36 UTC*
 *Historical records are stored in the `archive` directory.*
