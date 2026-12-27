@@ -60,12 +60,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [cursey](https://github.com/cursey) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
 
-### [dtcxzyw](https://github.com/dtcxzyw)
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [imsai-sh/fish-pocket](https://github.com/imsai-sh/fish-pocket)
-  > DSH iOS 移动版：在 iPhone 和 iPad 上本机运行 DeepSeek Harness，界面完全原生，不连电脑和服务器。Run DSH (DeepSeek Harness) native...
-- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao)
-  > 竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。
-
 ### [enovella](https://github.com/enovella)
 - 🌟 👤 [enovella](https://github.com/enovella) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
@@ -101,6 +95,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
   > Arbitrary Code Execution in keras-team/keras
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
+  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+
+### [mq1n](https://github.com/mq1n)
+- 🌟 👤 [mq1n](https://github.com/mq1n) Starred [fursonek/smooth](https://github.com/fursonek/smooth)
+  > A bar, home panel, Start and window switcher for Windows 11, written in Rust
+
 ### [wh1te4ever](https://github.com/wh1te4ever)
 - 🍴 👤 [wh1te4ever](https://github.com/wh1te4ever) Forked [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) to [wh1te4ever/Terminus](https://github.com/wh1te4ever/Terminus)
 
@@ -114,5 +116,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 18:11:21 UTC*
+*Last updated at 2026-12-27 19:08:19 UTC*
 *Historical records are stored in the `archive` directory.*
