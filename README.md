@@ -95,12 +95,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Nxploited/CVE-2026-14284](https://github.com/Nxploited/CVE-2026-14284)
   > Arbitrary Code Execution in keras-team/keras
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
-  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
-  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
-
 ### [mq1n](https://github.com/mq1n)
 - 🌟 👤 [mq1n](https://github.com/mq1n) Starred [fursonek/smooth](https://github.com/fursonek/smooth)
   > A bar, home panel, Start and window switcher for Windows 11, written in Rust
@@ -118,5 +112,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-27 20:09:50 UTC*
+*Last updated at 2026-12-27 21:08:25 UTC*
 *Historical records are stored in the `archive` directory.*
