@@ -34,11 +34,25 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🚀 👤 [JoasASantos](https://github.com/JoasASantos) Made [JoasASantos/NeuroArtex](https://github.com/JoasASantos/NeuroArtex) public
   > Autonomous Red Team and Penetration Testing Platform
 
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Trinkle23897/beating-neural-nets](https://github.com/Trinkle23897/beating-neural-nets)
+  > Heuristic Learning Blog Post
+
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
   > Binary Analysis Framework in Rust
 
+### [lazyparser](https://github.com/lazyparser)
+- 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
+  > A fork of Xiangshan for AI
+
+### [tiagosiebler](https://github.com/tiagosiebler)
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-firmware-toolkit](https://github.com/yrambler2001/seek-thermal-firmware-toolkit)
+  > Back up, decrypt and patch Seek Thermal camera firmware in your browser over WebUSB, or from the com...
+- 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-apk-patches](https://github.com/yrambler2001/seek-thermal-apk-patches)
+  > Unofficial patches for the Seek Thermal Android app: full frame rate, iOS-like sharp scaling, a swit...
+
 
 ---
-*Last updated at 2026-12-28 10:10:45 UTC*
+*Last updated at 2026-12-28 11:10:17 UTC*
 *Historical records are stored in the `archive` directory.*
