@@ -43,9 +43,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
   > Binary Analysis Framework in Rust
 
+### [hgarrereyn](https://github.com/hgarrereyn)
+- 🌟 👤 [hgarrereyn](https://github.com/hgarrereyn) Starred [ThomasPrellberg/ntil](https://github.com/ThomasPrellberg/ntil)
+
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [sisong/tinyuz](https://github.com/sisong/tinyuz)
   > tiny code & ram requires when decompress on embedded systems,MCU,NB-IoT,...
+
+### [praeclarum](https://github.com/praeclarum)
+- 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
+  > Open-source plugin for designing and reviewing software with agents
 
 ### [tiagosiebler](https://github.com/tiagosiebler)
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-firmware-toolkit](https://github.com/yrambler2001/seek-thermal-firmware-toolkit)
@@ -55,5 +62,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-28 22:10:15 UTC*
+*Last updated at 2026-12-28 23:08:57 UTC*
 *Historical records are stored in the `archive` directory.*
