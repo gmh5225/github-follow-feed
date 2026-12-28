@@ -18,7 +18,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [19h/rax-devirt](https://github.com/19h/rax-devirt) to [CrackerCat/rax-devirt](https://github.com/CrackerCat/rax-devirt)
   > Implementation supplement to “Devirtualization: Start from the answer”
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [x86byte/ent8](https://github.com/x86byte/ent8) to [CrackerCat/ent8](https://github.com/CrackerCat/ent8)
-  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+  > Bin2Bin Obfuscator for C, C++, and Rust Windows PE x64/x86 Software Protection (EXE, DLL, SYS)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [FlyPhantomFly/android-re-mcp](https://github.com/FlyPhantomFly/android-re-mcp) to [CrackerCat/android-re-mcp](https://github.com/CrackerCat/android-re-mcp)
   > Android reverse engineering for LLMs: one MCP server, 163 tools: decompile, hook, trace traffic, pat...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [LinLuoAino/agekernel](https://github.com/LinLuoAino/agekernel) to [CrackerCat/agekernel](https://github.com/CrackerCat/agekernel)
@@ -29,6 +29,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Hobby C2 based on Crystal Palace
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) to [CrackerCat/vllm-rce](https://github.com/CrackerCat/vllm-rce)
   > vLLM v0.35.0 RCE POC
+
+### [char](https://github.com/char)
+- 🌟 👤 [char](https://github.com/char) Starred [lucperkins/systemd.nix](https://github.com/lucperkins/systemd.nix)
 
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Trinkle23897/beating-neural-nets](https://github.com/Trinkle23897/beating-neural-nets)
@@ -43,10 +46,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [lazyparser](https://github.com/lazyparser)
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
   > A fork of Xiangshan for AI
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [milk-analyzer/vmpunpack](https://github.com/milk-analyzer/vmpunpack)
-  > Generic VMProtect / packer unpacker for x64 PE malware: drives a sample through a patched sogen emul...
 
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
@@ -68,5 +67,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-28 18:12:09 UTC*
+*Last updated at 2026-12-28 19:08:33 UTC*
 *Historical records are stored in the `archive` directory.*
