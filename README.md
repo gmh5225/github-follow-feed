@@ -30,13 +30,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) to [CrackerCat/vllm-rce](https://github.com/CrackerCat/vllm-rce)
   > vLLM v0.35.0 RCE POC
 
-### [JoasASantos](https://github.com/JoasASantos)
-- 🚀 👤 [JoasASantos](https://github.com/JoasASantos) Made [JoasASantos/NeuroArtex](https://github.com/JoasASantos/NeuroArtex) public
-  > Autonomous Red Team and Penetration Testing Platform
-
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [Trinkle23897/beating-neural-nets](https://github.com/Trinkle23897/beating-neural-nets)
   > Heuristic Learning Blog Post
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [vishvananda/cppgm](https://github.com/vishvananda/cppgm)
+  > An ultra-fast C++ compiler
 
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
@@ -46,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
   > A fork of Xiangshan for AI
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
+  > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
+
 ### [tiagosiebler](https://github.com/tiagosiebler)
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-firmware-toolkit](https://github.com/yrambler2001/seek-thermal-firmware-toolkit)
   > Back up, decrypt and patch Seek Thermal camera firmware in your browser over WebUSB, or from the com...
@@ -54,5 +56,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-28 11:10:17 UTC*
+*Last updated at 2026-12-28 12:15:32 UTC*
 *Historical records are stored in the `archive` directory.*
