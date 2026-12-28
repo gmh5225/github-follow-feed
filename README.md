@@ -44,6 +44,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
   > A fork of Xiangshan for AI
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [milk-analyzer/vmpunpack](https://github.com/milk-analyzer/vmpunpack)
+  > Generic VMProtect / packer unpacker for x64 PE malware: drives a sample through a patched sogen emul...
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
   > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
@@ -58,7 +62,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-apk-patches](https://github.com/yrambler2001/seek-thermal-apk-patches)
   > Unofficial patches for the Seek Thermal Android app: full frame rate, iOS-like sharp scaling, a swit...
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library)
+  > Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesiz...
+
 
 ---
-*Last updated at 2026-12-28 17:09:26 UTC*
+*Last updated at 2026-12-28 18:12:09 UTC*
 *Historical records are stored in the `archive` directory.*
