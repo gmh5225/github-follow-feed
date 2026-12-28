@@ -44,6 +44,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
   > A fork of Xiangshan for AI
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [Mimi8298/Supercell.ArxanUnprotector](https://github.com/Mimi8298/Supercell.ArxanUnprotector)
+  > A tool to remove and re-protect Arxan protection from Supercell's games
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [Gy-Hu/E-Syn](https://github.com/Gy-Hu/E-Syn)
+  > E-Syn: E-Graph Rewriting with Technology-Aware Cost Functions for Logic Synthesis (DAC 2024)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
+  > Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with W...
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [jumerckx/Tamagoyaki](https://github.com/jumerckx/Tamagoyaki)
+  > E-Graphs, natively in MLIR
+
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
   > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
@@ -60,5 +70,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-28 15:10:24 UTC*
+*Last updated at 2026-12-28 16:12:03 UTC*
 *Historical records are stored in the `archive` directory.*
