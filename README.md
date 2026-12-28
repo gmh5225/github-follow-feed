@@ -30,11 +30,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [acheong08/vllm-rce](https://github.com/acheong08/vllm-rce) to [CrackerCat/vllm-rce](https://github.com/CrackerCat/vllm-rce)
   > vLLM v0.35.0 RCE POC
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🚀 👤 [JoasASantos](https://github.com/JoasASantos) Made [JoasASantos/NeuroArtex](https://github.com/JoasASantos/NeuroArtex) public
+  > Autonomous Red Team and Penetration Testing Platform
+
 ### [dword64](https://github.com/dword64)
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
   > Binary Analysis Framework in Rust
 
 
 ---
-*Last updated at 2026-12-28 08:15:53 UTC*
+*Last updated at 2026-12-28 09:15:19 UTC*
 *Historical records are stored in the `archive` directory.*
