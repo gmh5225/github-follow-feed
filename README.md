@@ -48,6 +48,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
   > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
 
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [sisong/tinyuz](https://github.com/sisong/tinyuz)
+  > tiny code & ram requires when decompress on embedded systems,MCU,NB-IoT,...
+
 ### [tiagosiebler](https://github.com/tiagosiebler)
 - 🌟 👤 [tiagosiebler](https://github.com/tiagosiebler) Starred [yrambler2001/seek-thermal-firmware-toolkit](https://github.com/yrambler2001/seek-thermal-firmware-toolkit)
   > Back up, decrypt and patch Seek Thermal camera firmware in your browser over WebUSB, or from the com...
@@ -56,5 +60,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-28 12:15:32 UTC*
+*Last updated at 2026-12-28 13:12:21 UTC*
 *Historical records are stored in the `archive` directory.*
