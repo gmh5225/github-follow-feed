@@ -43,10 +43,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dword64](https://github.com/dword64) Starred [falconre/falcon](https://github.com/falconre/falcon)
   > Binary Analysis Framework in Rust
 
-### [lazyparser](https://github.com/lazyparser)
-- 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/XSAI](https://github.com/OpenXiangShan/XSAI) to [kubuds/XSAI-ZTT](https://github.com/kubuds/XSAI-ZTT)
-  > A fork of Xiangshan for AI
-
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine)
   > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
@@ -64,8 +60,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Aaryan6/ai-video-library](https://github.com/Aaryan6/ai-video-library)
   > Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesiz...
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler)
+  > KAI Scheduler is an open source Kubernetes Native scheduler for AI workloads at large scale
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [skypilot-org/skypilot](https://github.com/skypilot-org/skypilot)
+  > The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI superco...
 
 
 ---
-*Last updated at 2026-12-28 19:08:33 UTC*
+*Last updated at 2026-12-28 20:09:36 UTC*
 *Historical records are stored in the `archive` directory.*
