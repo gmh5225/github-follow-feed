@@ -27,10 +27,16 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [sqlsec/Snapdragon-Hackintosh](https://github.com/sqlsec/Snapdragon-Hackintosh)
   > Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [psychohackers/PhantomDroid](https://github.com/psychohackers/PhantomDroid)
+  > PhantomDroid is a CLI-based, all-in-one Android security assessment framework built in Python, desig...
 
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
   > 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Re...
+
+### [dtcxzyw](https://github.com/dtcxzyw)
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [LodyAI/Lody](https://github.com/LodyAI/Lody)
+  > Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on deskto...
 
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [m1-llie/Revelio](https://github.com/m1-llie/Revelio)
@@ -56,5 +62,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 16:11:46 UTC*
+*Last updated at 2026-12-29 17:09:14 UTC*
 *Historical records are stored in the `archive` directory.*
