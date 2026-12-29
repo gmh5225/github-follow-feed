@@ -46,6 +46,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
   > An experimental fully GPU-based C compiler
 
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [kapetan-io/tiger](https://github.com/kapetan-io/tiger)
+  > Static analyzer enforcing the Tiger Go dialect: tiger check CLI, custom analyzers, and a golangci-li...
+
 ### [killvxk](https://github.com/killvxk)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alex193a/Root-My-Pixel](https://github.com/alex193a/Root-My-Pixel)
   > Jailbreak supported Google Pixel phones with CVE-2026-43499 or CVE-2026-98260
@@ -66,5 +70,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 18:12:56 UTC*
+*Last updated at 2026-12-29 19:08:26 UTC*
 *Historical records are stored in the `archive` directory.*
