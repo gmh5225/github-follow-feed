@@ -47,6 +47,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Lucid-Computing/NemoFlash](https://github.com/Lucid-Computing/NemoFlash)
   > Full end-to-end zero-knowledge proofs of native BF16 inference for NVIDIA Nemotron 3 Ultra (550B-A55...
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
+  > An experimental fully GPU-based C compiler
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
@@ -54,5 +56,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 15:10:14 UTC*
+*Last updated at 2026-12-29 16:11:46 UTC*
 *Historical records are stored in the `archive` directory.*
