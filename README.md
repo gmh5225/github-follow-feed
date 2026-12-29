@@ -10,6 +10,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [joedzado/sceptre](https://github.com/joedzado/sceptre)
   > Single-header C++23 compile-time regular expressions powered by value-level consteval DFA compilatio...
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
   > OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), in...
@@ -72,6 +76,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
   > FTLC is a C and C++ compiler
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2)
+  > The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended...
+
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Lucid-Computing/NemoFlash](https://github.com/Lucid-Computing/NemoFlash)
   > Full end-to-end zero-knowledge proofs of native BF16 inference for NVIDIA Nemotron 3 Ultra (550B-A55...
@@ -84,5 +92,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 22:08:44 UTC*
+*Last updated at 2026-12-29 23:09:59 UTC*
 *Historical records are stored in the `archive` directory.*
