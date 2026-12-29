@@ -9,6 +9,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), in...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Calcium-Ion/AstrLink](https://github.com/Calcium-Ion/AstrLink)
   > A local AI gateway for AI agents, unifying your subscriptions and API providers with smart routing a...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [tw93/Mole](https://github.com/tw93/Mole)
+  > 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, pl...
 
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
@@ -24,5 +26,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 09:12:02 UTC*
+*Last updated at 2026-12-29 10:10:14 UTC*
 *Historical records are stored in the `archive` directory.*
