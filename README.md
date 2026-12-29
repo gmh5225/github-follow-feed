@@ -4,6 +4,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
+  > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
   > OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), in...
@@ -11,6 +15,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A local AI gateway for AI agents, unifying your subscriptions and API providers with smart routing a...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [tw93/Mole](https://github.com/tw93/Mole)
   > 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, pl...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [xyTom/snippai](https://github.com/xyTom/snippai)
+  > Snip Anything Solve Everything​
 
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
@@ -26,5 +32,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 10:10:14 UTC*
+*Last updated at 2026-12-29 11:09:46 UTC*
 *Historical records are stored in the `archive` directory.*
