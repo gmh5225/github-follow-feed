@@ -4,10 +4,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [Cr4sh](https://github.com/Cr4sh)
-- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
-  > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
-
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
   > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
@@ -58,9 +54,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
   > An experimental fully GPU-based C compiler
 
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
+  > An experimental fully GPU-based C compiler
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [rygorous/ryg_rans](https://github.com/rygorous/ryg_rans)
+  > Simple rANS encoder/decoder (arithmetic coding-ish entropy coder).
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [ARM-software/astc-encoder](https://github.com/ARM-software/astc-encoder)
+  > The Arm ASTC Encoder, a compressor command line tool and codec library for the Adaptive Scalable Tex...
+
 ### [patois](https://github.com/patois)
 - 🌟 👤 [patois](https://github.com/patois) Starred [dariuszchynek/maschine-plus-emulator](https://github.com/dariuszchynek/maschine-plus-emulator)
   > Maschine+ emulator for developing and testing system software, drivers and mods. Virtual USB panel, ...
+
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [bonninr/clangwerk](https://github.com/bonninr/clangwerk)
+  > Ultrafast compiling for Clang
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
 
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Lucid-Computing/NemoFlash](https://github.com/Lucid-Computing/NemoFlash)
@@ -74,5 +84,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 21:09:28 UTC*
+*Last updated at 2026-12-29 22:08:44 UTC*
 *Historical records are stored in the `archive` directory.*
