@@ -24,11 +24,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [Esonhugh/claude-code](https://github.com/Esonhugh/claude-code) to [CrackerCat/Esonhugh-claude-code](https://github.com/CrackerCat/Esonhugh-claude-code)
   > World free, clean, no spyware version of Claude Code (Harness/Agent/SDK)
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
+  > OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), in...
+
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
-  > 无限N代反重力破甲 v3.8.24 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久开源，非商业）：分域选帧 + 拒答自救 2.0 + 风控熔断 + 上下行...
+  > 无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Re...
+
+### [ergrelet](https://github.com/ergrelet)
+- 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [m1-llie/Revelio](https://github.com/m1-llie/Revelio)
+  > AI Agent for cost-efficient and trustworthy memory-safety vulnerability detection for large-scale co...
+
+### [wonderzdh](https://github.com/wonderzdh)
+- 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+  > The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier...
 
 
 ---
-*Last updated at 2026-12-29 05:17:37 UTC*
+*Last updated at 2026-12-29 06:18:43 UTC*
 *Historical records are stored in the `archive` directory.*
