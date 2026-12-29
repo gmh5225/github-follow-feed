@@ -11,6 +11,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
   > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [joedzado/sceptre](https://github.com/joedzado/sceptre)
+  > Single-header C++23 compile-time regular expressions powered by value-level consteval DFA compilatio...
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
@@ -21,6 +23,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, pl...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [xyTom/snippai](https://github.com/xyTom/snippai)
   > Snip Anything Solve Everything​
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts)
+  > A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF
 
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
@@ -36,5 +40,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 12:15:09 UTC*
+*Last updated at 2026-12-29 13:10:13 UTC*
 *Historical records are stored in the `archive` directory.*
