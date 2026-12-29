@@ -8,6 +8,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
   > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [dstadulis/morris_worm_source_code_release](https://github.com/dstadulis/morris_worm_source_code_release)
+  > Original 1988 Morris Worm source code — historical archival release from 40C3 / Internet Archive
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Mr-xn/mitmcap-CVE-2026-114015](https://github.com/Mr-xn/mitmcap-CVE-2026-114015)
   > OpenWrt MITM capture proxy PoC for CVE-2026-114015 (Apple libboringssl malformed-leaf fail-open), in...
@@ -32,5 +36,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 11:09:46 UTC*
+*Last updated at 2026-12-29 12:15:09 UTC*
 *Historical records are stored in the `archive` directory.*
