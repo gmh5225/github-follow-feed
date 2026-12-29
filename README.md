@@ -4,8 +4,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
+  > VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and write...
+
 
 ---
-*Last updated at 2026-12-29 01:14:36 UTC*
+*Last updated at 2026-12-29 02:22:36 UTC*
 *Historical records are stored in the `archive` directory.*
