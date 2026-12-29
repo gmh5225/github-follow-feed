@@ -54,6 +54,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alex193a/Root-My-Pixel](https://github.com/alex193a/Root-My-Pixel)
   > Jailbreak supported Google Pixel phones with CVE-2026-43499 or CVE-2026-98260
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
+  > An experimental fully GPU-based C compiler
+
 ### [patois](https://github.com/patois)
 - 🌟 👤 [patois](https://github.com/patois) Starred [dariuszchynek/maschine-plus-emulator](https://github.com/dariuszchynek/maschine-plus-emulator)
   > Maschine+ emulator for developing and testing system software, drivers and mods. Virtual USB panel, ...
@@ -70,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 19:08:26 UTC*
+*Last updated at 2026-12-29 20:10:58 UTC*
 *Historical records are stored in the `archive` directory.*
