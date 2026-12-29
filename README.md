@@ -25,6 +25,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Snip Anything Solve Everything​
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts)
   > A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [sqlsec/Snapdragon-Hackintosh](https://github.com/sqlsec/Snapdragon-Hackintosh)
+  > Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS
 
 ### [WhiteNightShadow](https://github.com/WhiteNightShadow)
 - 🌟 👤 [WhiteNightShadow](https://github.com/WhiteNightShadow) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
@@ -33,6 +35,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [ergrelet](https://github.com/ergrelet)
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [m1-llie/Revelio](https://github.com/m1-llie/Revelio)
   > AI Agent for cost-efficient and trustworthy memory-safety vulnerability detection for large-scale co...
+
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alex193a/Root-My-Pixel](https://github.com/alex193a/Root-My-Pixel)
+  > Jailbreak supported Google Pixel phones with CVE-2026-43499 or CVE-2026-98260
+
+### [patois](https://github.com/patois)
+- 🌟 👤 [patois](https://github.com/patois) Starred [dariuszchynek/maschine-plus-emulator](https://github.com/dariuszchynek/maschine-plus-emulator)
+  > Maschine+ emulator for developing and testing system software, drivers and mods. Virtual USB panel, ...
 
 ### [unbalancedparentheses](https://github.com/unbalancedparentheses)
 - 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Lucid-Computing/NemoFlash](https://github.com/Lucid-Computing/NemoFlash)
@@ -44,5 +54,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-29 14:10:32 UTC*
+*Last updated at 2026-12-29 15:10:14 UTC*
 *Historical records are stored in the `archive` directory.*
