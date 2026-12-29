@@ -34,11 +34,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [m1-llie/Revelio](https://github.com/m1-llie/Revelio)
   > AI Agent for cost-efficient and trustworthy memory-safety vulnerability detection for large-scale co...
 
+### [unbalancedparentheses](https://github.com/unbalancedparentheses)
+- 🌟 👤 [unbalancedparentheses](https://github.com/unbalancedparentheses) Starred [Lucid-Computing/NemoFlash](https://github.com/Lucid-Computing/NemoFlash)
+  > Full end-to-end zero-knowledge proofs of native BF16 inference for NVIDIA Nemotron 3 Ultra (550B-A55...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
   > The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier...
 
 
 ---
-*Last updated at 2026-12-29 13:10:13 UTC*
+*Last updated at 2026-12-29 14:10:32 UTC*
 *Historical records are stored in the `archive` directory.*
