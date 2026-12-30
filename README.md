@@ -55,6 +55,9 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Reusable step libraries for Behave BDD — share, discover and install typed, multilingual step defini...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [behave/behave](https://github.com/behave/behave)
   > BDD, Python style.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [boltbird-ai/awesome-ai-for-manufacturing](https://github.com/boltbird-ai/awesome-ai-for-manufacturing)
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
 
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
@@ -74,6 +77,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alex193a/Root-My-Pixel-Payloads](https://github.com/alex193a/Root-My-Pixel-Payloads)
   > Exploit payloads for Root My Pixel
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [netsec-it/ios-exploit-delivery-tracker](https://github.com/netsec-it/ios-exploit-delivery-tracker)
+  > Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostWave): affected sites...
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
@@ -95,5 +100,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 09:11:38 UTC*
+*Last updated at 2026-12-30 10:10:15 UTC*
 *Historical records are stored in the `archive` directory.*
