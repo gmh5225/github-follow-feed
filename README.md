@@ -67,10 +67,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [mrexodia/point_func](https://github.com/mrexodia/point_func)
   > [Slop] Generator for SMT-hard 64-bit point functions.
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [mitsuhiko/pi-3d-printing](https://github.com/mitsuhiko/pi-3d-printing)
-  > 3D modelling and printing for Bambu Lab printers in Pi Roam: parametric OpenSCAD models with a live ...
-
 ### [holly-hacker](https://github.com/holly-hacker)
 - 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [alyosha-tas/GBAHawk](https://github.com/alyosha-tas/GBAHawk)
   > Gameboy Advance Emulator fork of BizHawk
@@ -138,6 +134,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A modular vulnerability scanner with automatic report generation capabilities.
 - 🍴 👤 [void-stack](https://github.com/void-stack) Forked [CERT-Polska/n6](https://github.com/CERT-Polska/n6) to [void-stack/n6](https://github.com/void-stack/n6)
   > Automated handling of data feeds for security teams
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [mattermost/mattermost](https://github.com/mattermost/mattermost) to [void-stack/mattermost](https://github.com/void-stack/mattermost)
+  > Mattermost is an open source platform for secure collaboration across the entire software developmen...
+
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [sohsatoh/ida-swiftlens](https://github.com/sohsatoh/ida-swiftlens)
+  > IDA Pro plugin that makes Hex-Rays pseudocode for Swift and Objective-C readable
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
@@ -145,5 +147,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 18:12:00 UTC*
+*Last updated at 2026-12-30 19:08:58 UTC*
 *Historical records are stored in the `archive` directory.*
