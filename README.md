@@ -48,6 +48,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [earendil-works/gondolin](https://github.com/earendil-works/gondolin)
   > Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
+  > Android 15 for PlayStation Portal
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [mrexodia/point_func](https://github.com/mrexodia/point_func)
+  > [Slop] Generator for SMT-hard 64-bit point functions.
+
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [MichalStrehovsky/minimaze](https://github.com/MichalStrehovsky/minimaze)
   > 1936 byte game in C#
@@ -62,5 +68,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 06:18:23 UTC*
+*Last updated at 2026-12-30 07:11:38 UTC*
 *Historical records are stored in the `archive` directory.*
