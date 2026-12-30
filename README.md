@@ -61,9 +61,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [pingdotgg/t3code](https://github.com/pingdotgg/t3code) to [funkemunky/t3code](https://github.com/funkemunky/t3code)
   > The best way to control Claude Code, Codex and more from any computer or phone
 
+### [fvrmatteo](https://github.com/fvrmatteo)
+- 🌟 👤 [fvrmatteo](https://github.com/fvrmatteo) Starred [mrexodia/point_func](https://github.com/mrexodia/point_func)
+  > [Slop] Generator for SMT-hard 64-bit point functions.
+
 ### [gakonst](https://github.com/gakonst)
 - 🌟 👤 [gakonst](https://github.com/gakonst) Starred [mitsuhiko/pi-3d-printing](https://github.com/mitsuhiko/pi-3d-printing)
   > 3D modelling and printing for Bambu Lab printers in Pi Roam: parametric OpenSCAD models with a live ...
+
+### [holly-hacker](https://github.com/holly-hacker)
+- 🌟 👤 [holly-hacker](https://github.com/holly-hacker) Starred [alyosha-tas/GBAHawk](https://github.com/alyosha-tas/GBAHawk)
+  > Gameboy Advance Emulator fork of BizHawk
 
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
@@ -83,6 +91,23 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostWave): affected sites...
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [AmaLS367/AmaFloat](https://github.com/AmaLS367/AmaFloat)
   > Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less w...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [zhuzhu-Top/xdec](https://github.com/zhuzhu-Top/xdec)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [simeronAI/marlin](https://github.com/simeronAI/marlin)
+  > Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [everettjf/PocketNT](https://github.com/everettjf/PocketNT)
+  > Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with W...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [mingzi206-gh/AetherHub](https://github.com/mingzi206-gh/AetherHub)
+  > Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vL...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [xerj-team/Gemini-gguf-backdoor-finder](https://github.com/xerj-team/Gemini-gguf-backdoor-finder)
+  > Don’t run gguf files without this check. Many Gemini torrents weights are infected! 
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [backnotprop/pstack](https://github.com/backnotprop/pstack)
+  > Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engi...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [cursor/plugins](https://github.com/cursor/plugins)
+  > Cursor plugin specification and official plugins
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ashhart/HKV](https://github.com/ashhart/HKV)
+  > HorizonKV
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [luke/open-iov-rs](https://github.com/luke/open-iov-rs)
+  > Formally verified (Verus + Kani), VRAM-only Rust vGPU for NVIDIA GA102 (RTX 3090) & GB202 (RTX 5090)...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [chryzsh/CAPHound](https://github.com/chryzsh/CAPHound)
@@ -91,6 +116,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [MichalStrehovsky/minimaze](https://github.com/MichalStrehovsky/minimaze)
   > 1936 byte game in C#
+- 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [rxm7706/local-recipes](https://github.com/rxm7706/local-recipes)
+  > https://rxm7706.github.io/local-recipes/
 
 ### [retep998](https://github.com/retep998)
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [rjaus/awesome-ublacklist](https://github.com/rjaus/awesome-ublacklist)
@@ -100,11 +127,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ri-char](https://github.com/ri-char) Starred [leohearts/fcitx5-agy-voice](https://github.com/leohearts/fcitx5-agy-voice)
   > Context-aware Fcitx5 voice input with Antigravity daemon auto-discovery, Gemini Cloud API fallback, ...
 
+### [void-stack](https://github.com/void-stack)
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [element-hq/element-web](https://github.com/element-hq/element-web) to [void-stack/element-web](https://github.com/void-stack/element-web)
+  > A glossy Matrix collaboration client for the web.
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
   > VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and write...
 
 
 ---
-*Last updated at 2026-12-30 16:11:29 UTC*
+*Last updated at 2026-12-30 17:09:21 UTC*
 *Historical records are stored in the `archive` directory.*
