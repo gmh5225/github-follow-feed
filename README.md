@@ -50,6 +50,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
   > An experimental fully GPU-based C compiler
+- 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [greeAnno/analyze-for-prc-scholar-access-tool](https://github.com/greeAnno/analyze-for-prc-scholar-access-tool)
+  > 本文对一套面向高校的国际学术资源访问通道进行了静态分析与动态实测。研究认为，该系统在未告知最终用户的情况下，对所服务域名的 HTTPS 流量实施集中式解密与重签，构成 TLS 中间人机制，属于未向用户...
 
 ### [extremecoders-re](https://github.com/extremecoders-re)
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [longbridge/nsh](https://github.com/longbridge/nsh)
@@ -130,6 +132,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [void-stack](https://github.com/void-stack)
 - 🍴 👤 [void-stack](https://github.com/void-stack) Forked [element-hq/element-web](https://github.com/element-hq/element-web) to [void-stack/element-web](https://github.com/void-stack/element-web)
   > A glossy Matrix collaboration client for the web.
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [CERT-Polska/mwdb-core](https://github.com/CERT-Polska/mwdb-core) to [void-stack/mwdb-core](https://github.com/void-stack/mwdb-core)
+  > Malware repository component for samples & static configuration with REST API interface.
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) to [void-stack/Artemis](https://github.com/void-stack/Artemis)
+  > A modular vulnerability scanner with automatic report generation capabilities.
+- 🍴 👤 [void-stack](https://github.com/void-stack) Forked [CERT-Polska/n6](https://github.com/CERT-Polska/n6) to [void-stack/n6](https://github.com/void-stack/n6)
+  > Automated handling of data feeds for security teams
 
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
@@ -137,5 +145,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 17:09:21 UTC*
+*Last updated at 2026-12-30 18:12:00 UTC*
 *Historical records are stored in the `archive` directory.*
