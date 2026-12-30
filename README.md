@@ -39,10 +39,26 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [DanMcInerney/robotaskbench](https://github.com/DanMcInerney/robotaskbench)
   > A testbed and benchmark for AI that operates robots. Your AI gets the real robot's controls and sens...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [kirandas-me/squaddive](https://github.com/kirandas-me/squaddive)
+  > You talk. Your agents work in parallel. Open-source AI agents for macOS, each with its own cursor, o...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [sjames/syscribe](https://github.com/sjames/syscribe)
+  > SysMLv2 systems modeling in Markdown + YAML, with a Rust validator, traceability, safety/security an...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [ctasca/spechatch](https://github.com/ctasca/spechatch)
+  > Spec-Driven Development (SDD) incubator, CLI, and MCP server for humans and AI agents — atomic spec ...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo)
+  > Cloud replacement for vacuum robots enabling local-only operation
 
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
   > An experimental fully GPU-based C compiler
+
+### [ioncodes](https://github.com/ioncodes)
+- 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
+  > Android 15 for PlayStation Portal
 
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [earendil-works/gondolin](https://github.com/earendil-works/gondolin)
@@ -62,11 +78,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [rjaus/awesome-ublacklist](https://github.com/rjaus/awesome-ublacklist)
   > Awesome list of uBlacklist subscriptions to block search results from google, bing, duckduckgo.
 
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [kaconAh/zr-airdrop](https://github.com/kaconAh/zr-airdrop)
+  > AirDrop for Nikon ZR C2.00. A bring-your-own-firmware proof of concept for sending JPEGs directly to...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
   > VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and write...
 
 
 ---
-*Last updated at 2026-12-30 07:11:38 UTC*
+*Last updated at 2026-12-30 08:13:53 UTC*
 *Historical records are stored in the `archive` directory.*
