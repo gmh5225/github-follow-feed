@@ -20,6 +20,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [scrapfly/Antibot-Detector](https://github.com/scrapfly/Antibot-Detector)
   >  Real-time detection of anti-bot systems, captchas & fingerprinting techniques. Identifies Cloudflar...
 
+### [Naville](https://github.com/Naville)
+- 🌟 👤 [Naville](https://github.com/Naville) Starred [hm1687/DOAXVV_Server](https://github.com/hm1687/DOAXVV_Server)
+  > 本地搭建的测试项目，克隆后请于24小时内删除，由此造成的后果由你个人全权承担
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [DanMcInerney/robotaskbench](https://github.com/DanMcInerney/robotaskbench)
   > A testbed and benchmark for AI that operates robots. Your AI gets the real robot's controls and sens...
@@ -53,6 +57,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo)
   > Build cross-platform apps in Go with truly native UI
 
+### [funkemunky](https://github.com/funkemunky)
+- 🍴 👤 [funkemunky](https://github.com/funkemunky) Forked [pingdotgg/t3code](https://github.com/pingdotgg/t3code) to [funkemunky/t3code](https://github.com/funkemunky/t3code)
+  > The best way to control Claude Code, Codex and more from any computer or phone
+
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [mitsuhiko/pi-3d-printing](https://github.com/mitsuhiko/pi-3d-printing)
+  > 3D modelling and printing for Bambu Lab printers in Pi Roam: parametric OpenSCAD models with a live ...
+
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
   > Android 15 for PlayStation Portal
@@ -69,6 +81,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [netsec-it/ios-exploit-delivery-tracker](https://github.com/netsec-it/ios-exploit-delivery-tracker)
   > Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostWave): affected sites...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [AmaLS367/AmaFloat](https://github.com/AmaLS367/AmaFloat)
+  > Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less w...
 
 ### [mgeeky](https://github.com/mgeeky)
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [chryzsh/CAPHound](https://github.com/chryzsh/CAPHound)
@@ -82,11 +96,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [rjaus/awesome-ublacklist](https://github.com/rjaus/awesome-ublacklist)
   > Awesome list of uBlacklist subscriptions to block search results from google, bing, duckduckgo.
 
+### [ri-char](https://github.com/ri-char)
+- 🌟 👤 [ri-char](https://github.com/ri-char) Starred [leohearts/fcitx5-agy-voice](https://github.com/leohearts/fcitx5-agy-voice)
+  > Context-aware Fcitx5 voice input with Antigravity daemon auto-discovery, Gemini Cloud API fallback, ...
+
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
   > VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and write...
 
 
 ---
-*Last updated at 2026-12-30 15:09:52 UTC*
+*Last updated at 2026-12-30 16:11:29 UTC*
 *Historical records are stored in the `archive` directory.*
