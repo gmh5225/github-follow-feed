@@ -64,12 +64,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [netsec-it/ios-exploit-delivery-tracker](https://github.com/netsec-it/ios-exploit-delivery-tracker)
   > Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostWave): affected sites...
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
-  > Android 15 for PlayStation Portal
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [mrexodia/point_func](https://github.com/mrexodia/point_func)
-  > [Slop] Generator for SMT-hard 64-bit point functions.
-
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [MichalStrehovsky/minimaze](https://github.com/MichalStrehovsky/minimaze)
   > 1936 byte game in C#
@@ -84,5 +78,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 11:09:50 UTC*
+*Last updated at 2026-12-30 12:15:11 UTC*
 *Historical records are stored in the `archive` directory.*
