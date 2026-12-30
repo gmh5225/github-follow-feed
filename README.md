@@ -24,6 +24,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [hm1687/DOAXVV_Server](https://github.com/hm1687/DOAXVV_Server)
   > 本地搭建的测试项目，克隆后请于24小时内删除，由此造成的后果由你个人全权承担
 
+### [ange-yaghi](https://github.com/ange-yaghi)
+- 🌟 👤 [ange-yaghi](https://github.com/ange-yaghi) Starred [James-SSH/waybar-amdgpu](https://github.com/James-SSH/waybar-amdgpu)
+  > AMD GPU Module implementation
+- 🌟 👤 [ange-yaghi](https://github.com/ange-yaghi) Starred [James-SSH/listen-now](https://github.com/James-SSH/listen-now)
+  > Lightweight discord-plugin and server to show a listening activity on discord
+
 ### [byt3bl33d3r](https://github.com/byt3bl33d3r)
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [DanMcInerney/robotaskbench](https://github.com/DanMcInerney/robotaskbench)
   > A testbed and benchmark for AI that operates robots. Your AI gets the real robot's controls and sens...
@@ -149,5 +155,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 22:09:31 UTC*
+*Last updated at 2026-12-30 23:09:24 UTC*
 *Historical records are stored in the `archive` directory.*
