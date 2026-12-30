@@ -12,10 +12,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [LongSoft/UEFITool](https://github.com/LongSoft/UEFITool)
   > UEFI firmware image viewer and editor
 
-### [MaddyOff](https://github.com/MaddyOff)
-- 🍴 👤 [MaddyOff](https://github.com/MaddyOff) Forked [anomalyco/blood](https://github.com/anomalyco/blood) to [MaddyOff/blood](https://github.com/MaddyOff/blood)
-  > A stupidly fast language for building anything.
-
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [scrapfly/Antibot-Detector](https://github.com/scrapfly/Antibot-Detector)
   >  Real-time detection of anti-bot systems, captchas & fingerprinting techniques. Identifies Cloudflar...
@@ -78,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 12:15:11 UTC*
+*Last updated at 2026-12-30 13:10:03 UTC*
 *Historical records are stored in the `archive` directory.*
