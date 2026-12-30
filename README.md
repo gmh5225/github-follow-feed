@@ -47,6 +47,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
   > An experimental fully GPU-based C compiler
 
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [longbridge/nsh](https://github.com/longbridge/nsh)
+  > Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in ...
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [nsgo-dev/nsgo](https://github.com/nsgo-dev/nsgo)
+  > Build cross-platform apps in Go with truly native UI
+
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
   > Android 15 for PlayStation Portal
@@ -82,5 +88,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 14:11:27 UTC*
+*Last updated at 2026-12-30 15:09:52 UTC*
 *Historical records are stored in the `archive` directory.*
