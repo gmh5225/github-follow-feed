@@ -51,6 +51,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > A stupidly fast language for building anything.
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo)
   > Cloud replacement for vacuum robots enabling local-only operation
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [MathiasPaulenko/behave-steplib](https://github.com/MathiasPaulenko/behave-steplib)
+  > Reusable step libraries for Behave BDD — share, discover and install typed, multilingual step defini...
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [behave/behave](https://github.com/behave/behave)
+  > BDD, Python style.
 
 ### [dtcxzyw](https://github.com/dtcxzyw)
 - 🌟 👤 [dtcxzyw](https://github.com/dtcxzyw) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
@@ -63,6 +67,13 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [earendil-works/gondolin](https://github.com/earendil-works/gondolin)
   > Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox
+
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ul0gic/glibc-cve-2026-136270](https://github.com/ul0gic/glibc-cve-2026-136270)
+  > Read-only check for the glibc OUTPUT_CHARSET root bug (CVE-2026-136270), locally or across hosts ove...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [alex193a/Root-My-Pixel-Payloads](https://github.com/alex193a/Root-My-Pixel-Payloads)
+  > Exploit payloads for Root My Pixel
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
@@ -78,15 +89,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [rjaus/awesome-ublacklist](https://github.com/rjaus/awesome-ublacklist)
   > Awesome list of uBlacklist subscriptions to block search results from google, bing, duckduckgo.
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [kaconAh/zr-airdrop](https://github.com/kaconAh/zr-airdrop)
-  > AirDrop for Nikon ZR C2.00. A bring-your-own-firmware proof of concept for sending JPEGs directly to...
-
 ### [wonderzdh](https://github.com/wonderzdh)
 - 🌟 👤 [wonderzdh](https://github.com/wonderzdh) Starred [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
   > VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and write...
 
 
 ---
-*Last updated at 2026-12-30 08:13:53 UTC*
+*Last updated at 2026-12-30 09:11:38 UTC*
 *Historical records are stored in the `archive` directory.*
