@@ -8,6 +8,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [LongSoft/UEFITool](https://github.com/LongSoft/UEFITool)
   > UEFI firmware image viewer and editor
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [scrapfly/Antibot-Detector](https://github.com/scrapfly/Antibot-Detector)
+  >  Real-time detection of anti-bot systems, captchas & fingerprinting techniques. Identifies Cloudflar...
+
 ### [jtriley2p](https://github.com/jtriley2p)
 - 🌟 👤 [jtriley2p](https://github.com/jtriley2p) Starred [earendil-works/gondolin](https://github.com/earendil-works/gondolin)
   > Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox
@@ -30,5 +34,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 04:12:44 UTC*
+*Last updated at 2026-12-30 05:11:29 UTC*
 *Historical records are stored in the `archive` directory.*
