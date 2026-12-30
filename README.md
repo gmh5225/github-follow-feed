@@ -116,6 +116,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > 1936 byte game in C#
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [rxm7706/local-recipes](https://github.com/rxm7706/local-recipes)
   > https://rxm7706.github.io/local-recipes/
+- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/staged-recipes](https://github.com/conda-forge/staged-recipes) to [praeclarum/staged-recipes](https://github.com/praeclarum/staged-recipes)
+  > A place to submit conda recipes before they become fully fledged conda-forge feedstocks
 
 ### [retep998](https://github.com/retep998)
 - 🌟 👤 [retep998](https://github.com/retep998) Starred [rjaus/awesome-ublacklist](https://github.com/rjaus/awesome-ublacklist)
@@ -147,5 +149,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 19:08:58 UTC*
+*Last updated at 2026-12-30 20:10:48 UTC*
 *Historical records are stored in the `archive` directory.*
