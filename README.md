@@ -12,6 +12,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [LongSoft/UEFITool](https://github.com/LongSoft/UEFITool)
   > UEFI firmware image viewer and editor
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [JoasASantos/ioaa-x](https://github.com/JoasASantos/ioaa-x)
+  > Reference implementation of Indicators of Agentic Attack (IoAA) and the IoAA-X interchange format. C...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [scrapfly/Antibot-Detector](https://github.com/scrapfly/Antibot-Detector)
   >  Real-time detection of anti-bot systems, captchas & fingerprinting techniques. Identifies Cloudflar...
@@ -60,6 +64,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [killvxk](https://github.com/killvxk) Starred [netsec-it/ios-exploit-delivery-tracker](https://github.com/netsec-it/ios-exploit-delivery-tracker)
   > Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostWave): affected sites...
 
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [chryzsh/CAPHound](https://github.com/chryzsh/CAPHound)
+  > Export Entra ID Conditional Access policies from roadrecon to BloodHound OpenGraph
+
 ### [praeclarum](https://github.com/praeclarum)
 - 🌟 👤 [praeclarum](https://github.com/praeclarum) Starred [MichalStrehovsky/minimaze](https://github.com/MichalStrehovsky/minimaze)
   > 1936 byte game in C#
@@ -74,5 +82,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-30 13:10:03 UTC*
+*Last updated at 2026-12-30 14:11:27 UTC*
 *Historical records are stored in the `archive` directory.*
