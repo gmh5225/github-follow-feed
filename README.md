@@ -72,7 +72,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
   > Cinematic launch films and motion design from code, directed by your coding agent.
 
+### [wesmar](https://github.com/wesmar)
+- 🌟 👤 [wesmar](https://github.com/wesmar) Starred [R3n3r0/checkmate-core](https://github.com/R3n3r0/checkmate-core)
+  > Continuous vulnerability scanning you extend yourself — open core (AGPL-3.0)
+
 
 ---
-*Last updated at 2026-12-31 19:08:25 UTC*
+*Last updated at 2026-12-31 20:10:11 UTC*
 *Historical records are stored in the `archive` directory.*
