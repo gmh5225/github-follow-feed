@@ -40,7 +40,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [TakWolf/ark-pixel-font](https://github.com/TakWolf/ark-pixel-font)
   > 开源的泛拉丁与泛中日韩像素字体，黑体风格
 
+### [chfast](https://github.com/chfast)
+- 🍴 👤 [chfast](https://github.com/chfast) Forked [CodSpeedHQ/valgrind-codspeed](https://github.com/CodSpeedHQ/valgrind-codspeed) to [chfast/valgrind-codspeed](https://github.com/chfast/valgrind-codspeed)
+  > A fork of Valgrind adding functionality required to enhance results provided by CodSpeed
+
+### [mgeeky](https://github.com/mgeeky)
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [danielcuthbert/SandboxCheckr](https://github.com/danielcuthbert/SandboxCheckr)
+  > Sandboxing is easy,” they said. So we built one, put untrusted code inside, and checked whether it a...
+- 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [ZephrFish/StairGate](https://github.com/ZephrFish/StairGate)
+  > Run coding agents such as Claude Code and Codex without giving them your machine
+
 
 ---
-*Last updated at 2026-12-31 11:09:38 UTC*
+*Last updated at 2026-12-31 12:15:02 UTC*
 *Historical records are stored in the `archive` directory.*
