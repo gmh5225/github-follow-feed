@@ -71,6 +71,18 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zfi2/segfuck](https://github.com/zfi2/segfuck)
   > decompilers hate this one simple trick
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
+  > a setup to make reading clanker output not induce aneurysm.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [0x90sh/pretend](https://github.com/0x90sh/pretend)
+  > A powerful emulator for reverse engineering, built for agents.
+
+### [mytechnotalent](https://github.com/mytechnotalent)
+- 🚀 👤 [mytechnotalent](https://github.com/mytechnotalent) Made [mytechnotalent/FighterVex-W](https://github.com/mytechnotalent/FighterVex-W) public
+  > FighterVex is a pure x64 Assembly Language engine utilizing DOOM WADs for Windows.
+
+### [odzhan](https://github.com/odzhan)
+- 🌟 👤 [odzhan](https://github.com/odzhan) Starred [meta/openzl](https://github.com/meta/openzl)
+  > A novel take on lossless data compression
 
 ### [praeclarum](https://github.com/praeclarum)
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/skillsctl-feedstock](https://github.com/conda-forge/skillsctl-feedstock) to [praeclarum/skillsctl-feedstock](https://github.com/praeclarum/skillsctl-feedstock)
@@ -92,5 +104,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-31 22:09:27 UTC*
+*Last updated at 2026-12-31 23:09:11 UTC*
 *Historical records are stored in the `archive` directory.*
