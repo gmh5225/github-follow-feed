@@ -20,7 +20,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
   > Infinite Gen N · Antigravity Armor v4.0.5 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
 
+### [lazyparser](https://github.com/lazyparser)
+- 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/AME_gem5](https://github.com/OpenXiangShan/AME_gem5) to [kubuds/AME_gem5_kubuds](https://github.com/kubuds/AME_gem5_kubuds)
+
 
 ---
-*Last updated at 2026-12-31 03:12:50 UTC*
+*Last updated at 2026-12-31 04:12:35 UTC*
 *Historical records are stored in the `archive` directory.*
