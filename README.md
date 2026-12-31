@@ -38,10 +38,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub)
   > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
 
-### [lazyparser](https://github.com/lazyparser)
-- 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/AME_gem5](https://github.com/OpenXiangShan/AME_gem5) to [kubuds/AME_gem5_kubuds](https://github.com/kubuds/AME_gem5_kubuds)
-
 
 ---
-*Last updated at 2026-12-31 08:14:12 UTC*
+*Last updated at 2026-12-31 09:11:32 UTC*
 *Historical records are stored in the `archive` directory.*
