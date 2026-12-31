@@ -48,7 +48,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
   > ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove region restr...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
-  > Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
+  > 无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub)
   > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [TakWolf/ark-pixel-font](https://github.com/TakWolf/ark-pixel-font)
@@ -67,6 +67,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zfi2/segfuck](https://github.com/zfi2/segfuck)
+  > decompilers hate this one simple trick
 
 ### [praeclarum](https://github.com/praeclarum)
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/skillsctl-feedstock](https://github.com/conda-forge/skillsctl-feedstock) to [praeclarum/skillsctl-feedstock](https://github.com/praeclarum/skillsctl-feedstock)
@@ -88,5 +92,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-31 21:09:04 UTC*
+*Last updated at 2026-12-31 22:09:27 UTC*
 *Historical records are stored in the `archive` directory.*
