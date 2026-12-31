@@ -64,9 +64,19 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [ZephrFish/StairGate](https://github.com/ZephrFish/StairGate)
   > Run coding agents such as Claude Code and Codex without giving them your machine
 
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
+  > a setup to make reading clanker output not induce aneurysm.
+
 ### [praeclarum](https://github.com/praeclarum)
 - 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/skillsctl-feedstock](https://github.com/conda-forge/skillsctl-feedstock) to [praeclarum/skillsctl-feedstock](https://github.com/praeclarum/skillsctl-feedstock)
   > A conda-smithy repository for skillsctl.
+
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [NJannasch/unkernel-rs](https://github.com/NJannasch/unkernel-rs)
+  > Embeddable Linux micro-VM sandbox for AI agents, Python & Rust — zero Docker, zero KVM, zero root (W...
 
 ### [swisskyrepo](https://github.com/swisskyrepo)
 - 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
@@ -78,5 +88,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-31 20:10:11 UTC*
+*Last updated at 2026-12-31 21:09:04 UTC*
 *Historical records are stored in the `archive` directory.*
