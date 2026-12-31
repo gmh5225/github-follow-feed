@@ -4,11 +4,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [stageinc/vespin](https://github.com/stageinc/vespin)
-  > An open-source Slack-style workspace for coding agents, with long-lived manager agents and a decisio...
+### [Ben-Lichtman](https://github.com/Ben-Lichtman)
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [helsing-ai/sophron-rtos](https://github.com/helsing-ai/sophron-rtos)
+  > A static, isolated task executor for safety-related microcontrollers.
+
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
+  > ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove region restr...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
+  > Infinite Gen N · Antigravity Armor v4.0.5 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
 
 
 ---
-*Last updated at 2026-12-31 01:11:18 UTC*
+*Last updated at 2026-12-31 02:14:53 UTC*
 *Historical records are stored in the `archive` directory.*
