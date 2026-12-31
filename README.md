@@ -14,6 +14,20 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
   > A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
+  > XHS Android 9.57.0 纯 Python 全栈协议算法实现、配套文档与可视化控制台
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [colombo-77/Trapman](https://github.com/colombo-77/Trapman) to [CrackerCat/Trapman](https://github.com/CrackerCat/Trapman)
+  > Endless honeypot maze for AI attack agents
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [kanseijo/rkp-toolkit](https://github.com/kanseijo/rkp-toolkit) to [CrackerCat/rkp-toolkit](https://github.com/CrackerCat/rkp-toolkit)
+  > Request a remote key provisioning certificate from Google via the device’s RKP HAL and package it as...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [DGGK2333/RKP-CN-Bypass](https://github.com/DGGK2333/RKP-CN-Bypass) to [CrackerCat/RKP-CN-Bypass](https://github.com/CrackerCat/RKP-CN-Bypass)
+  > 绕过小米国行 ROM keystore2 的 CN-skip-RKP 补丁，让 rkp_only 机型恢复 Key Attestation / Play Integrity。Magisk / Kern...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [FatBrother1/CVE-2026-97935-f171](https://github.com/FatBrother1/CVE-2026-97935-f171) to [CrackerCat/CVE-2026-97935-f171](https://github.com/CrackerCat/CVE-2026-97935-f171)
+  > CVE-2026-97935 + 99163 f171 (HONOR PTP-AN70, 6.6.118-gf171) enforcing=1 temporary root: tracefs hist...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [wulu007/shumei-bypass](https://github.com/wulu007/shumei-bypass) to [CrackerCat/shumei-bypass](https://github.com/CrackerCat/shumei-bypass)
+  > A Python library for reverse engineering and bypassing Shumei(数美) CAPTCHA
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
   > ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove region restr...
@@ -25,5 +39,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-31 04:12:35 UTC*
+*Last updated at 2026-12-31 05:11:24 UTC*
 *Historical records are stored in the `archive` directory.*
