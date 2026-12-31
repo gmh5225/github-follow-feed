@@ -32,12 +32,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
   > ⚡ The Best 1-Click Fixer for Google Antigravity: Bypass Region Lock & Sanctions. Remove region restr...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [Minglink/Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak)
-  > Infinite Gen N · Antigravity Armor v4.0.5 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
+  > Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub)
+  > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
 
 ### [lazyparser](https://github.com/lazyparser)
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/AME_gem5](https://github.com/OpenXiangShan/AME_gem5) to [kubuds/AME_gem5_kubuds](https://github.com/kubuds/AME_gem5_kubuds)
 
 
 ---
-*Last updated at 2026-12-31 05:11:24 UTC*
+*Last updated at 2026-12-31 06:18:54 UTC*
 *Historical records are stored in the `archive` directory.*
