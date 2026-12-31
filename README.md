@@ -13,6 +13,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 - 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
   > A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+- 🌟 👤 [Ben-Lichtman](https://github.com/Ben-Lichtman) Starred [minimaxir/qoolr](https://github.com/minimaxir/qoolr)
+  > QR-like color codes that hold kilobytes and survive photos, damage and cropping.
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
@@ -39,11 +41,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [lazyparser](https://github.com/lazyparser)
 - 🍴 👤 [lazyparser](https://github.com/lazyparser) Forked [OpenXiangShan/AME_gem5](https://github.com/OpenXiangShan/AME_gem5) to [kubuds/AME_gem5_kubuds](https://github.com/kubuds/AME_gem5_kubuds)
 
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [steelbrain/rootstock](https://github.com/steelbrain/rootstock)
-  > Rootstock is a general-purpose way to run arm64 and arm64e software on CPUs that can't run it by the...
-
 
 ---
-*Last updated at 2026-12-31 07:11:22 UTC*
+*Last updated at 2026-12-31 08:14:12 UTC*
 *Historical records are stored in the `archive` directory.*
