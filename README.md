@@ -37,8 +37,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Infinite Gen N · Antigravity Armor v4.0.6 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engi...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub)
   > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [TakWolf/ark-pixel-font](https://github.com/TakWolf/ark-pixel-font)
+  > 开源的泛拉丁与泛中日韩像素字体，黑体风格
 
 
 ---
-*Last updated at 2026-12-31 10:10:25 UTC*
+*Last updated at 2026-12-31 11:09:38 UTC*
 *Historical records are stored in the `archive` directory.*
