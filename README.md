@@ -58,11 +58,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [ZephrFish/StairGate](https://github.com/ZephrFish/StairGate)
   > Run coding agents such as Claude Code and Codex without giving them your machine
 
-### [mrexodia](https://github.com/mrexodia)
-- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) to [mrexodia/NemoChonk-Engine](https://github.com/mrexodia/NemoChonk-Engine)
-  > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
+### [praeclarum](https://github.com/praeclarum)
+- 🍴 👤 [praeclarum](https://github.com/praeclarum) Forked [conda-forge/skillsctl-feedstock](https://github.com/conda-forge/skillsctl-feedstock) to [praeclarum/skillsctl-feedstock](https://github.com/praeclarum/skillsctl-feedstock)
+  > A conda-smithy repository for skillsctl.
 
 
 ---
-*Last updated at 2026-12-31 14:10:26 UTC*
+*Last updated at 2026-12-31 15:09:42 UTC*
 *Historical records are stored in the `archive` directory.*
