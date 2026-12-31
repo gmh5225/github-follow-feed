@@ -20,6 +20,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [xoreaxeaxeax/skitter-creek-bath-salts](https://github.com/xoreaxeaxeax/skitter-creek-bath-salts)
   > Unlocking _everything_ on the CPU with DRAM scrambling
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [dobin/AllTheProcInj](https://github.com/dobin/AllTheProcInj)
+  > Process Injection Techniques Testing
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
   > XHS Android 9.57.0 纯 Python 全栈协议算法实现、配套文档与可视化控制台
@@ -54,7 +58,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [mgeeky](https://github.com/mgeeky) Starred [ZephrFish/StairGate](https://github.com/ZephrFish/StairGate)
   > Run coding agents such as Claude Code and Codex without giving them your machine
 
+### [mrexodia](https://github.com/mrexodia)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [MiaAI-Lab/NemoChonk-Engine](https://github.com/MiaAI-Lab/NemoChonk-Engine) to [mrexodia/NemoChonk-Engine](https://github.com/mrexodia/NemoChonk-Engine)
+  > Run NemoChonk Nano and Flash on your Sparks or RTX PRO 6000
+
 
 ---
-*Last updated at 2026-12-31 13:09:51 UTC*
+*Last updated at 2026-12-31 14:10:26 UTC*
 *Historical records are stored in the `archive` directory.*
