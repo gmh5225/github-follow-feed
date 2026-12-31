@@ -23,6 +23,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [Cracked5pider](https://github.com/Cracked5pider)
 - 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [dobin/AllTheProcInj](https://github.com/dobin/AllTheProcInj)
   > Process Injection Techniques Testing
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
 
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [3441293738/xhs-doc-V9.57.0](https://github.com/3441293738/xhs-doc-V9.57.0) to [CrackerCat/xhs-doc-V9.57.0](https://github.com/CrackerCat/xhs-doc-V9.57.0)
@@ -37,6 +39,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > CVE-2026-97935 + 99163 f171 (HONOR PTP-AN70, 6.6.118-gf171) enforcing=1 temporary root: tracefs hist...
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [wulu007/shumei-bypass](https://github.com/wulu007/shumei-bypass) to [CrackerCat/shumei-bypass](https://github.com/CrackerCat/shumei-bypass)
   > A Python library for reverse engineering and bypassing Shumei(数美) CAPTCHA
+
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [rubixcube6/blasto-decomp](https://github.com/rubixcube6/blasto-decomp)
+  > Matching decompilation of Blasto (PlayStation, 1998). Bring your own disc and SDK.
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dalroot/antigravity-cleaner](https://github.com/dalroot/antigravity-cleaner)
@@ -68,5 +74,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2026-12-31 17:09:37 UTC*
+*Last updated at 2026-12-31 18:11:58 UTC*
 *Historical records are stored in the `archive` directory.*
