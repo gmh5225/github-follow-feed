@@ -4,8 +4,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [stageinc/vespin](https://github.com/stageinc/vespin)
+  > An open-source Slack-style workspace for coding agents, with long-lived manager agents and a decisio...
+
 
 ---
-*Last updated at 2026-12-31 00:26:55 UTC*
+*Last updated at 2026-12-31 01:11:18 UTC*
 *Historical records are stored in the `archive` directory.*
