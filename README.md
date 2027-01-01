@@ -4,8 +4,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
-Tracked users have no public activity today that matches the filter criteria.
+### [pgoodman](https://github.com/pgoodman)
+- 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [withzombies/finch-lang](https://github.com/withzombies/finch-lang)
+  > Finch is a compiled native application language with Go-style lightweight green threads and Swift-st...
+
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [exoharness/firecracker-macos](https://github.com/exoharness/firecracker-macos)
+  > Firecracker as a native macOS process on Apple Silicon, for development
+
 
 ---
-*Last updated at 2027-01-01 01:11:23 UTC*
+*Last updated at 2027-01-01 02:14:59 UTC*
 *Historical records are stored in the `archive` directory.*
