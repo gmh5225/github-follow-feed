@@ -28,6 +28,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 ### [JoasASantos](https://github.com/JoasASantos)
 - 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)
   > Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered t...
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [affaan-m/ECC](https://github.com/affaan-m/ECC)
+  > The agent harness performance optimization system. Skills, instincts, memory, security, and research...
 
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [zzzgydi/verge](https://github.com/zzzgydi/verge)
@@ -47,6 +49,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [eteran](https://github.com/eteran) Starred [SimHacker/micropolis](https://github.com/SimHacker/micropolis)
   > Automatically exported from code.google.com/p/micropolis
 
+### [extremecoders-re](https://github.com/extremecoders-re)
+- 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [t8y2/motty](https://github.com/t8y2/motty)
+  > SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on V...
+
+### [gakonst](https://github.com/gakonst)
+- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [idlehandsdev/the-bell](https://github.com/idlehandsdev/the-bell)
+  > A Muon Detecting Christmas Ornament that rings a bell every time it sees one.
+
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
@@ -65,5 +75,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 18:11:33 UTC*
+*Last updated at 2027-01-01 19:08:13 UTC*
 *Historical records are stored in the `archive` directory.*
