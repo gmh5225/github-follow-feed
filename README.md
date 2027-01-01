@@ -8,6 +8,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader)
   > Visit http://slimbootloader.github.io for documentation
 
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader)
+  > Visit http://slimbootloader.github.io for documentation
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+
 ### [CrackerCat](https://github.com/CrackerCat)
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub) to [CrackerCat/WebDecryptHub](https://github.com/CrackerCat/WebDecryptHub)
   > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
@@ -53,10 +59,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [extremecoders-re](https://github.com/extremecoders-re) Starred [t8y2/motty](https://github.com/t8y2/motty)
   > SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on V...
 
-### [gakonst](https://github.com/gakonst)
-- 🌟 👤 [gakonst](https://github.com/gakonst) Starred [idlehandsdev/the-bell](https://github.com/idlehandsdev/the-bell)
-  > A Muon Detecting Christmas Ornament that rings a bell every time it sees one.
-
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
@@ -75,5 +77,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 19:08:13 UTC*
+*Last updated at 2027-01-01 20:09:52 UTC*
 *Historical records are stored in the `archive` directory.*
