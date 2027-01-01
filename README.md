@@ -4,9 +4,15 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Cr4sh](https://github.com/Cr4sh)
+- 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader)
+  > Visit http://slimbootloader.github.io for documentation
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [zzzgydi/verge](https://github.com/zzzgydi/verge)
   > A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) ...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [CXBOM/cxbom-reference](https://github.com/CXBOM/cxbom-reference)
+  > CxBOM reference implementation: MCP tool-definition pinning proxy and Context Bill of Materials emit...
 
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
@@ -24,7 +30,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [simonw](https://github.com/simonw) Starred [exoharness/firecracker-macos](https://github.com/exoharness/firecracker-macos)
   > Firecracker as a native macOS process on Apple Silicon, for development
 
+### [swisskyrepo](https://github.com/swisskyrepo)
+- 🌟 👤 [swisskyrepo](https://github.com/swisskyrepo) Starred [itsneeku/sv-chain](https://github.com/itsneeku/sv-chain)
+  > load kaiHEN through pokemon Scarlet and Violet
+
 
 ---
-*Last updated at 2027-01-01 10:10:18 UTC*
+*Last updated at 2027-01-01 11:09:27 UTC*
 *Historical records are stored in the `archive` directory.*
