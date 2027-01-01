@@ -63,13 +63,17 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
-  > Skills for Designers and Engineers.
+### [mrexodia](https://github.com/mrexodia)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [rofl0r/microsocks](https://github.com/rofl0r/microsocks) to [mrexodia/microsocks](https://github.com/mrexodia/microsocks)
+  > tiny, portable SOCKS5 server with very moderate resource usage
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [withzombies/finch-lang](https://github.com/withzombies/finch-lang)
   > Finch is a compiled native application language with Go-style lightweight green threads and Swift-st...
+
+### [pwntester](https://github.com/pwntester)
+- 🍴 👤 [pwntester](https://github.com/pwntester) Forked [DawidSu/hass-shelly-schedule](https://github.com/DawidSu/hass-shelly-schedule) to [pwntester/hass-shelly-schedule](https://github.com/pwntester/hass-shelly-schedule)
+  > Home Assistant Integration: Shelly Schedules verwalten direkt aus HA heraus (Gen1/Gen2/Gen3)
 
 ### [simonw](https://github.com/simonw)
 - 🌟 👤 [simonw](https://github.com/simonw) Starred [exoharness/firecracker-macos](https://github.com/exoharness/firecracker-macos)
@@ -77,5 +81,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 21:08:30 UTC*
+*Last updated at 2027-01-01 22:09:06 UTC*
 *Historical records are stored in the `archive` directory.*
