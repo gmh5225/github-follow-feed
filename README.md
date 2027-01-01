@@ -25,6 +25,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yzddmr6/TurnipMetal](https://github.com/yzddmr6/TurnipMetal) to [CrackerCat/TurnipMetal](https://github.com/CrackerCat/TurnipMetal)
   > Apple's Metal, native on Qualcomm Adreno GPUs: user-space driver, shader compiler and the scheduling...
 
+### [JoasASantos](https://github.com/JoasASantos)
+- 🌟 👤 [JoasASantos](https://github.com/JoasASantos) Starred [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)
+  > Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered t...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [zzzgydi/verge](https://github.com/zzzgydi/verge)
   > A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) ...
@@ -39,6 +43,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [classic130](https://github.com/classic130) Forked [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270) to [classic130/CVE-2026-136270](https://github.com/classic130/CVE-2026-136270)
   > CVE-2026-136270 / GLIBC-SA-2026-0033 local root exploit kit
 
+### [eteran](https://github.com/eteran)
+- 🌟 👤 [eteran](https://github.com/eteran) Starred [SimHacker/micropolis](https://github.com/SimHacker/micropolis)
+  > Automatically exported from code.google.com/p/micropolis
+
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
@@ -51,10 +59,6 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [withzombies/finch-lang](https://github.com/withzombies/finch-lang)
   > Finch is a compiled native application language with Go-style lightweight green threads and Swift-st...
 
-### [rui314](https://github.com/rui314)
-- 🍴 👤 [rui314](https://github.com/rui314) Forked [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) to [rui314/winget-pkgs](https://github.com/rui314/winget-pkgs)
-  > The Microsoft community Windows Package Manager manifest repository
-
 ### [simonw](https://github.com/simonw)
 - 🌟 👤 [simonw](https://github.com/simonw) Starred [exoharness/firecracker-macos](https://github.com/exoharness/firecracker-macos)
   > Firecracker as a native macOS process on Apple Silicon, for development
@@ -65,5 +69,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 14:11:05 UTC*
+*Last updated at 2027-01-01 15:09:45 UTC*
 *Historical records are stored in the `archive` directory.*
