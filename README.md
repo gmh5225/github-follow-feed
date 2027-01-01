@@ -8,15 +8,40 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader)
   > Visit http://slimbootloader.github.io for documentation
 
+### [CrackerCat](https://github.com/CrackerCat)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [decrypthub/WebDecryptHub](https://github.com/decrypthub/WebDecryptHub) to [CrackerCat/WebDecryptHub](https://github.com/CrackerCat/WebDecryptHub)
+  > AI-Agent browser forensics & reverse-engineering MCP/CLI · 面向 AI Agent 的浏览器取证与逆向分析运行时
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [oz9un/CVE-2026-136270](https://github.com/oz9un/CVE-2026-136270) to [CrackerCat/CVE-2026-136270](https://github.com/CrackerCat/CVE-2026-136270)
+  > CVE-2026-136270 / GLIBC-SA-2026-0033 local root exploit kit
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [ZephrFish/StairGate](https://github.com/ZephrFish/StairGate) to [CrackerCat/StairGate](https://github.com/CrackerCat/StairGate)
+  > Run coding agents such as Claude Code and Codex without giving them your machine
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [everettjf/InkDroid](https://github.com/everettjf/InkDroid) to [CrackerCat/InkDroid](https://github.com/CrackerCat/InkDroid)
+  > Run the original Kindle Home, Library and reader natively on compatible Android phones. No root or Q...
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [dobin/AllTheProcInj](https://github.com/dobin/AllTheProcInj) to [CrackerCat/AllTheProcInj](https://github.com/CrackerCat/AllTheProcInj)
+  > Process Injection Techniques Testing
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [hax0r31337/vuln-driver-acfilter64](https://github.com/hax0r31337/vuln-driver-acfilter64) to [CrackerCat/vuln-driver-acfilter64](https://github.com/CrackerCat/vuln-driver-acfilter64)
+  > AcFilter64, a vulnerable kernel level anticheat driver, part of NetEase ACSDK
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [19h/ida-bun-aot-loader](https://github.com/19h/ida-bun-aot-loader) to [CrackerCat/ida-bun-aot-loader](https://github.com/CrackerCat/ida-bun-aot-loader)
+- 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [yzddmr6/TurnipMetal](https://github.com/yzddmr6/TurnipMetal) to [CrackerCat/TurnipMetal](https://github.com/CrackerCat/TurnipMetal)
+  > Apple's Metal, native on Qualcomm Adreno GPUs: user-space driver, shader compiler and the scheduling...
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [zzzgydi/verge](https://github.com/zzzgydi/verge)
   > A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) ...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [CXBOM/cxbom-reference](https://github.com/CXBOM/cxbom-reference)
   > CxBOM reference implementation: MCP tool-definition pinning proxy and Context Bill of Materials emit...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard)
+  > A Claude skill that turns a vibecoded dashboard into one that looks designed.
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)
+  > Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles...
 
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
   > a setup to make reading clanker output not induce aneurysm.
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
+  > Skills for Designers and Engineers.
 
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [withzombies/finch-lang](https://github.com/withzombies/finch-lang)
@@ -36,5 +61,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 11:09:27 UTC*
+*Last updated at 2027-01-01 12:15:06 UTC*
 *Historical records are stored in the `archive` directory.*
