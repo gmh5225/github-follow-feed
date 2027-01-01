@@ -4,6 +4,14 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 ## Today's Activity
 
+### [Mr-xn](https://github.com/Mr-xn)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [zzzgydi/verge](https://github.com/zzzgydi/verge)
+  > A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) ...
+
+### [ioncodes](https://github.com/ioncodes)
+- 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [daaximus/writebetter](https://github.com/daaximus/writebetter)
+  > a setup to make reading clanker output not induce aneurysm.
+
 ### [pgoodman](https://github.com/pgoodman)
 - 🌟 👤 [pgoodman](https://github.com/pgoodman) Starred [withzombies/finch-lang](https://github.com/withzombies/finch-lang)
   > Finch is a compiled native application language with Go-style lightweight green threads and Swift-st...
@@ -18,5 +26,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-01 09:11:55 UTC*
+*Last updated at 2027-01-01 10:10:18 UTC*
 *Historical records are stored in the `archive` directory.*
