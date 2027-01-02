@@ -22,8 +22,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [y1297053372/magpie-capy-bridge](https://github.com/y1297053372/magpie-capy-bridge) to [Mr-xn/magpie-capy-bridge](https://github.com/Mr-xn/magpie-capy-bridge)
   > Magpie 的 Capy AI 供应商插件：独创原生设备隧道 + 原生工具协议 + 占位 MCP 动态桥接（免提示词工具表与代码块模拟），以及跨 Agent 自动换短线程 + 云端压缩续流的全链路压...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [SuInk/snowremote](https://github.com/SuInk/snowremote)
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
+  > Endless honeypot maze for AI attack agents
 
 
 ---
-*Last updated at 2027-01-02 06:15:48 UTC*
+*Last updated at 2027-01-02 07:09:44 UTC*
 *Historical records are stored in the `archive` directory.*
