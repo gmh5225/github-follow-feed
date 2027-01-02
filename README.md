@@ -32,14 +32,12 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Bug bounty focused JavaScript security analysis for crawling web assets, source maps, and secret dis...
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [ichitaso/Regitela](https://github.com/ichitaso/Regitela)
   > A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.
+- 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [wellmade-play/kimi-jailbreak-proxy](https://github.com/wellmade-play/kimi-jailbreak-proxy) to [Mr-xn/kimi-jailbreak-proxy](https://github.com/Mr-xn/kimi-jailbreak-proxy)
+  >  Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal de...
 
 ### [ioncodes](https://github.com/ioncodes)
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [hongyuanyu/SPAN](https://github.com/hongyuanyu/SPAN)
   > Swift Parameter-free Attention Network for Efficient Super-Resolution
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [jayleaton/nemochonk-nano-95b-gb10-subframe](https://github.com/jayleaton/nemochonk-nano-95b-gb10-subframe)
-  > Clean-room Zig + CUDA (sm_121a) SubFrame inference core for mistralai/NemoChonk-Nano-95B-A7B-Preview...
 
 ### [raysan5](https://github.com/raysan5)
 - 🌟 👤 [raysan5](https://github.com/raysan5) Starred [JeffM2501/reylib_dev](https://github.com/JeffM2501/reylib_dev)
@@ -47,5 +45,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-02 11:08:13 UTC*
+*Last updated at 2027-01-02 12:13:36 UTC*
 *Historical records are stored in the `archive` directory.*
