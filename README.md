@@ -18,6 +18,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader) to [CrackerCat/slimbootloader](https://github.com/CrackerCat/slimbootloader)
   > Visit http://slimbootloader.github.io for documentation
 
+### [Dax89](https://github.com/Dax89)
+- 🌟 👤 [Dax89](https://github.com/Dax89) Starred [cfabricorg/cfabric](https://github.com/cfabricorg/cfabric)
+  > Zero-dependency quad-target C99 JIT compiler, HLS→Verilog emitter, and bare-metal kernel compiler
+
 ### [DoranekoSystems](https://github.com/DoranekoSystems)
 - 🌟 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Starred [editor-kagaku/BinaryAdvanced](https://github.com/editor-kagaku/BinaryAdvanced)
   > バイナリファイル解析の応用の公開用
@@ -39,11 +43,7 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [ioncodes](https://github.com/ioncodes) Starred [hongyuanyu/SPAN](https://github.com/hongyuanyu/SPAN)
   > Swift Parameter-free Attention Network for Efficient Super-Resolution
 
-### [raysan5](https://github.com/raysan5)
-- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [JeffM2501/reylib_dev](https://github.com/JeffM2501/reylib_dev)
-  > Simple to use gamedev library
-
 
 ---
-*Last updated at 2027-01-02 12:13:36 UTC*
+*Last updated at 2027-01-02 13:08:29 UTC*
 *Historical records are stored in the `archive` directory.*
