@@ -30,6 +30,8 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
   > Endless honeypot maze for AI attack agents
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dinosn/leaklens](https://github.com/dinosn/leaklens)
   > Bug bounty focused JavaScript security analysis for crawling web assets, source maps, and secret dis...
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [ichitaso/Regitela](https://github.com/ichitaso/Regitela)
+  > A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.
 
 ### [raysan5](https://github.com/raysan5)
 - 🌟 👤 [raysan5](https://github.com/raysan5) Starred [JeffM2501/reylib_dev](https://github.com/JeffM2501/reylib_dev)
@@ -37,5 +39,5 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 
 
 ---
-*Last updated at 2027-01-02 09:10:06 UTC*
+*Last updated at 2027-01-02 10:08:52 UTC*
 *Historical records are stored in the `archive` directory.*
