@@ -24,8 +24,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [SuInk/snowremote](https://github.com/SuInk/snowremote)
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
   > Endless honeypot maze for AI attack agents
+- 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dinosn/leaklens](https://github.com/dinosn/leaklens)
+  > Bug bounty focused JavaScript security analysis for crawling web assets, source maps, and secret dis...
 
 
 ---
-*Last updated at 2027-01-02 07:09:44 UTC*
+*Last updated at 2027-01-02 08:12:32 UTC*
 *Historical records are stored in the `archive` directory.*
