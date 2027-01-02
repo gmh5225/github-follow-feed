@@ -18,6 +18,10 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🍴 👤 [CrackerCat](https://github.com/CrackerCat) Forked [slimbootloader/slimbootloader](https://github.com/slimbootloader/slimbootloader) to [CrackerCat/slimbootloader](https://github.com/CrackerCat/slimbootloader)
   > Visit http://slimbootloader.github.io for documentation
 
+### [DoranekoSystems](https://github.com/DoranekoSystems)
+- 🌟 👤 [DoranekoSystems](https://github.com/DoranekoSystems) Starred [editor-kagaku/BinaryAdvanced](https://github.com/editor-kagaku/BinaryAdvanced)
+  > バイナリファイル解析の応用の公開用
+
 ### [Mr-xn](https://github.com/Mr-xn)
 - 🍴 👤 [Mr-xn](https://github.com/Mr-xn) Forked [y1297053372/magpie-capy-bridge](https://github.com/y1297053372/magpie-capy-bridge) to [Mr-xn/magpie-capy-bridge](https://github.com/Mr-xn/magpie-capy-bridge)
   > Magpie 的 Capy AI 供应商插件：独创原生设备隧道 + 原生工具协议 + 占位 MCP 动态桥接（免提示词工具表与代码块模拟），以及跨 Agent 自动换短线程 + 云端压缩续流的全链路压...
@@ -27,7 +31,11 @@ Today's public activity from users I follow plus `custom_users.txt` (updated eve
 - 🌟 👤 [Mr-xn](https://github.com/Mr-xn) Starred [dinosn/leaklens](https://github.com/dinosn/leaklens)
   > Bug bounty focused JavaScript security analysis for crawling web assets, source maps, and secret dis...
 
+### [raysan5](https://github.com/raysan5)
+- 🌟 👤 [raysan5](https://github.com/raysan5) Starred [JeffM2501/reylib_dev](https://github.com/JeffM2501/reylib_dev)
+  > Simple to use gamedev library
+
 
 ---
-*Last updated at 2027-01-02 08:12:32 UTC*
+*Last updated at 2027-01-02 09:10:06 UTC*
 *Historical records are stored in the `archive` directory.*
